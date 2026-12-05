@@ -65,14 +65,13 @@
   "credentials": ["세무사 자격증", "USCPA(워싱턴주)", "CIA", "CISA", "FRM"],
   "career": [
     { "from": "1992", "to": "1994", "org": "보람은행 신탁부", "role": "자금 운용 · 펀드회계", "line": "fin" },
-    { "from": "1995", "to": "1995", "org": "데이콤", "role": "재무", "line": "fin" },
-    { "from": "1995", "to": "1998", "org": "동서투자신탁운용", "role": "운용 지원", "line": "fin" },
-    { "from": "1999", "to": "2001", "org": "SK투자신탁운용", "role": "준법 · 리스크관리", "line": "fin" },
-    { "from": "2001", "to": "2006", "org": "알리안츠글로벌인베스터스", "role": "펀드회계 · 준법 · 리스크관리 · 상임감사", "line": "fin" },
-    { "from": "2006", "to": "2011", "org": "외국계 은행 A 서울지점", "role": "그룹감사", "line": "audit" },
+    { "from": "1995", "to": "2001", "org": "국내 자산운용사", "role": "운용 지원 · 준법감시 · 리스크관리", "line": "fin" },
+    { "from": "2001", "to": "2006", "org": "알리안츠글로벌인베스터스", "role": "펀드회계 · 준법감시 · 리스크관리 · 상임감사", "line": "fin" },
+    { "from": "2006", "to": "2011", "org": "도이치은행 서울지점", "role": "그룹감사부", "line": "audit" },
     { "from": "2011", "org": "외국계 은행 B 서울지점", "role": "감사책임자 · 아시아·태평양 글로벌마켓과 재무 부문 감사", "line": "audit" },
     { "org": "세무전문가", "role": "재산세제 · 기업가치평가 · 가업승계 · 법인 세무", "line": "tax" }
   ],
+  "careerYears": 33,
   "introPdf": "/files/self-intro.pdf",
   "aboutEntry": ["inherit", "give", "sell", "corp", "biz"]
 }

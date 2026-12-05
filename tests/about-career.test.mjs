@@ -10,19 +10,21 @@ const home = JSON.parse(HOME);
 const svc = new Set(JSON.parse(readFileSync(new URL("../src/data/services.json", import.meta.url), "utf8")).services.map((s) => s.slug));
 const DIST = new URL("../dist/", import.meta.url).pathname;
 
-test("경력 자료: 8곳 · 연도 순서 · 지금 하는 일은 맨 끝에 연도 없이", () => {
-  assert.equal(home.career.length, 8);
+test("경력 자료: 6곳 · 연도 순서 · 지금 하는 일은 맨 끝에 연도 없이", () => {
+  assert.equal(home.career.length, 6);
   assert.deepEqual(checkHome(HOME, svc, ROOT), []);
   assert.equal(home.career.at(-1).from, undefined);
   assert.equal(home.career.at(-1).line, "tax");
 });
 
-test("은행 두 곳은 「외국계 은행 A·B」로만 — 실제 이름을 쓰면 자료 검사가 막는다", () => {
-  assert.ok(home.career.some((c) => c.org === "외국계 은행 A 서울지점"));
+test("도이치은행은 이름 그대로, 그다음 은행은 「외국계 은행 B」로만 — 실제 이름을 쓰면 자료 검사가 막는다", () => {
+  assert.ok(home.career.some((c) => c.org === "도이치은행 서울지점"));
+  assert.ok(home.career.some((c) => c.org === "국내 자산운용사"));
+  assert.ok(!home.career.some((c) => /데이콤/.test(c.org)));
   assert.ok(home.career.some((c) => c.org === "외국계 은행 B 서울지점"));
   const bad = JSON.parse(HOME);
-  bad.career[5].org = "도이치은행 서울지점";
-  assert.ok(checkHome(JSON.stringify(bad), svc, ROOT).some((e) => e.includes("외국계 은행 A·B")));
+  bad.career[4].org = "스테이트스트리트은행 서울지점";
+  assert.ok(checkHome(JSON.stringify(bad), svc, ROOT).some((e) => e.includes("외국계 은행 B")));
 });
 
 test("자기소개서 PDF가 public/files에 있고 없으면 자료 검사가 막는다", () => {
@@ -35,13 +37,18 @@ test("자기소개서 PDF가 public/files에 있고 없으면 자료 검사가 �
 test("만든 소개 쪽: 노선 8정류장·연도 약력·PDF 링크·은행 이름 없음", { skip: !existsSync(DIST) }, () => {
   const h = readFileSync(`${DIST}about.html`, "utf8");
   assert.match(h, /id="h-route"/);
-  assert.equal((h.match(/class="rt-st /g) || []).length, 8);
+  assert.equal((h.match(/class="rt-st /g) || []).length, 6);
   assert.match(h, /href="\/files\/self-intro\.pdf"/);
   assert.match(h, /1992–1994/);
   // 경력은 노선에만 — 연표에 같은 경력을 다시 적지 않는다(2026-12-05 운영자 「중복 아닌가」)
   assert.equal((h.match(/보람은행 신탁부/g) || []).length, 1);
   assert.doesNotMatch(h, /class="tl-job"/);
-  assert.doesNotMatch(h, /도이치|스테이트스트리트|Deutsche|State Street/);
+  assert.doesNotMatch(h, /스테이트스트리트|State Street/);
+  assert.match(h, /도이치은행 서울지점/);
+  // 금융기관 근무 연수는 운영자가 정한 33년(2026-12-05 「30을 33으로」) — 첫 해부터 빼서 센 34년이 아니라
+  assert.equal(home.careerYears, 33);
+  assert.match(h, /금융기관 33년, 감사를 거쳐 세무사로/);
+  assert.match(h, /금융·감사 33년 · /);
   assert.doesNotMatch(h, /연도를 확인한 것은 최근 책 출간뿐/);
   // 2026-12-05 운영자 「미국공인회계사라는 단어를 삭제해」 — 자격 표기는 USCPA만
   assert.doesNotMatch(h, /미국공인회계사/);
