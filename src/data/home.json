@@ -73,5 +73,6 @@
     { "from": "2011", "org": "외국계 은행 B 서울지점", "role": "감사책임자 · 아시아·태평양 글로벌마켓과 재무 부문 감사", "line": "audit" },
     { "org": "세무전문가", "role": "재산세제 · 기업가치평가 · 가업승계 · 법인 세무", "line": "tax" }
   ],
-  "introPdf": "/files/self-intro.pdf"
+  "introPdf": "/files/self-intro.pdf",
+  "aboutEntry": ["inherit", "give", "sell", "corp", "biz"]
 }

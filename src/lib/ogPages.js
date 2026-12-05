@@ -10,7 +10,7 @@ export function ogPagesFrom({ services = [], calculators = [], groups = [], book
     { path: "/services", file: "services", kicker: "서비스", title: "일마다 먼저 볼 기한이 다릅니다", sub: services.map((s) => s.name).join(" · ") },
     { path: "/calculators", file: "calculators", kicker: `세금 계산기 ${calculators.length}종`, title: "직접 만든 계산기로 먼저", sub: "결과는 참고용입니다" },
     { path: "/columns", file: "columns", kicker: "칼럼·책", title: `저서 ${booksTotal}권과 칼럼`, sub: "이코노미조선 「성광호의 세무 ABC」" },
-    { path: "/about", file: "about", kicker: "전문가 소개", title: "세무전문가 성광호", sub: `저서 ${booksTotal}권 · 이코노미조선 칼럼리스트` },
+    { path: "/about", file: "about", kicker: "전문가 소개", title: "세무전문가 성광호", sub: `저서 ${booksTotal}권 · 이코노미조선 칼럼니스트` },
     { path: "/glossary", file: "glossary", kicker: "용어 풀이", title: "세금 말, 쉬운 말로", sub: "쉬운 말 풀이와 법조문 원문을 함께" },
     { path: "/faq", file: "faq", kicker: "자주 묻는 질문", title: "자주 묻는 질문", sub: "근거 조문과 함께 답합니다" },
     { path: "/rates", file: "rates", kicker: "세율·공제 한눈에", title: "세율과 공제, 원문 그대로", sub: "상속·증여 · 양도 · 취득 · 종부 · 종합소득 · 법인세" },
