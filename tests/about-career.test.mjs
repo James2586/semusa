@@ -40,4 +40,7 @@ test("만든 소개 쪽: 노선 8정류장·연도 약력·PDF 링크·은행 �
   assert.match(h, /1992–1994/);
   assert.doesNotMatch(h, /도이치|스테이트스트리트|Deutsche|State Street/);
   assert.doesNotMatch(h, /연도를 확인한 것은 최근 책 출간뿐/);
+  // 2026-12-05 운영자 「미국공인회계사라는 단어를 삭제해」 — 자격 표기는 USCPA만
+  assert.doesNotMatch(h, /미국공인회계사/);
+  assert.match(h, /USCPA\(워싱턴주\)/);
 });
