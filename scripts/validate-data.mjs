@@ -395,6 +395,11 @@ export function validateAll(root = ROOT) {
   errors.push(...checkPress(read("src/data/press.json"), svcSlugs, calcSlugs));
   errors.push(...checkGlossary(read("src/data/glossary.json"), read("docs/glossary-sources.json")));
   errors.push(...checkGuide(read("src/data/guide.json"), svcSlugs, calcSlugs, eventIds, yearlyIds));
+  // 전문가 소개 「이런 일로 찾으십니다」(2026-12-05): 상황 길잡이(guide.json) 상황 id만 — 이름표는 그쪽 label 그대로
+  try {
+    const sitIds = new Set(JSON.parse(read("src/data/guide.json")).situations.map((g) => g.id));
+    for (const id of JSON.parse(read("src/data/home.json")).aboutEntry || []) if (!sitIds.has(id)) errors.push(`home.json: aboutEntry "${id}"는 guide.json 상황에 없습니다.`);
+  } catch {}
   {
     const ids = (f, pick) => { try { return new Set(pick(JSON.parse(read(f)))); } catch { return new Set(); } };
     const faqCats = new Set(readdirSync(join(root, "src/content/faq")).filter((f) => f.endsWith(".md"))

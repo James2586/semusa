@@ -8,6 +8,9 @@ import VideoCard from "../components/VideoCard.astro";
 import BookCover from "../components/BookCover.astro";
 import Odometer from "../components/Odometer.astro";
 import KakaoIcon from "../components/KakaoIcon.astro";
+import PlusList from "../components/PlusList.astro";
+import guide from "../data/guide.json";
+import topicsData from "../data/topics.json";
 import home from "../data/home.json";
 import calcData from "../data/calculators.json";
 import { shelfSpines, inkFor, bookAuthors } from "../lib/shelf.js";
@@ -28,6 +31,13 @@ const years = [...new Set(dated.map((b) => b.date!.slice(0, 4)))].map((y) => ({ 
 // 노선 칸이 좁아 긴 회사 이름이 한 글자만 넘어가지 않게 끊을 자리(보이지 않는 줄바꿈 기회)만 넣는다 — 글자는 그대로
 const breakable = (s: string) => s.replace(/(투자)(신탁운용)/, "$1\u200b$2").replace(/(글로벌)(인베스터스)/, "$1\u200b$2");
 const span = (c: { from?: string; to?: string }) => (!c.from ? "현재" : c.to === c.from ? c.from : `${c.from}–${c.to ?? ""}`);
+// 이런 일로 찾으십니다(2026-12-05): 상황 길잡이 상황 이름표 그대로 → /guide?s=<id>(새 세법 글 없음)
+const entries = ((home as any).aboutEntry ?? []).map((id: string) => guide.situations.find((g: any) => g.id === id)).filter(Boolean)
+  .map((g: any) => ({ href: `/guide?s=${g.id}`, title: g.label, desc: "신고 기한과 준비할 것 — 상황 길잡이" }));
+// 책 → 주제 모아 보기: topics.json books에 제목이 그대로 있는 책만(손으로 짝짓지 않음)
+const topicOf = (title: string) => topicsData.topics.find((t: any) => (t.books ?? []).includes(title));
+// 강연·기고·제휴 문의: 이용자의 메일 앱을 열 뿐(사이트가 받거나 저장하지 않음)
+const partnerMail = site.email ? `mailto:${site.email}?subject=${encodeURIComponent("강연·기고·제휴 문의")}` : null;
 // 서가: 33칸 중 제목을 아는 책(home.json books)은 그 표지색 책등, 나머지는 빈 책등
 const spines = shelfSpines(home.books.map((b) => b.color), home.booksTotal);
 let k = 0;
@@ -47,7 +57,10 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
           <a class="btn btn-kakao" href={site.kakaoUrl} target="_blank" rel="noopener"><KakaoIcon />카카오톡 상담</a>
           <a class="btn btn-moss" href="/calculators">세금 먼저 계산해 보기</a>
         </div>
-        {home.introPdf && <a class="ab-pdf" href={home.introPdf} download="성광호_프로필.pdf">프로필 PDF 내려받기 <span aria-hidden="true">↓</span></a>}
+        <p class="ab-links">
+          {home.introPdf && <a href={home.introPdf} download="성광호_프로필.pdf">프로필 PDF 내려받기 <span aria-hidden="true">↓</span></a>}
+          {partnerMail && <a href={partnerMail}>강연·기고·제휴 문의<span class="sr-only">(메일 앱이 열립니다)</span></a>}
+        </p>
       </div>
       <figure class="ab-pic">
         <img src="/img/profile.webp" srcset="/img/profile-360.webp 360w, /img/profile.webp 591w" sizes="(min-width: 900px) 380px, 70vw" width="591" height="827" alt={`${site.repTitle} ${site.rep}`} fetchpriority="high" />
@@ -61,7 +74,20 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
     </dl>
   </section>
 
-  <section class="sec gut" aria-labelledby="h-hello">
+  {entries.length > 0 && (
+  <section class="sec gut" aria-labelledby="h-entry">
+    <div class="wrap two">
+      <div>
+        <span class="tag">상담 분야</span>
+        <h2 class="sec-h" id="h-entry">이런 일로 찾으십니다</h2>
+        <p class="sec-sub">상황을 고르면 신고 기한과 준비할 것을 먼저 볼 수 있습니다.</p>
+      </div>
+      <PlusList items={entries} label="상황 고르기" />
+    </div>
+  </section>
+  )}
+
+  <section class="sec gut ruled" aria-labelledby="h-hello">
     <div class="wrap two">
       <div>
         <span class="tag">인사말</span>
@@ -139,12 +165,14 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
               <div>
                 <p class="pv-t">『{b.title}』</p>
                 <p class="pv-m">{bookAuthors(site.rep, b)} 지음{b.date && <span class="nw"> · {b.date.replace("-", ". ")}.</span>}</p>
+                {topicOf(b.title) && <a class="go pv-go" href={`/topics/${topicOf(b.title)!.slug}`}>{topicOf(b.title)!.name} 주제 모아 보기 ›</a>}
               </div>
             </div>
           ))}
           <a class="more-link" href={site.booksUrl} target="_blank" rel="noopener">{home.booksTotal}권 전체 · 교보문고 ↗<span class="sr-only">(새 창)</span></a>
         </div>
       </div>
+      <p class="pv-mini" data-pv-mini hidden><span data-pv-mini-t></span><button type="button" data-pv-mini-go>표지 보기 ↑</button></p>
       <figure class="store">
         <picture>
           <source media="(max-width: 699px)" srcset="/img/photos/own-face-600.webp 600w, /img/photos/own-face-900.webp 900w" sizes="100vw" width="900" height="765" />
@@ -186,7 +214,8 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
   .ab-role { margin-top: 10px; font-size: 17px; font-weight: 600; }
   .ab-lead { margin-top: 10px; color: var(--ink2); max-width: 30em; }
   .ab-cta { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; }
-  .ab-pdf { display: inline-block; margin-top: 14px; font-size: 15.5px; font-weight: 700; color: var(--moss); }
+  .ab-links { margin-top: 6px; display: flex; flex-wrap: wrap; column-gap: 22px; }
+  .ab-links a { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; font-size: 15.5px; font-weight: 700; color: var(--moss); }
   .ab-pic { margin: 0; justify-self: center; width: min(320px, 78vw); align-self: end; }
   .ab-pic img { display: block; width: 100%; height: auto; border-radius: 10px 10px 0 0; }
   .stats-sec { background: var(--moss); color: var(--on-moss); }
@@ -241,6 +270,7 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
   .shelf { --row: 216px; display: grid; grid-template-columns: repeat(11, minmax(0, 1fr)); grid-auto-rows: var(--row); align-items: end; column-gap: 3px;
     background: repeating-linear-gradient(to bottom, transparent 0 calc(var(--row) - 8px), #6B4E2E calc(var(--row) - 8px) var(--row)); padding: 0 6px; border-radius: 4px; }
   .sp { display: block; width: 100%; height: calc((var(--row) - 14px) * var(--h) / 100); margin-bottom: 8px; border-radius: 2px 2px 0 0; box-shadow: inset 2px 0 0 rgba(0, 0, 0, .18), inset 0 6px 0 -3px rgba(232, 196, 106, .55); }
+  .sp:not(.sp-t) { opacity: .42; } /* 제목 없는 책등은 장식 — 누를 수 있는 책등과 구분(2026-12-05) */
   .sp-t { height: calc(var(--row) - 14px); border: 0; padding: 10px 0; cursor: pointer; font: 600 14px/1.1 var(--f-body); writing-mode: vertical-rl; text-orientation: mixed; overflow: hidden; transition: transform .2s cubic-bezier(.2, .7, .2, 1); }
   .sp-t span { display: block; white-space: nowrap; max-height: 100%; overflow: hidden; text-overflow: ellipsis; }
   .sp-t:hover, .sp-t[aria-pressed="true"] { transform: translateY(-8px); }
@@ -250,6 +280,12 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
   .pv-one[hidden] { display: none; }
   .pv-t { font-family: var(--f-display); font-size: 19px; line-height: 1.45; }
   .pv-m { margin-top: 4px; font-size: 15px; color: var(--muted); }
+  .pv-go { display: inline-block; margin-top: 8px; padding-top: 0; }
+  /* 휴대폰: 아래 줄 책등을 눌러도 화면을 옮기지 않고 아래 막대 위에 고른 책 한 줄(2026-12-05) */
+  .pv-mini { position: fixed; left: 12px; right: 12px; bottom: calc(var(--bar-h, 60px) + env(safe-area-inset-bottom, 0px) + 10px); z-index: 41; display: flex; align-items: center; gap: 12px; padding: 10px 10px 10px 16px; background: var(--moss); color: var(--on-moss); border-radius: 10px; box-shadow: 0 10px 24px -12px rgba(26, 23, 16, .55); font-size: 15px; }
+  .pv-mini[hidden] { display: none; }
+  .pv-mini span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .pv-mini button { flex: none; min-height: 44px; padding: 0 14px; border: 1.5px solid currentColor; border-radius: 999px; background: none; color: inherit; font: 700 15px var(--f-body); cursor: pointer; }
   .store { margin: 36px 0 0; }
   .store img { width: 100%; height: auto; border-radius: 10px; display: block; }
   .store figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
@@ -280,8 +316,21 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
   for (const b of btns) b.addEventListener("click", () => {
     for (const o of btns) o.setAttribute("aria-pressed", String(o === b));
     for (const p of pvs) p.hidden = p.dataset.pv !== b.dataset.i;
-    // 휴대폰은 표지가 책장 위에 있어 아래 줄 책등을 누르면 화면 밖에서 바뀐다 — 그때만 표지로 옮긴다(포커스는 책등에 그대로)
-    const pv = document.getElementById("shelf-pv")!, r = pv.getBoundingClientRect();
-    if (r.top < 70 || r.bottom > innerHeight) pv.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    // 휴대폰은 표지가 책장 위에 있어 아래 줄 책등을 누르면 화면 밖에서 바뀐다 — 화면은 그대로 두고 아래에 고른 책 한 줄(「표지 보기」로 옮김)
+    const r = pv.getBoundingClientRect();
+    if (r.bottom < 70 || r.top > innerHeight) {
+      miniT.textContent = `『${b.querySelector("span")?.textContent ?? ""}』`; // 책등 글자(자료 파일 제목) — textContent로만
+      mini.hidden = false;
+    } else mini.hidden = true;
   });
+  const pv = document.getElementById("shelf-pv")!;
+  const mini = document.querySelector<HTMLElement>("[data-pv-mini]")!, miniT = document.querySelector<HTMLElement>("[data-pv-mini-t]")!;
+  document.querySelector("[data-pv-mini-go]")!.addEventListener("click", () => {
+    mini.hidden = true;
+    pv.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  });
+  // 표지가 화면에 들어오거나 책장을 벗어나면 한 줄을 거둔다
+  const shelfEl = document.querySelector(".shelf-wrap")!;
+  const io = new IntersectionObserver((es) => { for (const e of es) if ((e.target === pv && e.isIntersecting) || (e.target === shelfEl && !e.isIntersecting)) mini.hidden = true; });
+  io.observe(pv); io.observe(shelfEl);
 </script>
