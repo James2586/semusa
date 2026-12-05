@@ -17,7 +17,8 @@ import { shelfSpines, inkFor, bookAuthors } from "../lib/shelf.js";
 // 숫자는 자료 파일에서 센 것만(지어내지 않음) — 경력 연수는 경력 노선 첫 해부터 빌드한 해까지(2026-12-05 운영자: 「상담 분야 N개」 대신)
 const career = (home.career ?? []) as { from?: string; to?: string; org: string; role: string; line: string }[];
 const firstYear = Math.min(...career.filter((c) => c.from).map((c) => Number(c.from)));
-const careerYears = Number.isFinite(firstYear) ? new Date().getFullYear() - firstYear : 0;
+// 운영자가 근무 달로 센 연수(home.json careerYears — 2026-12-05 「30을 33으로」: 이력서 근무 달 합계 약 33년 9개월, 데이콤·빈 달 제외)가 있으면 그것, 없으면 첫 해부터 센 값
+const careerYears = Number.isInteger(home.careerYears) ? home.careerYears! : Number.isFinite(firstYear) ? new Date().getFullYear() - firstYear : 0;
 const stats = [
   ...(careerYears > 0 ? [{ label: "금융·감사 경력", n: careerYears, unit: "년" }] : []),
   { label: "직접 쓴 세무 저서", n: home.booksTotal, unit: "권" },
@@ -108,7 +109,7 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
   <section class="sec gut ruled" aria-labelledby="h-route">
     <div class="wrap">
       <span class="tag">경력</span>
-      <h2 class="sec-h" id="h-route">금융기관 30년, 감사를 거쳐 세무사로</h2>
+      <h2 class="sec-h" id="h-route">금융기관 {careerYears > 0 ? careerYears : 30}년, 감사를 거쳐 세무사로</h2>
       <p class="sec-sub">재무 숫자가 만들어지는 과정과 내부통제의 빈틈을 오랫동안 점검해 왔기에, 세무에서도 증빙과 계산이 어긋나는 지점을 먼저 찾습니다.</p>
       <ul class="rt-key" aria-label="선 색 안내">
         <li class="k-fin">자금·회계·준법·리스크</li>
