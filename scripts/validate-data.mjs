@@ -120,6 +120,17 @@ export function checkHome(text, svcSlugs, root = ROOT) {
     if (b.cover !== undefined && !(/^\/img\/books\/[a-z0-9-]+\.(webp|png|jpg)$/.test(b.cover) && existsSync(join(root, "public", b.cover)))) errors.push(`home.json: ${i + 1}번째 책 cover "${b.cover}" 파일이 public/img/books/에 없습니다.`);
   });
   for (const k of ["consult", "steps", "prepare"]) if (!(data[k] || []).length) errors.push(`home.json: ${k}가 비었습니다.`);
+  // 경력 노선(2026-12-05 운영자 이력서 — 은행 두 곳은 「외국계 은행 A·B」로만): 연도는 4자리, 선 종류는 셋 중 하나, 연도는 앞에서 뒤로
+  const LINES = new Set(["fin", "audit", "tax"]);
+  let prev = "";
+  (data.career || []).forEach((c, i) => {
+    if (!c.org || !c.role || !LINES.has(c.line)) errors.push(`home.json: ${i + 1}번째 경력에 org·role과 line(fin·audit·tax)이 있어야 합니다.`);
+    for (const k of ["from", "to"]) if (c[k] !== undefined && !/^\d{4}$/.test(c[k])) errors.push(`home.json: ${i + 1}번째 경력 ${k}는 "YYYY"여야 합니다.`);
+    if (c.from && c.from < prev) errors.push(`home.json: ${i + 1}번째 경력이 앞 경력보다 이릅니다(연도 순서).`);
+    if (c.from) prev = c.from;
+    if (/도이치|스테이트\s*스트리트|Deutsche|State\s*Street/i.test(`${c.org} ${c.role}`)) errors.push(`home.json: ${i + 1}번째 경력에 은행 이름 — 「외국계 은행 A·B」로만 씁니다(운영자 결정).`);
+  });
+  if (data.introPdf !== undefined && !(/^\/files\/[a-z0-9-]+\.pdf$/.test(data.introPdf) && existsSync(join(root, "public", data.introPdf)))) errors.push(`home.json: introPdf "${data.introPdf}" 파일이 public/files/에 없습니다.`);
   return errors;
 }
 
