@@ -18,12 +18,10 @@ const stats = [
   { label: "상담 분야", n: svcData.services.length, unit: "개" },
 ];
 const short = (t: string) => t.replace(/^(알면 돈 버는|알면 돈이 되는|알아두면 돈이 되는|크리에이터를 위한) /, "");
-// 약력 연표: 경력(home.json career — 시작 연도)과 책 출간(home.json date)을 같은 해끼리 묶는다
+// 약력 연표: 책 출간(home.json date)을 같은 해끼리 묶는다 — 금융기관 경력은 위 경력 노선에만(2026-12-05 운영자 「중복 아닌가」 → 연표에서 뺌)
 const dated = home.books.filter((b) => b.date).sort((a, b) => a.date!.localeCompare(b.date!));
 const career = (home.career ?? []) as { from?: string; to?: string; org: string; role: string; line: string }[];
-const careerDated = career.filter((c) => c.from);
-const years = [...new Set([...careerDated.map((c) => c.from!), ...dated.map((b) => b.date!.slice(0, 4))])].sort()
-  .map((y) => ({ y, jobs: careerDated.filter((c) => c.from === y), items: dated.filter((b) => b.date!.startsWith(y)) }));
+const years = [...new Set(dated.map((b) => b.date!.slice(0, 4)))].map((y) => ({ y, items: dated.filter((b) => b.date!.startsWith(y)) }));
 // 경력 노선 정류장의 연도 글: 시작–끝(끝을 모르면 「시작–」), 연도가 없으면 지금 하는 일
 // 노선 칸이 좁아 긴 회사 이름이 한 글자만 넘어가지 않게 끊을 자리(보이지 않는 줄바꿈 기회)만 넣는다 — 글자는 그대로
 const breakable = (s: string) => s.replace(/(투자)(신탁운용)/, "$1\u200b$2").replace(/(글로벌)(인베스터스)/, "$1\u200b$2");
@@ -96,7 +94,7 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
       <div>
         <span class="tag">약력</span>
         <h2 class="sec-h" id="h-cv">약력과 최근 출간</h2>
-        <p class="sec-sub">금융기관 경력과 책 출간을 연도순으로 적었습니다. 저서 {home.booksTotal}권 전체는 아래 책장에서.</p>
+        <p class="sec-sub">학력·자격과 책 출간을 적었습니다. 금융기관 경력은 위 노선에서 볼 수 있습니다. 저서 {home.booksTotal}권 전체는 아래 책장에서.</p>
         {home.introPdf && <a class="more-link cv-pdf" href={home.introPdf} download="성광호_자기소개서.pdf">자기소개서 PDF 내려받기 <span aria-hidden="true">↓</span></a>}
       </div>
       <ol class="tl reveal">
@@ -109,7 +107,7 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
         </li>
         {years.map((g) => (
           <li class="tl-y"><span class="tl-k tl-num">{g.y}</span>
-            <ul>{g.jobs.map((c) => <li class="tl-job"><b>{c.org}</b> <span>{c.role}{c.to && c.to !== c.from && ` (~${c.to})`}</span></li>)}{g.items.map((b) => <li><span class="tl-m">{Number(b.date!.slice(5))}월</span>『{b.title}』 출간</li>)}</ul>
+            <ul>{g.items.map((b) => <li><span class="tl-m">{Number(b.date!.slice(5))}월</span>『{b.title}』 출간</li>)}</ul>
           </li>
         ))}
       </ol>
@@ -208,7 +206,6 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
   .tl ul li:has(.tl-m) { display: grid; grid-template-columns: 3.2em minmax(0, 1fr); }
   .tl-m { color: var(--muted); font-variant-numeric: tabular-nums; }
   .nw { white-space: nowrap; }
-  .tl-job span { color: var(--muted); }
   .cv-pdf { margin-top: 16px; }
   /* 경력 노선(2026-12-05): 지난 금융 경력은 회색, 외국계 은행 감사는 금색 선, 지금 하는 일은 숲색 — 새 색 없음 */
   .rt-key { list-style: none; margin: 18px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 14px; color: var(--muted); }

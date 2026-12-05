@@ -38,6 +38,9 @@ test("만든 소개 쪽: 노선 8정류장·연도 약력·PDF 링크·은행 �
   assert.equal((h.match(/class="rt-st /g) || []).length, 8);
   assert.match(h, /href="\/files\/self-intro\.pdf"/);
   assert.match(h, /1992–1994/);
+  // 경력은 노선에만 — 연표에 같은 경력을 다시 적지 않는다(2026-12-05 운영자 「중복 아닌가」)
+  assert.equal((h.match(/보람은행 신탁부/g) || []).length, 1);
+  assert.doesNotMatch(h, /class="tl-job"/);
   assert.doesNotMatch(h, /도이치|스테이트스트리트|Deutsche|State Street/);
   assert.doesNotMatch(h, /연도를 확인한 것은 최근 책 출간뿐/);
   // 2026-12-05 운영자 「미국공인회계사라는 단어를 삭제해」 — 자격 표기는 USCPA만
