@@ -7,20 +7,22 @@ import site from "../data/site.json";
 import VideoCard from "../components/VideoCard.astro";
 import BookCover from "../components/BookCover.astro";
 import Odometer from "../components/Odometer.astro";
+import KakaoIcon from "../components/KakaoIcon.astro";
 import home from "../data/home.json";
 import calcData from "../data/calculators.json";
-import svcData from "../data/services.json";
 import { shelfSpines, inkFor, bookAuthors } from "../lib/shelf.js";
-// 숫자는 자료 파일에서 센 것만(지어내지 않음)
+// 숫자는 자료 파일에서 센 것만(지어내지 않음) — 경력 연수는 경력 노선 첫 해부터 빌드한 해까지(2026-12-05 운영자: 「상담 분야 N개」 대신)
+const career = (home.career ?? []) as { from?: string; to?: string; org: string; role: string; line: string }[];
+const firstYear = Math.min(...career.filter((c) => c.from).map((c) => Number(c.from)));
+const careerYears = Number.isFinite(firstYear) ? new Date().getFullYear() - firstYear : 0;
 const stats = [
+  ...(careerYears > 0 ? [{ label: "금융·감사 경력", n: careerYears, unit: "년" }] : []),
   { label: "직접 쓴 세무 저서", n: home.booksTotal, unit: "권" },
   { label: "모의 세금 계산기", n: calcData.calculators.length, unit: "종" },
-  { label: "상담 분야", n: svcData.services.length, unit: "개" },
 ];
 const short = (t: string) => t.replace(/^(알면 돈 버는|알면 돈이 되는|알아두면 돈이 되는|크리에이터를 위한) /, "");
 // 약력 연표: 책 출간(home.json date)을 같은 해끼리 묶는다 — 금융기관 경력은 위 경력 노선에만(2026-12-05 운영자 「중복 아닌가」 → 연표에서 뺌)
 const dated = home.books.filter((b) => b.date).sort((a, b) => a.date!.localeCompare(b.date!));
-const career = (home.career ?? []) as { from?: string; to?: string; org: string; role: string; line: string }[];
 const years = [...new Set(dated.map((b) => b.date!.slice(0, 4)))].map((y) => ({ y, items: dated.filter((b) => b.date!.startsWith(y)) }));
 // 경력 노선 정류장의 연도 글: 시작–끝(끝을 모르면 「시작–」), 연도가 없으면 지금 하는 일
 // 노선 칸이 좁아 긴 회사 이름이 한 글자만 넘어가지 않게 끊을 자리(보이지 않는 줄바꿈 기회)만 넣는다 — 글자는 그대로
@@ -37,10 +39,15 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
       <div class="ab-text">
         <CrumbLd crumbs={[{ name: "전문가 소개" }]} />
         <nav aria-label="현재 위치"><ol class="crumb"><li><a href="/">홈</a></li><li><span aria-current="page">전문가 소개</span></li></ol></nav>
-        <p class="ph-tag">전문가 소개</p>
+        <p class="ph-tag">{careerYears > 0 ? `금융·감사 ${careerYears}년 · ` : ""}세무 저서 {home.booksTotal}권</p>
         <h1 class="ab-name page-h">{site.rep}</h1>
         <p class="ab-role">{site.repTitle} · {site.column}</p>
         <p class="ab-lead">상속·증여, 법인, 부동산 세금을 다룬 책을 쓰고, 직접 만든 계산기로 먼저 숫자를 맞춰 봅니다.</p>
+        <div class="ab-cta">
+          <a class="btn btn-kakao" href={site.kakaoUrl} target="_blank" rel="noopener"><KakaoIcon />카카오톡 상담</a>
+          <a class="btn btn-moss" href="/calculators">세금 먼저 계산해 보기</a>
+        </div>
+        {home.introPdf && <a class="ab-pdf" href={home.introPdf} download="성광호_프로필.pdf">프로필 PDF 내려받기 <span aria-hidden="true">↓</span></a>}
       </div>
       <figure class="ab-pic">
         <img src="/img/profile.webp" srcset="/img/profile-360.webp 360w, /img/profile.webp 591w" sizes="(min-width: 900px) 380px, 70vw" width="591" height="827" alt={`${site.repTitle} ${site.rep}`} fetchpriority="high" />
@@ -63,8 +70,8 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
       <div class="prose hello">
         <p><strong>단순한 세무 대리를 넘어, 고객님의 든든한 파트너가 되겠습니다.</strong></p>
         <p>세금은 단순히 납부해야 할 의무가 아닙니다. 올바른 전략 하나가 사업의 미래를 바꾸고, 소중하게 일군 자산을 온전히 지키는 힘이 됩니다. 저는 수많은 고객과 함께하며 그 사실을 누구보다 깊이 체감해 왔습니다.</p>
-        <p>{site.name}는 단순 신고 대행에 머물지 않습니다. 사업 초기 법인 설립부터 기장, 절세 설계, 상속·증여 컨설팅, 세무조사 대응까지—고객님의 세금 이야기에 처음부터 끝까지 함께합니다. 매번 달라지는 담당자 걱정 없이, 언제나 같은 얼굴의 전담 세무전문가가 곁에 있습니다.</p>
-        <p>특히 이코노미조선 칼럼리스트로서 쌓아온 세무 지식과 33권의 저서를 통해 검증된 노하우를, 한 분 한 분의 상황에 맞춰 실질적인 해법으로 제안드립니다. 이론이 아닌 현장에서 통하는 절세 전략을 경험하실 수 있습니다.</p>
+        <p>{site.name}는 단순 신고 대행에 머물지 않습니다. 사업 초기 법인 설립부터 기장, 절세 설계, 상속·증여 컨설팅, 세무조사 대응까지, 고객님의 세금 이야기에 처음부터 끝까지 함께합니다. 매번 달라지는 담당자 걱정 없이, 언제나 같은 얼굴의 전담 세무전문가가 곁에 있습니다.</p>
+        <p>특히 이코노미조선 칼럼니스트로서 쌓아온 세무 지식과 33권의 저서를 통해 검증된 노하우를, 한 분 한 분의 상황에 맞춰 실질적인 해법으로 제안드립니다. 이론이 아닌 현장에서 통하는 절세 전략을 경험하실 수 있습니다.</p>
         <p>세금 문제로 고민하고 계신다면 혼자 짊어지지 마세요. 편안한 상담 한 번으로 최선의 방향을 함께 찾아드리겠습니다. 고객님의 성공이 곧 저의 성공입니다.</p>
         <blockquote><span class="q-t">"고객의 세금 걱정을 덜어드리는 것이 저의 사명입니다."</span><cite>— {site.repTitle} {site.rep}</cite></blockquote>
       </div>
@@ -82,7 +89,7 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
         <li class="k-audit">외국계 은행 감사</li>
         <li class="k-tax">세무 자문</li>
       </ul>
-      <ol class="rt">
+      <ol class="rt" style={`--n:${career.length}`}>
         {career.map((c) => <li class={`rt-st rt-${c.line}`}><span class="rt-y">{span(c)}</span><b>{breakable(c.org)}</b><span class="rt-r">{c.role}</span></li>)}
       </ol>
     </div>
@@ -95,7 +102,7 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
         <span class="tag">약력</span>
         <h2 class="sec-h" id="h-cv">약력과 최근 출간</h2>
         <p class="sec-sub">학력·자격과 책 출간을 적었습니다. 금융기관 경력은 위 노선에서 볼 수 있습니다. 저서 {home.booksTotal}권 전체는 아래 책장에서.</p>
-        {home.introPdf && <a class="more-link cv-pdf" href={home.introPdf} download="성광호_자기소개서.pdf">자기소개서 PDF 내려받기 <span aria-hidden="true">↓</span></a>}
+        {home.introPdf && <a class="more-link cv-pdf" href={home.introPdf} download="성광호_프로필.pdf">프로필 PDF 내려받기 <span aria-hidden="true">↓</span></a>}
       </div>
       <ol class="tl reveal">
         <li class="tl-y"><span class="tl-k">학력·자격·활동</span>
@@ -150,7 +157,7 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
 
   <section class="sec gut ruled" aria-labelledby="h-vid">
     <div class="wrap">
-      <span class="tag">영상</span>
+      <span class="tag">영상·도구</span>
       <h2 class="sec-h" id="h-vid">직접 만든 것들</h2>
       <div class="vids">
         <VideoCard id="portfolio" />
@@ -162,7 +169,7 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
       </div>
       <div class="tool">
         <a class="more-link" href="/tools">직접 만든 도구 모두 보기 ›</a>
-        <p>손님이 쓰는 세금 계산기와 실무용 도구를 한 쪽에 모았습니다.</p>
+        <p>손님이 쓰는 세금 계산기와 실무용 도구를 한곳에 모았습니다.</p>
       </div>
       <div class="tool">
         <a class="more-link" href="/how">이 사이트가 일하는 방식 ›</a>
@@ -178,6 +185,8 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
   .ab-name { margin-top: 8px; font-size: clamp(48px, 14vw, 96px); letter-spacing: -.03em; line-height: 1.1; }
   .ab-role { margin-top: 10px; font-size: 17px; font-weight: 600; }
   .ab-lead { margin-top: 10px; color: var(--ink2); max-width: 30em; }
+  .ab-cta { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .ab-pdf { display: inline-block; margin-top: 14px; font-size: 15.5px; font-weight: 700; color: var(--moss); }
   .ab-pic { margin: 0; justify-self: center; width: min(320px, 78vw); align-self: end; }
   .ab-pic img { display: block; width: 100%; height: auto; border-radius: 10px 10px 0 0; }
   .stats-sec { background: var(--moss); color: var(--on-moss); }
@@ -222,7 +231,7 @@ const shelf = spines.map((s) => (s.featured ? { ...s, book: home.books[k], i: k+
   .rt-st b { display: block; margin-top: 2px; font-size: 16px; line-height: 1.35; }
   .rt-r { display: block; margin-top: 2px; font-size: 14px; line-height: 1.5; color: var(--muted); }
   @media (min-width: 900px) {
-    .rt { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+    .rt { grid-template-columns: repeat(var(--n, 8), minmax(0, 1fr)); }
     .rt-st { margin-left: 0; padding: 26px 12px 0 0; border-left: 0; border-top: 6px solid var(--c); }
     .rt-st::before { left: -2px; top: -15px; }
     .rt-st:last-child { border-top-color: transparent; }
