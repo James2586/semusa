@@ -40,6 +40,18 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
 <Base title="칼럼·책" description={`${site.repTitle} ${site.rep}의 책 ${home.booksTotal}권과 이코노미조선 칼럼, 블로그, 영상.`} jsonLd={[...booksLd, ...articlesLd]}>
   <PageHead tag="칼럼·책" photo={{ name: "own-face", w: [600, 900], ratio: "6 / 5" }} title="칼럼·책" crumbs={[{ name: "칼럼·책" }]} lead={`상속·증여, 법인, 부동산 세금을 다룬 책 ${home.booksTotal}권을 직접 썼고, 이코노미조선에 칼럼을 연재합니다.`} />
 
+  <!-- 나눠 드리는 책자(public/booklet — 2026-12-13 운영자 「링크 넣기」): 사이트 쪽이 아닌 책자 한 권 문서로 잇기만 -->
+  <section class="gut booklet-sec" aria-labelledby="h-booklet">
+    <div class="wrap booklet-in">
+      <div>
+        <span class="tag">나눠 드리는 책자</span>
+        <h2 class="sec-h" id="h-booklet">약사를 위한 약국 세무 길잡이</h2>
+        <p class="booklet-x">약국 개국, 직원과 근무약사, 부가가치세, 종합소득세, 폐업과 양도, 세무조사까지 약사님께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
+      </div>
+      <a class="btn btn-moss" href="/booklet/pharmacy">책자 읽기</a>
+    </div>
+  </section>
+
   <section class="gut feat-sec" aria-label="대표 글">
     <div class="wrap">
       {featured ? (
@@ -141,6 +153,11 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
 </Base>
 
 <style>
+  .booklet-sec { padding-bottom: 32px; }
+  .booklet-in { display: grid; gap: 16px; align-items: end; padding: 22px 0 0; border-top: 1px solid var(--line); }
+  .booklet-x { margin: 0; max-width: 46em; }
+  .booklet-in .btn { justify-self: start; }
+  @media (min-width: 900px) { .booklet-in { grid-template-columns: minmax(0, 1fr) auto; } }
   .feat-sec { padding-bottom: 40px; }
   .press-sec { padding-bottom: 48px; }
   .press-list { margin-top: 16px; display: grid; gap: 20px; }
