@@ -11,7 +11,8 @@ const has = existsSync(DIST);
 function htmlFiles(dir) {
   return readdirSync(dir).flatMap((f) => {
     const p = join(dir, f);
-    if (statSync(p).isDirectory()) return f === "_astro" ? [] : htmlFiles(p);
+    // booklet/: 사이트 쪽이 아니라 나눠 주는 책자 한 권짜리 문서(public/booklet — 2026-12-13 운영자 「홈페이지에 올리기」, 약사용 약국 세무 책자)
+    if (statSync(p).isDirectory()) return f === "_astro" || p === join(DIST, "booklet") ? [] : htmlFiles(p);
     return f.endsWith(".html") ? [p] : [];
   });
 }
@@ -115,6 +116,15 @@ test("5단계: '다음 단계에서 채웁니다' 자리가 남지 않고, 서�
     assert.ok(s.deadlines.length > 0, s.slug);
     for (const d of s.deadlines) assert.ok(h.includes(d.law), `${s.slug}: ${d.law}`);
   }
+});
+
+test("책자(public/booklet): 대표 이름 앞·뒤 「세무사」 없음 · 예전 사무소 이름 없음 · 바깥 글꼴·스크립트 없음", { skip: !has }, () => {
+  const h = readFileSync(join(DIST, "booklet", "pharmacy.html"), "utf8");
+  assert.doesNotMatch(h, NAME_TITLE_RE);
+  assert.ok(!h.includes("세무법인 성수"));
+  assert.match(h, /<html lang="ko"/);
+  assert.match(h, /<link rel="canonical" href="https:\/\/semusatax\.vercel\.app\/booklet\/pharmacy">/);
+  assert.doesNotMatch(h, /<script|fonts\.googleapis/);
 });
 
 test("마무리 띠: 404 말고 모든 페이지에 하나(홈도 — 2026-10-24 2차 개편 \"하나 더 물어보세요\" 통일), 불복 서비스는 기한 문구", { skip: !has }, () => {

@@ -20,7 +20,8 @@ const ALWAYS = " 0123456789.,·:;!?'\"()[]-–—…%/&+·「」『』세무회�
 function htmlFiles(dir) {
   return readdirSync(dir).flatMap((f) => {
     const p = join(dir, f);
-    if (statSync(p).isDirectory()) return f === "_astro" || f === "fonts" ? [] : htmlFiles(p);
+    // booklet/: 사이트 제목 글꼴을 쓰지 않는 책자 문서(public/booklet) — 글자를 더하지 않는다
+    if (statSync(p).isDirectory()) return f === "_astro" || f === "fonts" || f === "booklet" ? [] : htmlFiles(p);
     return f.endsWith(".html") ? [p] : [];
   });
 }
