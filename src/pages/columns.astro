@@ -41,7 +41,7 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
   <PageHead tag="칼럼·책" photo={{ name: "own-face", w: [600, 900], ratio: "6 / 5" }} title="칼럼·책" crumbs={[{ name: "칼럼·책" }]} lead={`상속·증여, 법인, 부동산 세금을 다룬 책 ${home.booksTotal}권을 직접 썼고, 이코노미조선에 칼럼을 연재합니다.`} />
 
   <!-- 나눠 드리는 책자(public/booklet — 2026-12-13 운영자 「링크 넣기」, 병의원 책자는 같은 날 「올리기」): 사이트 쪽이 아닌 책자 한 권 문서로 잇기만 -->
-  <section class="gut booklet-sec" aria-labelledby="h-booklet h-booklet-clinic h-booklet-academy h-booklet-restaurant h-booklet-youtuber h-booklet-vet h-booklet-rental h-booklet-retail h-booklet-nonprofit h-booklet-pro h-booklet-insurance">
+  <section class="gut booklet-sec" aria-labelledby="h-booklet h-booklet-clinic h-booklet-academy h-booklet-restaurant h-booklet-youtuber h-booklet-vet h-booklet-rental h-booklet-retail h-booklet-nonprofit h-booklet-pro h-booklet-insurance h-booklet-ecommerce h-booklet-usedcar">
     <div class="wrap booklet-in">
       <div>
         <span class="tag">나눠 드리는 책자</span>
@@ -119,6 +119,20 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
         <p class="booklet-x">3.3% 원천징수와 사업소득 연말정산, 5월 종합소득세 신고가 필요한 경우, 장부와 경비, 연금계좌와 IRP, ISA, 노란우산과 해촉까지 위촉 보험설계사께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
       </div>
       <a class="btn btn-moss" href="/booklet/insurance">책자 읽기</a>
+    </div>
+    <div class="wrap booklet-in">
+      <div>
+        <h2 class="sec-h" id="h-booklet-ecommerce">오픈마켓·스마트스토어 판매자를 위한 통신판매업 세무 길잡이</h2>
+        <p class="booklet-x">사업자등록과 통신판매업 신고, 오픈마켓 정산과 매출, 일반·간이과세와 부가가치세, 구매대행과 해외판매, 경비율과 장부, 창업감면, 현금영수증과 폐업까지 온라인 판매자께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
+      </div>
+      <a class="btn btn-moss" href="/booklet/ecommerce">책자 읽기</a>
+    </div>
+    <div class="wrap booklet-in">
+      <div>
+        <h2 class="sec-h" id="h-booklet-usedcar">매매업자·매매상사·수출업자를 위한 중고차 매매업 세무 길잡이</h2>
+        <p class="booklet-x">매매업 등록과 사업자등록, 매출과 부가가치세, 중고자동차 매입세액공제와 2026년 새 한도, 수출 영세율, 취득세 면제와 추징, 종합소득세와 감면, 현금영수증과 폐업까지 중고차 사업자께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
+      </div>
+      <a class="btn btn-moss" href="/booklet/usedcar">책자 읽기</a>
     </div>
   </section>
 
