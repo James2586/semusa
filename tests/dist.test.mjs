@@ -119,7 +119,7 @@ test("5단계: '다음 단계에서 채웁니다' 자리가 남지 않고, 서�
 });
 
 test("책자(public/booklet): 대표 이름 앞·뒤 「세무사」 없음 · 예전 사무소 이름 없음 · 바깥 글꼴·스크립트 없음", { skip: !has }, () => {
-  for (const name of ["pharmacy", "clinic", "academy", "restaurant", "youtuber", "vet"]) {
+  for (const name of ["pharmacy", "clinic", "academy", "restaurant", "youtuber", "vet", "rental"]) {
     const h = readFileSync(join(DIST, "booklet", `${name}.html`), "utf8");
     assert.doesNotMatch(h, NAME_TITLE_RE, name);
     assert.ok(!h.includes("세무법인 성수"), name);
@@ -464,8 +464,16 @@ test("동물병원 책자(2026-12-14): 칼럼 쪽 링크와 확인한 숫자", {
   assert.ok(readFileSync(join(DIST, "columns.html"), "utf8").includes('href="/booklet/vet"'));
 });
 
+test("부동산임대 책자(2026-12-14): 칼럼 쪽 링크와 법령 원문에 맞춘 숫자", { skip: !has }, () => {
+  const h = readFileSync(join(DIST, "booklet", "rental.html"), "utf8");
+  assert.match(h, /연 3\.1%\(그 전에는 3\.5%\)/);
+  assert.match(h, /공급가액의 0\.5%\(기한 뒤 1개월 안에 내면 0\.3%\)/);
+  assert.match(h, /적수가 가장 큰 주택의 보증금부터 차례로 뺍니다/);
+  assert.ok(readFileSync(join(DIST, "columns.html"), "utf8").includes('href="/booklet/rental"'));
+});
+
 test("책자 저자 줄(2026-12-14): 그 업종 책 이름 + 저자, 공저자·다른 업종 책 이름 없음", { skip: !has }, () => {
-  const want = { pharmacy: "알면 돈 버는 약국 세금의 정석", clinic: "병·의원 세무 관리", academy: "학원 세무 관리", restaurant: "알면 돈 버는 음식점 세금의 정석", youtuber: "크리에이터를 위한 유튜버 세무 관리", vet: "동물병원 세무 관리" };
+  const want = { pharmacy: "알면 돈 버는 약국 세금의 정석", clinic: "병·의원 세무 관리", academy: "학원 세무 관리", restaurant: "알면 돈 버는 음식점 세금의 정석", youtuber: "크리에이터를 위한 유튜버 세무 관리", vet: "동물병원 세무 관리", rental: "알면 돈 버는 임대사업자 세금의 정석" };
   for (const [n, book] of Object.entries(want)) {
     const h = readFileSync(join(DIST, "booklet", `${n}.html`), "utf8");
     assert.doesNotMatch(h, /공저자/, n);
