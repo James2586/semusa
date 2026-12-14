@@ -119,7 +119,7 @@ test("5단계: '다음 단계에서 채웁니다' 자리가 남지 않고, 서�
 });
 
 test("책자(public/booklet): 대표 이름 앞·뒤 「세무사」 없음 · 예전 사무소 이름 없음 · 바깥 글꼴·스크립트 없음", { skip: !has }, () => {
-  for (const name of ["pharmacy", "clinic", "academy", "restaurant"]) {
+  for (const name of ["pharmacy", "clinic", "academy", "restaurant", "youtuber"]) {
     const h = readFileSync(join(DIST, "booklet", `${name}.html`), "utf8");
     assert.doesNotMatch(h, NAME_TITLE_RE, name);
     assert.ok(!h.includes("세무법인 성수"), name);
@@ -448,8 +448,16 @@ test("책자 정정(2026-12-14): 소기업 매출 기준이 중소기업기본�
   assert.match(read("restaurant"), /상시 근로자 100명 미만\(2026년 12월 31일까지는 50명 미만\)/);
 });
 
+test("유튜버 책자(2026-12-14): 칼럼 쪽 링크와 확인한 숫자", { skip: !has }, () => {
+  const h = readFileSync(join(DIST, "booklet", "youtuber.html"), "utf8");
+  assert.match(h, /940306\(1인 미디어 콘텐츠 창작자, 부가가치세 면세\)/);
+  assert.match(h, /2024년 2월 29일/);
+  assert.match(h, /0\.66%/);
+  assert.ok(readFileSync(join(DIST, "columns.html"), "utf8").includes('href="/booklet/youtuber"'));
+});
+
 test("책자 저자 줄(2026-12-14): 그 업종 책 이름 + 저자, 공저자·다른 업종 책 이름 없음", { skip: !has }, () => {
-  const want = { pharmacy: "알면 돈 버는 약국 세금의 정석", clinic: "병·의원 세무 관리", academy: "학원 세무 관리", restaurant: "알면 돈 버는 음식점 세금의 정석" };
+  const want = { pharmacy: "알면 돈 버는 약국 세금의 정석", clinic: "병·의원 세무 관리", academy: "학원 세무 관리", restaurant: "알면 돈 버는 음식점 세금의 정석", youtuber: "크리에이터를 위한 유튜버 세무 관리" };
   for (const [n, book] of Object.entries(want)) {
     const h = readFileSync(join(DIST, "booklet", `${n}.html`), "utf8");
     assert.doesNotMatch(h, /공저자/, n);
