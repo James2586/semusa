@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>비영리법인 실무자를 위한 비영리법인 세무 길잡이 | 하나 더 세무회계 사무소</title>
+<meta name="description" content="비영리법인 담당자께 드리는 세무 안내 책자. 설립과 고유번호, 수익사업 판단과 법인세, 고유목적사업준비금, 부가가치세와 계산서, 원천징수와 지급명세서, 기부금단체·공익법인 의무와 출연재산 사후관리, 지방세 감면과 추징까지 쉽게 정리했습니다. 하나 더 세무회계 사무소 성광호 세무전문가.">
+<link rel="canonical" href="https://semusatax.vercel.app/booklet/nonprofit">
+<meta property="og:type" content="article">
+<meta property="og:title" content="비영리법인 실무자를 위한 비영리법인 세무 길잡이">
+<meta property="og:description" content="비영리법인 담당자께 드리는 세무 안내 책자. 설립과 고유번호, 수익사업 판단과 법인세, 고유목적사업준비금, 부가가치세와 계산서, 원천징수와 지급명세서, 기부금단체·공익법인 의무와 출연재산 사후관리, 지방세 감면과 추징까지 쉽게 정리했습니다. 하나 더 세무회계 사무소 성광호 세무전문가.">
+<meta property="og:url" content="https://semusatax.vercel.app/booklet/nonprofit">
+<meta property="og:image" content="https://semusatax.vercel.app/og.png">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="/favicon-32.png" type="image/png">
+
+<style>
+:root{color-scheme:light dark;--moss:#1E3A2A;--moss2:#2C5040;--gold:#C4993C;--goldhi:#E8C46A;--gs:light-dark(#F5EDD4,#2a2617);--bg:light-dark(#ffffff,#0f1712);--ink:light-dark(#151915,#E9ECE6);--muted:light-dark(#545D56,#A9B2AB);--line:light-dark(rgba(21,25,21,.14),rgba(233,236,230,.16));--zebra:light-dark(#F2F3EE,#17211b);--hd:light-dark(#1E3A2A,#9FD0B2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+img,svg{max-width:100%}
+.scroll{overflow-x:auto;margin:14px 0}
+/* cover */
+.cover{background:var(--moss);color:#F2F3EE}
+.cover .art{display:block;width:100%;height:auto}
+.cv{padding:28px max(5vw,16px) 36px;max-width:1240px;margin:0 auto}
+.cv .yr{color:var(--goldhi);font-weight:700;font-size:15px;margin:0}
+.cv h1{font-family:"Noto Serif KR",serif;font-weight:900;font-size:clamp(34px,6.4vw,52px);line-height:1.12;margin:10px 0 12px;letter-spacing:-.02em}
+.cv .sub{font-size:18px;margin:0 0 22px;color:#DCE3DC}
+.cv ol{list-style:none;padding:0;margin:0 0 26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px 18px;border-top:1px solid rgba(232,196,106,.45);padding-top:14px}
+.cv ol li{font-size:14.5px;color:#DCE3DC}.cv ol b{color:var(--goldhi);font-weight:700;margin-right:6px}
+.who{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:flex-end;border-top:1px solid rgba(242,243,238,.25);padding-top:16px}
+.who .au{font-family:"Noto Serif KR",serif;font-weight:700;font-size:22px}
+.who .au small{display:block;font-family:"Noto Sans KR",sans-serif;font-weight:400;font-size:13.5px;color:#C8D1C9;margin-top:2px}
+.logo{font-family:"Noto Serif KR",serif;font-weight:900;font-size:22px;white-space:nowrap}
+.logo i{font-style:normal;color:var(--goldhi);font-weight:400}
+.logo span{font-family:"Noto Sans KR",sans-serif;font-weight:500;font-size:14px;color:#C8D1C9;border-left:1px solid rgba(242,243,238,.35);padding-left:9px;margin-left:8px}
+.ofc{font-size:13.5px;color:#C8D1C9;line-height:1.6;margin-top:6px}
+.note{font-size:13px;color:#AEBBB1;margin:18px 0 0}
+/* toc and body */
+.wrap{max-width:820px;margin:0 auto;padding:0 max(5vw,16px) 64px}
+.toc{background:#E8EBE3;border-radius:16px;padding:26px clamp(14px,3vw,30px) 30px;margin:40px 0}.toc .th h2{font-family:'Noto Serif KR',serif;font-weight:900;color:#1E3A2A;font-size:34px;margin:0}.toc .th p{margin:2px 0 18px;color:#545D56;font-size:15px}.card{background:#fff;border-radius:14px;padding:20px clamp(14px,3vw,26px);columns:2 300px;column-gap:34px;color:#151915}.blk{break-inside:avoid;margin:0 0 16px}.bh{display:flex;align-items:center;gap:10px;text-decoration:none;color:#1E3A2A;border-bottom:2px solid #1E3A2A;padding-bottom:5px;margin-bottom:5px}.bd{flex:none;min-width:30px;height:30px;padding:0 6px;border-radius:8px;background:#1E3A2A;color:#E8C46A;font:700 15px/30px 'Noto Serif KR',serif;text-align:center}.bd.sm{background:#C4993C;color:#fff}.bt{flex:1;font-weight:700;font-size:17px}.bh b{color:#C4993C;font-weight:700;min-width:1.4em;text-align:right}.th{position:relative}.tart{position:absolute;right:0;top:-6px;width:150px;height:auto}.blk ul{list-style:none;margin:0;padding:0}.blk li a{display:flex;align-items:flex-end;gap:6px;text-decoration:none;color:#151915;font-size:14.5px;padding:2px 0}.blk li a i{flex:1;height:0;border-bottom:1px dotted #9aa39c;margin-bottom:.5em}.blk li a b{font-weight:500;color:#545D56;min-width:1.4em;text-align:right}
+.ch h2{font-family:"Noto Serif KR",serif;font-weight:900;color:var(--hd);font-size:clamp(28px,4.5vw,38px);line-height:1.2;margin:64px 0 18px;padding-bottom:12px;border-bottom:3px solid var(--gold)}
+.ch h3{color:var(--hd);font-size:21px;margin:34px 0 10px;line-height:1.4}
+.ch h4{font-size:17px;margin:24px 0 6px;line-height:1.45}
+.ch p{margin:0 0 12px}
+.ch ul,.ch ol{padding-left:1.3em;margin:0 0 12px}
+.ch li{margin:3px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.55}
+th{background:var(--moss);color:#F2F3EE;font-weight:700;text-align:left;padding:7px 10px;vertical-align:bottom}
+td{padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even) td{background:var(--zebra)}
+blockquote{margin:14px 0;padding:10px 16px;background:var(--gs);border-left:4px solid var(--gold)}
+figure{margin:0}.banner{margin:0 0 20px}.banner svg{display:block;width:100%;height:auto;border-radius:14px}.dia{margin:18px 0 20px;background:#F7F8F4;border-radius:12px;padding:12px 12px 10px}.dia svg{display:block;width:100%;height:auto}.dia figcaption{font-size:13.5px;color:#545D56;margin-top:6px;line-height:1.5}
+.div{background:#1E3A2A;color:#F2F3EE;border-radius:16px;padding:28px clamp(18px,4vw,40px) 24px;margin:72px 0 28px}.div .dn{font-family:'Noto Serif KR',serif;font-weight:900;color:#E8C46A;font-size:clamp(40px,8vw,64px);line-height:1;margin:0}.div .dt{font-family:'Noto Serif KR',serif;font-weight:900;font-size:clamp(28px,5vw,42px);line-height:1.15;margin:6px 0 20px;color:#F2F3EE;border:0;padding:0}.div .banner{margin:0 0 18px}.dl{list-style:none;padding:0;margin:0;columns:2 220px;column-gap:28px}.dl li{break-inside:avoid;padding:6px 0;border-bottom:1px solid rgba(232,196,106,.3)}.dl a{color:#F2F3EE;text-decoration:none;font-size:15.5px}
+.end{border-top:1px solid var(--line);margin-top:56px;padding-top:18px;color:var(--muted);font-size:14px}
+@media (min-width:900px){.cover{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:stretch}.cover .art{height:100%;object-fit:cover}.cv{padding:48px 48px 40px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 7px}}
+@page{size:A4;margin:15mm 15mm 16mm;@bottom-center{content:counter(page);font:9pt "Noto Sans KR";color:#545D56}@top-right{content:"비영리법인 실무자를 위한 비영리법인 세무 길잡이";font:8pt "Noto Sans KR";color:#8A938C}}
+@page tocp{margin:0;@bottom-center{content:none}@top-right{content:none}}
+@page divider{margin:0;@bottom-center{content:none}@top-right{content:none}}
+@page:first{margin:0;@bottom-center{content:none}@top-right{content:none}}
+@media print{
+  :root{color-scheme:light}
+  body{font-size:9.8pt;line-height:1.62;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cover{display:block;position:relative;height:297mm;break-after:page;overflow:hidden}
+  .cover .art{flex:none;height:136.5mm;width:210mm}
+  .cv{display:block;padding:11mm 16mm 0;max-width:none;margin:0}.who{position:absolute;left:16mm;right:16mm;bottom:11mm}
+  .cv h1{font-size:38pt}.cv .sub{font-size:13pt}.cv ol{display:block;column-count:2;column-gap:10mm;margin-bottom:0}.cv ol li{margin:0 0 1.2mm}.cv ol li{font-size:10pt}
+  .wrap{max-width:none;padding:0}
+  .toc{page:tocp;break-after:page;height:297mm;margin:0;border-radius:0;padding:16mm 15mm 12mm}.toc .th h2{font-size:28pt}.tart{width:52mm;top:-4mm}.toc .th p{font-size:10pt;margin:1mm 0 6mm}.card{padding:7mm 7mm 3mm;column-gap:9mm;columns:2}.blk{margin:0 0 4.2mm}.bh{padding-bottom:1.2mm;margin-bottom:1.2mm}.bd{min-width:7mm;height:7mm;font-size:10pt;line-height:7mm;border-radius:2mm}.bt{font-size:11pt}.bh b{font-size:10pt}.blk li a{font-size:8.6pt;padding:.35mm 0}
+  .toc .t2 a{font-size:11pt;margin-top:5px}.toc .t3 a{font-size:9.6pt;padding:1px 0 1px 1.4em}.toc a b{font-size:9.6pt}
+  .ch h2{margin:0 0 7mm;font-size:24pt}
+  #c0 h2#s2{break-before:avoid;margin-top:9mm}
+  .ch h3{font-size:13.5pt;margin:7mm 0 2.5mm;break-after:avoid}
+  .ch h4{font-size:11pt;margin:4.5mm 0 1.5mm;break-after:avoid}
+  .scroll{overflow:visible}
+  table{font-size:8.8pt}th{padding:4px 7px}td{padding:3.5px 7px}tr,blockquote{break-inside:avoid}
+  p{orphans:2;widows:2}
+  .end{font-size:9pt}
+  .div{page:divider;height:297mm;margin:0;border-radius:0;padding:34mm 18mm 20mm;break-before:page;break-after:page}.div .dn{font-size:66pt}.div .dt{font-size:34pt;margin:3mm 0 12mm}.div .banner svg{width:174mm;height:auto;border-radius:6mm}.div .banner{margin:0 0 12mm}.dl{columns:1}.dl li{padding:2.6mm 0}.dl a{font-size:12pt}
+  .ch h2{break-before:avoid}.dia{break-inside:avoid;margin:4mm 0;padding:3mm}.dia figcaption{font-size:8.4pt}
+}
+
+.gift{border:1px solid var(--line);border-radius:16px;margin:40px 0 0;padding:36px clamp(18px,5vw,56px) 40px;text-align:center;background:var(--bg)}
+.gift svg{display:block;width:150px;height:auto;margin:0 auto 18px}
+.gift .gt{font-family:"Noto Serif KR",serif;font-weight:700;font-size:clamp(22px,3.6vw,30px);color:var(--hd);margin:0 0 6px;line-height:1.6}
+.gift .gt u{display:inline-block;min-width:7em;text-decoration:none;border-bottom:1.5px solid var(--gold);margin:0 .3em}
+.gift .gm{color:var(--muted);font-size:15.5px;max-width:30em;margin:14px auto 30px;line-height:1.8}
+.gift dl{display:grid;grid-template-columns:auto minmax(9em,15em);gap:14px 14px;justify-content:center;align-items:end;margin:0;font-size:15px;color:var(--muted)}
+.gift dt{text-align:right}.gift dd{margin:0;border-bottom:1px solid var(--line);height:1.6em}
+.gift .gfrom{margin:34px 0 0;font-size:13.5px;color:var(--muted)}
+@page giftp{margin:0;@bottom-center{content:none}@top-right{content:none}}
+@media print{.gift{page:giftp;break-after:page;height:297mm;margin:0;border:0;border-radius:0;padding:62mm 26mm 20mm;background:#fff}.gift svg{width:46mm;margin-bottom:12mm}.gift .gt{font-size:22pt}.gift .gm{font-size:11pt;margin:9mm auto 22mm}.gift dl{font-size:11pt;gap:9mm 6mm;grid-template-columns:auto 70mm}.gift .gfrom{position:absolute;left:0;right:0;bottom:18mm;font-size:9pt}}
+@media print{.toc{padding:13mm 14mm 8mm}.toc .th p{margin:1mm 0 4mm}.card{padding:5mm 6mm 1mm;column-gap:8mm}.blk{margin:0 0 2.6mm}.bh{padding-bottom:.8mm;margin-bottom:.8mm}.bt{font-size:10.4pt}.bd{min-width:6.2mm;height:6.2mm;line-height:6.2mm;font-size:9pt}.blk li a{font-size:8.3pt;padding:0;line-height:1.5}.blk li a b{font-size:8.3pt}}
+</style>
+</head>
+<body>
+<header class="cover"><svg class="art" viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="기둥이 있는 비영리법인 건물과 모금함, 기부금영수증, 사람들과 동전이 놓인 거리 그림"><defs><linearGradient id="nsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C5040"/><stop offset="1" stop-color="#1E3A2A"/></linearGradient></defs><rect width="800" height="520" fill="url(#nsky)"/><circle cx="650" cy="140" r="150" fill="#C4993C" opacity=".22"/><circle cx="650" cy="140" r="96" fill="#C4993C" opacity=".28"/><g fill="#3B6352" opacity=".55"><rect x="20" y="230" width="90" height="210" rx="4"/><rect x="640" y="250" width="70" height="190" rx="4"/><rect x="716" y="210" width="84" height="230"/></g><rect x="0" y="440" width="800" height="80" fill="#16301F"/><rect x="0" y="440" width="800" height="4" fill="#C4993C" opacity=".5"/><rect x="46" y="58" width="196" height="64" rx="10" fill="#1E3A2A" stroke="#C4993C" stroke-width="3"/><text x="144" y="100" text-anchor="middle" font-family="'Noto Serif KR',serif" font-weight="900" font-size="26" fill="#F2F3EE" letter-spacing="4">비영리</text><rect x="156" y="296" width="280" height="150" fill="#0F2216" opacity=".3"/><path d="M138 290L290.0 246L442 290z" fill="#C4993C"/><rect x="144" y="290" width="292" height="16" fill="#D9C08A"/><rect x="150" y="306" width="280" height="134" fill="#F2F3EE"/><rect x="168.0" y="316" width="14" height="110" fill="#E3E8E1"/><rect x="229.0" y="316" width="14" height="110" fill="#E3E8E1"/><rect x="290.0" y="316" width="14" height="110" fill="#E3E8E1"/><rect x="351.0" y="316" width="14" height="110" fill="#E3E8E1"/><rect x="412.0" y="316" width="14" height="110" fill="#E3E8E1"/><rect x="140" y="430" width="300" height="12" fill="#C9CFC6"/><rect x="228.0" y="330" width="124" height="26" rx="4" fill="#1E3A2A"/><text x="290.0" y="348" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="13" fill="#E8C46A">비영리법인</text><rect x="474" y="370" width="80" height="70" rx="6" fill="#0F2216" opacity=".3"/><rect x="470" y="366" width="80" height="70" rx="6" fill="#5E9C7A"/><rect x="494" y="374" width="32" height="6" rx="3" fill="#16301F"/><path transform="translate(496 390) scale(0.7)" d="M0 8C0-4 18-6 20 6C22-6 40-4 40 8C40 22 20 32 20 36C20 32 0 22 0 8z" fill="#E8C46A"/><text x="510" y="430" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12" fill="#F2F3EE">기부</text><path transform="translate(560 330) scale(1.2)" d="M0 8C0-4 18-6 20 6C22-6 40-4 40 8C40 22 20 32 20 36C20 32 0 22 0 8z" fill="#D9826B"/><g transform="rotate(6 675.0 275.0)"><rect x="606" y="206" width="150" height="150" rx="6" fill="#0F2216" opacity=".35"/><rect x="600" y="200" width="150" height="150" rx="6" fill="#fff"/><rect x="600" y="200" width="150" height="30" rx="6" fill="#F5EDD4"/><text x="612" y="221" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">기부금영수증</text><rect x="614" y="242" width="122" height="6" rx="3" fill="#D5DBD3"/><rect x="614" y="258" width="92" height="6" rx="3" fill="#D5DBD3"/><rect x="614" y="274" width="122" height="6" rx="3" fill="#D5DBD3"/><rect x="614" y="290" width="92" height="6" rx="3" fill="#D5DBD3"/><rect x="614" y="306" width="122" height="6" rx="3" fill="#D5DBD3"/><rect x="614" y="322" width="92" height="6" rx="3" fill="#D5DBD3"/></g><g transform="translate(500 440) scale(1.0)"><ellipse cx="0" cy="2" rx="26" ry="4" fill="#0F2216" opacity=".35"/><path d="M-24 0v-34q0-22 24-22q24 0 24 22v34z" fill="#5E9C7A"/><circle cx="0" cy="-74" r="18" fill="#F1C9A5"/><path d="M-18 -76q0-20 18-20q18 0 18 20q-6-10-18-10q-12 0-18 10z" fill="#1E3A2A"/><circle cx="-6" cy="-73" r="2" fill="#2A2F2B"/><circle cx="6" cy="-73" r="2" fill="#2A2F2B"/><path d="M-5 -66q5 4 10 0" fill="none" stroke="#2A2F2B" stroke-width="1.6" stroke-linecap="round"/></g><g transform="translate(570 440) scale(0.9)"><ellipse cx="0" cy="2" rx="26" ry="4" fill="#0F2216" opacity=".35"/><path d="M-24 0v-34q0-22 24-22q24 0 24 22v34z" fill="#C4993C"/><circle cx="0" cy="-74" r="18" fill="#F1C9A5"/><path d="M-18 -76q0-20 18-20q18 0 18 20q-6-10-18-10q-12 0-18 10z" fill="#6E5A3A"/><circle cx="-6" cy="-73" r="2" fill="#2A2F2B"/><circle cx="6" cy="-73" r="2" fill="#2A2F2B"/><path d="M-5 -66q5 4 10 0" fill="none" stroke="#2A2F2B" stroke-width="1.6" stroke-linecap="round"/></g><ellipse cx="110" cy="492" rx="24" ry="6.0" fill="#E8C46A" stroke="#9C7426"/><rect x="86" y="484" width="48" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="110" cy="484" rx="24" ry="6.0" fill="#E8C46A" stroke="#9C7426"/><rect x="86" y="476" width="48" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="110" cy="476" rx="24" ry="6.0" fill="#E8C46A" stroke="#9C7426"/><rect x="86" y="468" width="48" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="110" cy="468" rx="24" ry="6.0" fill="#E8C46A" stroke="#9C7426"/><rect x="86" y="460" width="48" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="110" cy="460" rx="24" ry="6.0" fill="#E8C46A" stroke="#9C7426"/><rect x="86" y="452" width="48" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="110" cy="452" rx="24" ry="6.0" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="170" cy="496" rx="22" ry="5.5" fill="#E8C46A" stroke="#9C7426"/><rect x="148" y="488" width="44" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="170" cy="488" rx="22" ry="5.5" fill="#E8C46A" stroke="#9C7426"/><rect x="148" y="480" width="44" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="170" cy="480" rx="22" ry="5.5" fill="#E8C46A" stroke="#9C7426"/><rect x="148" y="472" width="44" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="170" cy="472" rx="22" ry="5.5" fill="#E8C46A" stroke="#9C7426"/><circle cx="60" cy="480" r="22" fill="#E8C46A" stroke="#9C7426" stroke-width="2.5"/><circle cx="60" cy="480" r="16" fill="none" stroke="#9C7426" stroke-width="1.5"/><text x="60" y="488.36" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="22.0" fill="#7A5A1A">₩</text></svg><div class="cv">
+<p class="yr">2026년 귀속 · 2027년 신고 기준</p>
+<h1>비영리법인 실무자를 위한<br>비영리법인 세무 길잡이</h1>
+<p class="sub">설립부터 수익사업·공익법인 의무까지, 비영리법인 담당자가 꼭 알아야 할 세금</p>
+<ol><li><b>1장</b>설립과 등록</li><li><b>2장</b>수익사업과 법인세</li><li><b>3장</b>고유목적사업준비금</li><li><b>4장</b>부가가치세와 계산서</li><li><b>5장</b>원천징수와 지급명세서</li><li><b>6장</b>기부금단체와 공익법인</li><li><b>7장</b>지방세 감면과 추징</li><li><b>부록</b>자주 묻는 질문과 용어 풀이</li></ol>
+<div class="who"><div class="au">성광호 세무전문가<small>「비영리법인 세금의 정석」 저자 · 이코노미조선 칼럼니스트</small></div>
+<div><div class="logo">하나 더<i>+</i><span>세무회계 사무소</span></div>
+<div class="ofc">서울시 송파구 법원로 128, 3층 에이동 319호<br>전화 02-430-3251 · sungtax@kakao.com</div></div></div>
+</div></header>
+<div class="wrap">
+<section class="gift" aria-label="선물하는 쪽"><svg viewBox="0 0 200 170" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="100" cy="160" rx="78" ry="7" fill="#1E3A2A" opacity=".12"/><rect x="36" y="70" width="128" height="88" rx="8" fill="#1E3A2A"/><rect x="28" y="52" width="144" height="28" rx="7" fill="#2C5040"/><rect x="90" y="52" width="20" height="106" fill="#C4993C"/><path d="M100 52c-10-26-42-34-46-14-3 15 24 16 46 14z" fill="#E8C46A" stroke="#9C7426" stroke-width="2"/><path d="M100 52c10-26 42-34 46-14 3 15-24 16-46 14z" fill="#E8C46A" stroke="#9C7426" stroke-width="2"/><circle cx="100" cy="50" r="8" fill="#C4993C" stroke="#9C7426" stroke-width="2"/><path transform="translate(48 112) scale(0.6)" d="M0 8C0-4 18-6 20 6C22-6 40-4 40 8C40 22 20 32 20 36C20 32 0 22 0 8z" fill="#E8C46A"/></svg>
+<p class="gt">소중한<u>&nbsp;</u>담당자님께<br>이 책을 드립니다</p>
+<p class="gm">좋은 일을 하는 법인일수록 세금과 보고 기한을 놓치기 쉽습니다. 신고와 공시 걱정은 이 책과 저희에게 맡겨 주세요. 설립부터 공익법인 의무까지 담당자님 곁에서 함께하겠습니다.</p>
+<dl><dt>드리는 사람</dt><dd></dd><dt>드린 날</dt><dd></dd></dl>
+<p class="gfrom">하나 더 세무회계 사무소 · 성광호 세무전문가</p>
+</section>
+<nav class="toc" aria-label="차례"><div class="th"><svg class="tart" viewBox="0 0 220 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="110" cy="112" rx="96" ry="6" fill="#1E3A2A" opacity=".15"/><path d="M8 46L66 18L124 46z" fill="#C4993C"/><rect x="12" y="46" width="108" height="10" fill="#D9C08A"/><rect x="16" y="56" width="100" height="50" fill="#F2F3EE" stroke="#1E3A2A" stroke-width="2"/><rect x="24" y="60" width="8" height="44" fill="#C9CFC6"/><rect x="46" y="60" width="8" height="44" fill="#C9CFC6"/><rect x="68" y="60" width="8" height="44" fill="#C9CFC6"/><rect x="90" y="60" width="8" height="44" fill="#C9CFC6"/><rect x="112" y="60" width="8" height="44" fill="#C9CFC6"/><rect x="10" y="104" width="112" height="6" fill="#9AA39B"/><g transform="translate(132 56)"><rect x="0" y="0" width="44" height="40" rx="4" fill="#5E9C7A"/><rect x="14" y="5" width="16" height="4" rx="2" fill="#16301F"/><path transform="translate(12 16) scale(0.5)" d="M0 8C0-4 18-6 20 6C22-6 40-4 40 8C40 22 20 32 20 36C20 32 0 22 0 8z" fill="#E8C46A"/></g><g transform="rotate(6 196 80)"><rect x="174" y="50" width="40" height="56" rx="4" fill="#fff" stroke="#1E3A2A" stroke-width="2"/><rect x="174" y="50" width="40" height="12" rx="4" fill="#E8C46A"/><path d="M181 72h26M181 82h20M181 92h26" stroke="#C9CFC6" stroke-width="4" stroke-linecap="round"/></g></svg><h2>차례</h2><p>설립에서 공익법인 의무까지, 필요한 장을 바로 찾아보세요</p></div><div class="card">
+<div class="blk"><a class="bh" href="#s1"><span class="bd sm">·</span><span class="bt">머리말</span><b>4</b></a></div>
+<div class="blk"><a class="bh" href="#s2"><span class="bd sm">·</span><span class="bt">한눈에 보는 비영리법인 세무 달력</span><b>4</b></a></div>
+<div class="blk"><a class="bh" href="#vs3"><span class="bd">1</span><span class="bt">설립과 등록</span><b>5</b></a><ul><li><a href="#s4"><span>1. 세법상 비영리법인</span><i></i><b>6</b></a></li><li><a href="#s7"><span>2. 설립신고와 고유번호</span><i></i><b>6</b></a></li><li><a href="#s8"><span>3. 수익사업 개시신고와 사업자등록</span><i></i><b>6</b></a></li><li><a href="#s11"><span>4. 장부와 증빙</span><i></i><b>7</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs14"><span class="bd">2</span><span class="bt">수익사업과 법인세</span><b>8</b></a><ul><li><a href="#s15"><span>1. 무엇이 수익사업인가</span><i></i><b>9</b></a></li><li><a href="#s18"><span>2. 고유목적사업에 쓰던 자산을 팔 때</span><i></i><b>10</b></a></li><li><a href="#s19"><span>3. 구분경리</span><i></i><b>10</b></a></li><li><a href="#s20"><span>4. 세율과 신고</span><i></i><b>10</b></a></li><li><a href="#s23"><span>5. 이자소득은 신고하지 않아도 됩니다</span><i></i><b>11</b></a></li><li><a href="#s24"><span>6. 부동산·주식 양도는 양도소득세 방식도 됩니다</span><i></i><b>11</b></a></li><li><a href="#s25"><span>7. 중간예납과 법인지방소득세</span><i></i><b>11</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs28"><span class="bd">3</span><span class="bt">고유목적사업준비금</span><b>12</b></a><ul><li><a href="#s29"><span>1. 얼마까지 쌓을 수 있나</span><i></i><b>13</b></a></li><li><a href="#s32"><span>2. 무엇에 써야 하나</span><i></i><b>14</b></a></li><li><a href="#s36"><span>3. 5년 안에 쓰지 못하면</span><i></i><b>14</b></a></li><li><a href="#s37"><span>4. 다른 감면과 함께 받을 수 있나</span><i></i><b>15</b></a></li><li><a href="#s38"><span>5. 수익사업 소득 100%까지 되는 법인</span><i></i><b>15</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs39"><span class="bd">4</span><span class="bt">부가가치세와 계산서</span><b>16</b></a><ul><li><a href="#s40"><span>1. 비영리법인도 부가가치세를 냅니다</span><i></i><b>17</b></a></li><li><a href="#s41"><span>2. 면세되는 공급</span><i></i><b>17</b></a></li><li><a href="#s44"><span>3. 사업자등록과 신고 시기</span><i></i><b>18</b></a></li><li><a href="#s48"><span>4. 계산서와 합계표</span><i></i><b>18</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs52"><span class="bd">5</span><span class="bt">원천징수와 지급명세서</span><b>20</b></a><ul><li><a href="#s53"><span>1. 원천징수하고 다음 달 10일에 냅니다</span><i></i><b>21</b></a></li><li><a href="#s54"><span>2. 소득별 원천징수 세율</span><i></i><b>21</b></a></li><li><a href="#s55"><span>3. 강사료와 일용직 계산</span><i></i><b>21</b></a></li><li><a href="#s58"><span>4. 지급명세서와 간이지급명세서</span><i></i><b>22</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs60"><span class="bd">6</span><span class="bt">기부금단체와 공익법인</span><b>24</b></a><ul><li><a href="#s61"><span>1. 일반기부금단체의 의무</span><i></i><b>25</b></a></li><li><a href="#s62"><span>2. 기부금영수증</span><i></i><b>25</b></a></li><li><a href="#s63"><span>3. 공익법인의 출연재산 사후관리</span><i></i><b>26</b></a></li><li><a href="#s65"><span>4. 규모별 의무와 가산세</span><i></i><b>27</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs67"><span class="bd">7</span><span class="bt">지방세 감면과 추징</span><b>29</b></a><ul><li><a href="#s68"><span>1. 감면에서 말하는 수익사업</span><i></i><b>30</b></a></li><li><a href="#s69"><span>2. 법인 종류별 감면</span><i></i><b>30</b></a></li><li><a href="#s70"><span>3. 감면받아도 15%는 내는 경우</span><i></i><b>30</b></a></li><li><a href="#s71"><span>4. 추징</span><i></i><b>31</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs72"><span class="bd">부록</span><span class="bt">자주 묻는 질문과 용어 풀이</span><b>32</b></a><ul><li><a href="#s73"><span>자주 묻는 질문</span><i></i><b>33</b></a></li><li><a href="#s81"><span>용어 풀이</span><i></i><b>33</b></a></li></ul></div>
+</div></nav>
+<main>
+<section class="ch" id="c0"><h2 id="s1">머리말</h2>
+<p>비영리법인에서 회계와 세무를 맡은 담당자를 위해 쓴 책입니다. 2026년 12월 현재 시행 중인 법령을 기준으로 했습니다.</p>
+<p>비영리법인은 "세금이 없는 법인"이 아닙니다. 고유목적사업에는 법인세가 없지만, 예금 이자나 임대료, 카페나 교육 프로그램 같은 수익사업에는 법인세가 붙고(2장), 그 소득의 일부를 고유목적사업준비금으로 미리 떼어 둘 수 있습니다(3장). 과세되는 재화나 용역을 팔면 영리법인과 똑같이 부가가치세 사업자가 되고(4장), 직원과 강사에게 돈을 주면 원천징수 의무가 생깁니다(5장). 공익법인과 기부금단체는 출연재산과 기부금에 대한 공시·보고 의무가 따로 있고, 기한을 놓치면 산출세액이 없어도 가산세가 나옵니다(6장).</p>
+<p>법령은 해마다 바뀌니 신고 전에 그해 기준을 다시 확인하고, 개별 판단은 세무 전문가와 상의하세요.</p>
+<h2 id="s2">한눈에 보는 비영리법인 세무 달력</h2>
+<p>12월 결산법인이 수익사업과 부가가치세 과세사업을 함께 하고 직원을 둔 경우입니다. 기한이 주말·공휴일이면 다음 영업일까지입니다.</p>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>언제</th>
+<th class="nw">할 일</th>
+<th class="nw">이 책에서</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">매월 10일</td>
+<td>원천세와 지방소득세 특별징수분 납부(반기납부 승인을 받으면 1월·7월 10일)</td>
+<td class="nw">5장 1절</td>
+</tr>
+<tr class="even">
+<td class="nw">매월 말일</td>
+<td>간이지급명세서(사업소득, 인적용역 기타소득), 일용근로 지급명세서</td>
+<td class="nw">5장 4절</td>
+</tr>
+<tr class="odd">
+<td class="nw">1월 10일</td>
+<td>전자기부금영수증 의무 법인은 지난해 받은 기부금의 전자기부금영수증 발급</td>
+<td class="nw">6장 2절</td>
+</tr>
+<tr class="even">
+<td class="nw">1월 25일</td>
+<td>부가가치세 2기 확정신고·납부</td>
+<td class="nw">4장 3절</td>
+</tr>
+<tr class="odd">
+<td class="nw">1월 말일</td>
+<td>근로소득 간이지급명세서(7~12월분)</td>
+<td class="nw">5장 4절</td>
+</tr>
+<tr class="even">
+<td class="nw">2월 10일</td>
+<td>매출·매입처별 계산서합계표, 매입처별 세금계산서합계표</td>
+<td class="nw">4장 4절</td>
+</tr>
+<tr class="odd">
+<td class="nw">2월 말일</td>
+<td>이자·배당·기타소득 지급명세서</td>
+<td class="nw">5장 4절</td>
+</tr>
+<tr class="even">
+<td class="nw">3월 10일</td>
+<td>근로·사업·퇴직소득 지급명세서(연말정산 포함)</td>
+<td class="nw">5장 4절</td>
+</tr>
+<tr class="odd">
+<td class="nw">3월 31일</td>
+<td>법인세 신고·납부(수익사업이 있는 법인)</td>
+<td class="nw">2장 4절</td>
+</tr>
+<tr class="even">
+<td class="nw">4월 25일</td>
+<td>부가가치세 1기 예정신고 또는 예정고지분 납부</td>
+<td class="nw">4장 3절</td>
+</tr>
+<tr class="odd">
+<td class="nw">4월 30일</td>
+<td>법인지방소득세 신고·납부</td>
+<td class="nw">2장 7절</td>
+</tr>
+<tr class="even">
+<td class="nw">4월 30일</td>
+<td>공익법인 출연재산 보고서, 결산서류 공시, 세무확인서·감사보고서 제출</td>
+<td class="nw">6장 4절</td>
+</tr>
+<tr class="odd">
+<td class="nw">4월 30일</td>
+<td>일반기부금단체 기부금 모금액·활용실적 공개</td>
+<td class="nw">6장 1절</td>
+</tr>
+<tr class="even">
+<td class="nw">6월 30일</td>
+<td>기부금영수증 발급합계표 제출(전자기부금영수증 발급분은 제외)</td>
+<td class="nw">6장 2절</td>
+</tr>
+<tr class="odd">
+<td class="nw">7월 25일</td>
+<td>부가가치세 1기 확정신고·납부</td>
+<td class="nw">4장 3절</td>
+</tr>
+<tr class="even">
+<td class="nw">7월 31일</td>
+<td>근로소득 간이지급명세서(1~6월분)</td>
+<td class="nw">5장 4절</td>
+</tr>
+<tr class="odd">
+<td class="nw">8월 31일</td>
+<td class="nw">법인세 중간예납</td>
+<td class="nw">2장 7절</td>
+</tr>
+<tr class="even">
+<td class="nw">10월 25일</td>
+<td>부가가치세 2기 예정신고 또는 예정고지분 납부</td>
+<td class="nw">4장 3절</td>
+</tr>
+</tbody>
+</table></div>
+<p>고유목적사업만 하고 수익사업이 이자소득뿐이면 법인세 신고를 하지 않고 원천징수로 끝낼 수 있습니다(2장 5절). 공익법인 의무는 규모와 종류에 따라 빠지는 것이 많으니 6장 4절의 표로 내 법인이 어디에 해당하는지 먼저 확인합니다. 근로소득 간이지급명세서는 2027년 지급분부터 매월 제출로 바뀝니다.</p></section>
+<section class="div" id="vs3"><p class="dn">1장</p><h2 class="dt">설립과 등록</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="기둥이 있는 비영리법인 건물과 법인 설립신고서, 고유번호증" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rb1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C5040"/><stop offset="1" stop-color="#1E3A2A"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#rb1)"/><circle cx="660" cy="70" r="110" fill="#C4993C" opacity=".18"/><circle cx="660" cy="70" r="64" fill="#C4993C" opacity=".22"/><rect x="0" y="196" width="800" height="34" fill="#16301F"/><rect x="0" y="196" width="800" height="3" fill="#C4993C" opacity=".5"/><g fill="#3B6352" opacity=".5"><rect x="560" y="110" width="50" height="86"/><rect x="616" y="80" width="64" height="116"/><rect x="686" y="120" width="40" height="76"/><rect x="730" y="96" width="56" height="100"/></g><rect x="86" y="98" width="200" height="104" fill="#0F2216" opacity=".3"/><path d="M68 92L180.0 48L292 92z" fill="#C4993C"/><rect x="74" y="92" width="212" height="16" fill="#D9C08A"/><rect x="80" y="108" width="200" height="88" fill="#F2F3EE"/><rect x="98.0" y="118" width="14" height="64" fill="#E3E8E1"/><rect x="139.0" y="118" width="14" height="64" fill="#E3E8E1"/><rect x="180.0" y="118" width="14" height="64" fill="#E3E8E1"/><rect x="221.0" y="118" width="14" height="64" fill="#E3E8E1"/><rect x="262.0" y="118" width="14" height="64" fill="#E3E8E1"/><rect x="70" y="186" width="220" height="12" fill="#C9CFC6"/><rect x="118.0" y="132" width="124" height="26" rx="4" fill="#1E3A2A"/><text x="180.0" y="150" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="13" fill="#E8C46A">비영리법인</text><g transform="rotate(-5 405.0 117.0)"><rect x="336" y="58" width="150" height="130" rx="6" fill="#0F2216" opacity=".35"/><rect x="330" y="52" width="150" height="130" rx="6" fill="#fff"/><rect x="330" y="52" width="150" height="30" rx="6" fill="#F5EDD4"/><text x="342" y="73" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">설립신고서</text><rect x="344" y="94" width="122" height="6" rx="3" fill="#D5DBD3"/><rect x="344" y="110" width="92" height="6" rx="3" fill="#D5DBD3"/><rect x="344" y="126" width="122" height="6" rx="3" fill="#D5DBD3"/><rect x="344" y="142" width="92" height="6" rx="3" fill="#D5DBD3"/><rect x="344" y="158" width="122" height="6" rx="3" fill="#D5DBD3"/></g><g transform="rotate(4 505.0 134.0)"><rect x="436" y="86" width="150" height="108" rx="6" fill="#0F2216" opacity=".35"/><rect x="430" y="80" width="150" height="108" rx="6" fill="#fff"/><rect x="430" y="80" width="150" height="30" rx="6" fill="#F5EDD4"/><text x="442" y="101" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">고유번호증</text><rect x="444" y="122" width="122" height="6" rx="3" fill="#D5DBD3"/><rect x="444" y="138" width="92" height="6" rx="3" fill="#D5DBD3"/><rect x="444" y="154" width="122" height="6" rx="3" fill="#D5DBD3"/></g><rect x="626" y="72" width="120" height="110" rx="8" fill="#0F2216" opacity=".35"/><rect x="620" y="66" width="120" height="110" rx="8" fill="#fff"/><rect x="620" y="66" width="120" height="34" rx="8" fill="#C0533F"/><rect x="620" y="88" width="120" height="12" fill="#C0533F"/><circle cx="648" cy="66" r="5" fill="#1E3A2A"/><circle cx="712" cy="66" r="5" fill="#1E3A2A"/><text x="680.0" y="90" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#fff">2개월</text><rect x="632.0" y="114" width="15.2" height="13" rx="2" fill="#D5DBD3"/><rect x="651.2" y="114" width="15.2" height="13" rx="2" fill="#C4993C"/><rect x="670.4" y="114" width="15.2" height="13" rx="2" fill="#D5DBD3"/><rect x="689.6" y="114" width="15.2" height="13" rx="2" fill="#D5DBD3"/><rect x="708.8" y="114" width="15.2" height="13" rx="2" fill="#D5DBD3"/><rect x="632.0" y="132" width="15.2" height="13" rx="2" fill="#D5DBD3"/><rect x="651.2" y="132" width="15.2" height="13" rx="2" fill="#D5DBD3"/><rect x="670.4" y="132" width="15.2" height="13" rx="2" fill="#D5DBD3"/><rect x="689.6" y="132" width="15.2" height="13" rx="2" fill="#D5DBD3"/><rect x="708.8" y="132" width="15.2" height="13" rx="2" fill="#D5DBD3"/><rect x="632.0" y="150" width="15.2" height="13" rx="2" fill="#D5DBD3"/><rect x="651.2" y="150" width="15.2" height="13" rx="2" fill="#D5DBD3"/><rect x="670.4" y="150" width="15.2" height="13" rx="2" fill="#D5DBD3"/><rect x="689.6" y="150" width="15.2" height="13" rx="2" fill="#D5DBD3"/><rect x="708.8" y="150" width="15.2" height="13" rx="2" fill="#D5DBD3"/></svg></figure><ol class="dl"><li><a href="#s4">1. 세법상 비영리법인</a></li><li><a href="#s7">2. 설립신고와 고유번호</a></li><li><a href="#s8">3. 수익사업 개시신고와 사업자등록</a></li><li><a href="#s11">4. 장부와 증빙</a></li></ol></section><section class="ch" id="c1"><h2 id="s3">1장 설립과 등록</h2>
+<p>비영리법인의 세무는 "우리 법인이 세법상 어떤 법인인가"에서 시작합니다. 이 장은 비영리내국법인의 범위, 과세되는 소득의 종류, 설립신고와 고유번호, 수익사업 개시신고와 사업자등록, 장부와 증빙 보관까지 처음 챙길 일을 정리합니다.</p>
+<h3 id="s4">1. 세법상 비영리법인</h3>
+<h4 id="s5">세 가지 비영리내국법인</h4>
+<p>법인세법은 국내에 본점이나 주사무소가 있는 법인 중 다음 셋을 비영리내국법인으로 봅니다(법인세법 제2조제2호).</p>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>구분</th>
+<th class="nw">예</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>「민법」 제32조로 설립한 법인</td>
+<td>사단법인, 재단법인</td>
+</tr>
+<tr class="even">
+<td>특별법으로 설립한 법인으로서 민법 제32조와 비슷한 목적을 가진 법인</td>
+<td>학교법인, 사회복지법인, 의료법인</td>
+</tr>
+<tr class="odd">
+<td>「국세기본법」 제13조제4항의 법인으로 보는 단체</td>
+<td>법인 등기를 하지 않은 종교단체, 동창회 등 중 요건을 갖춘 단체</td>
+</tr>
+</tbody>
+</table></div>
+<p>특별법 법인이라도 주주나 출자자에게 이익을 배당할 수 있으면 비영리법인이 아닙니다. 국가와 지방자치단체는 법인세 납세의무가 없습니다(같은 법 제3조제2항).</p>
+<h4 id="s6">과세되는 소득은 두 가지</h4>
+<p>영리법인은 각 사업연도 소득, 청산소득, 토지등 양도소득에 법인세를 내지만, 비영리법인은 각 사업연도 소득과 토지등 양도소득만 냅니다(같은 법 제4조제1항). 해산할 때 남은 재산에 청산소득 법인세가 없는 것입니다. 각 사업연도 소득도 수익사업에서 생긴 소득으로 한정됩니다(같은 조 제3항, 2장 1절).</p>
+<h3 id="s7">2. 설립신고와 고유번호</h3>
+<p>비영리법인도 설립등기를 한 날부터 2개월 안에 납세지 관할 세무서장에게 법인 설립신고를 합니다(법인세법 제109조). 수익사업이 없어 사업자등록번호를 받지 않는 법인에는 세무서가 고유번호를 매겨 줍니다(법인세법 시행령 제154조제3항). 고유번호는 원천징수 신고, 기부금영수증 발급, 금융거래에서 법인을 구분하는 번호로 씁니다.</p>
+<h3 id="s8">3. 수익사업 개시신고와 사업자등록</h3>
+<h4 id="s9">수익사업을 새로 시작하면 2개월 안에</h4>
+<p>고유목적사업만 하던 법인이 한국표준산업분류에 따른 사업 형태의 수익사업(제4조제3항제1호)이나 채권 매매(같은 항 제7호, 같은 법 시행령 제3조제3항)를 새로 시작하면, 개시일부터 2개월 안에 수익사업 개시신고를 합니다(법인세법 제110조). 신고서에는 법인 명칭, 대표자와 관리책임자, 고유목적사업, 수익사업의 종류와 개시일, 사업장을 적고, 개시일 현재의 그 수익사업 재무상태표를 붙입니다. 예금 이자나 배당만 받는 것은 개시신고 대상이 아닙니다.</p>
+<h4 id="s10">부가가치세 사업자등록은 20일 안에</h4>
+<p>카페, 주차장, 강좌처럼 부가가치세가 과세되는 재화나 용역을 공급하면 영리법인과 똑같이 사업자등록을 합니다. 사업장마다 사업 개시일부터 20일 안에 신청합니다(부가가치세법 제8조제1항, 법인세법 시행령 제154조제1항). 면세사업만 하는 경우의 등록은 4장 3절에서 다룹니다.</p>
+<figure class="dia"><svg viewBox="0 0 800 316" role="img" aria-label="설립과 등록 순서: 설립등기, 2개월 안 설립신고와 고유번호, 수익사업 개시신고 2개월, 과세사업은 20일 안 사업자등록" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="20" width="178" height="108" rx="10" fill="#E8EBE3"/><circle cx="42" cy="45" r="13" fill="#C4993C"/><text x="42" y="50" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">1</text><text x="62" y="51" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">설립등기</text><text x="36" y="78" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">주무관청 허가 후</text><text x="36" y="99" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">법원 등기</text><rect x="215" y="20" width="178" height="108" rx="10" fill="#E8EBE3"/><circle cx="237" cy="45" r="13" fill="#C4993C"/><text x="237" y="50" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">2</text><text x="257" y="51" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">설립신고</text><text x="231" y="78" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">등기일부터 2개월</text><text x="231" y="99" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">고유번호 받음</text><rect x="410" y="20" width="178" height="108" rx="10" fill="#E8EBE3"/><circle cx="432" cy="45" r="13" fill="#C4993C"/><text x="432" y="50" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">3</text><text x="452" y="51" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">수익사업 개시</text><text x="426" y="78" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">개시일부터 2개월</text><text x="426" y="99" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">재무상태표 첨부</text><rect x="605" y="20" width="178" height="108" rx="10" fill="#1E3A2A"/><circle cx="627" cy="45" r="13" fill="#C4993C"/><text x="627" y="50" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">4</text><text x="647" y="51" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#F2F3EE">사업자등록</text><text x="621" y="78" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#E8C46A">과세사업이면</text><text x="621" y="99" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#E8C46A">개시일부터 20일</text><path d="M198 74H207" stroke="#C4993C" stroke-width="3"/><path d="M205 67L213 74L205 81z" fill="#C4993C"/><path d="M393 74H402" stroke="#C4993C" stroke-width="3"/><path d="M400 67L408 74L400 81z" fill="#C4993C"/><path d="M588 74H597" stroke="#C4993C" stroke-width="3"/><path d="M595 67L603 74L595 81z" fill="#C4993C"/><rect x="20" y="146" width="370" height="100" rx="10" fill="#E8EBE3"/><text x="36" y="176" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">고유목적사업만 하면</text><text x="36" y="202" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">고유번호로 원천징수·기부금영수증</text><text x="36" y="224" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">법인세 신고 대상 수익사업 없음</text><text x="36" y="246" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">이자는 원천징수로 끝낼 수 있음</text><rect x="410" y="146" width="370" height="100" rx="10" fill="#E8C46A"/><text x="426" y="176" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">수익사업을 하면</text><text x="426" y="202" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">수익사업 장부를 따로 씀(구분경리)</text><text x="426" y="224" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">부가세 과세사업은 사업자등록</text><text x="426" y="246" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">면세사업만 하면 계산서 발급</text><rect x="20" y="260" width="760" height="40" rx="8" fill="#F2F3EE"/><text x="36" y="285" font-family="'Noto Sans KR',sans-serif" font-size="13" fill="#1E3A2A">부가가치세법으로 사업자등록을 하면 법인세법의 사업자등록도 한 것으로 봅니다.</text></svg><figcaption>1장 3절을 그림으로 본 것. 면세사업만 하는 법인의 등록은 4장 3절에서 다룹니다</figcaption></figure>
+<h3 id="s11">4. 장부와 증빙</h3>
+<h4 id="s12">수익사업은 따로 장부를 씁니다</h4>
+<p>수익사업을 하는 비영리법인은 수익사업에 속하는 자산·부채와 손익을 고유목적사업과 구분해서 경리합니다(법인세법 제113조제1항). 복식부기 장부 의무는 사업 형태의 수익사업이나 채권 매매(제4조제3항제1호·제7호)를 하는 경우에만 있습니다(같은 법 제112조). 공용 비용(사무실 임차료, 공용 직원 인건비)은 수익사업과 고유목적사업에 나눠 배분하고, 그 기준을 문서로 남겨 둡니다.</p>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>무엇을</th>
+<th class="nw">얼마 동안</th>
+<th class="nw">근거</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>법인세 신고 관련 증빙</td>
+<td>신고기한이 지난 날부터 5년</td>
+<td>법인세법 제116조</td>
+</tr>
+<tr class="even">
+<td>공익법인 장부와 증빙</td>
+<td class="nw">10년</td>
+<td>상속세 및 증여세법 제51조</td>
+</tr>
+<tr class="odd">
+<td>기부금영수증 발급명세(종이 발급분)</td>
+<td class="nw">발급일부터 5년</td>
+<td>법인세법 제112조의2</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="s13">적격증빙</h4>
+<p>수익사업 경비는 세금계산서, 계산서, 신용카드 매출전표, 현금영수증 같은 적격증빙을 받아야 손금으로 인정받기 쉽습니다. 다만 비영리법인(수익사업 부분 제외)에게서 재화나 용역을 받을 때와 거래 한 건이 3만 원 이하일 때는 적격증빙을 받지 않아도 됩니다(법인세법 제116조, 같은 법 시행령 제158조).</p></section>
+<section class="div" id="vs14"><p class="dn">2장</p><h2 class="dt">수익사업과 법인세</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="법인이 운영하는 카페와 예금 통장, 법인세 신고서, 동전" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rb2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C5040"/><stop offset="1" stop-color="#1E3A2A"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#rb2)"/><circle cx="660" cy="70" r="110" fill="#C4993C" opacity=".18"/><circle cx="660" cy="70" r="64" fill="#C4993C" opacity=".22"/><rect x="0" y="196" width="800" height="34" fill="#16301F"/><rect x="0" y="196" width="800" height="3" fill="#C4993C" opacity=".5"/><g fill="#3B6352" opacity=".5"><rect x="560" y="110" width="50" height="86"/><rect x="616" y="80" width="64" height="116"/><rect x="686" y="120" width="40" height="76"/><rect x="730" y="96" width="56" height="100"/></g><ellipse cx="155.0" cy="198" rx="97.0" ry="6" fill="#0F2216" opacity=".4"/><rect x="70" y="90" width="170" height="106" fill="#F2F3EE"/><rect x="62" y="80" width="186" height="12" rx="3" fill="#E8EBE3"/><rect x="84" y="96" width="142" height="34" rx="6" fill="#1E3A2A" stroke="#C4993C" stroke-width="2.5"/><text x="155.0" y="120" text-anchor="middle" font-family="'Noto Serif KR',serif" font-weight="900" font-size="19" fill="#F2F3EE" letter-spacing="3">카페</text><path d="M70 134h170l10 22H60z" fill="#5E9C7A"/><path d="M70.0 134h17.0l1 22h-19.0z" fill="#F2F3EE"/><path d="M104.0 134h17.0l1 22h-19.0z" fill="#F2F3EE"/><path d="M138.0 134h17.0l1 22h-19.0z" fill="#F2F3EE"/><path d="M172.0 134h17.0l1 22h-19.0z" fill="#F2F3EE"/><path d="M206.0 134h17.0l1 22h-19.0z" fill="#F2F3EE"/><rect x="84" y="164" width="71.4" height="32" fill="#9AB6C9"/><rect x="163.5" y="164" width="54.4" height="32" fill="#C9D3CB" stroke="#2C5040" stroke-width="2"/><circle cx="168.6" cy="174" r="2.5" fill="#C4993C"/><rect x="276" y="82" width="160" height="112" rx="6" fill="#0F2216" opacity=".35"/><rect x="270" y="76" width="160" height="112" rx="6" fill="#fff"/><rect x="270" y="76" width="160" height="24" rx="6" fill="#2C5040"/><text x="282" y="93" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="13" fill="#F2F3EE">장부</text><path d="M350.0 104v78" stroke="#C4993C" stroke-width="2"/><rect x="284" y="110" width="56" height="5" rx="2" fill="#C9CFC6"/><rect x="360" y="110" width="56" height="5" rx="2" fill="#9C7426" opacity=".45"/><rect x="284" y="124" width="56" height="5" rx="2" fill="#C9CFC6"/><rect x="360" y="124" width="56" height="5" rx="2" fill="#9C7426" opacity=".45"/><rect x="284" y="138" width="56" height="5" rx="2" fill="#C9CFC6"/><rect x="360" y="138" width="56" height="5" rx="2" fill="#9C7426" opacity=".45"/><rect x="284" y="152" width="56" height="5" rx="2" fill="#C9CFC6"/><rect x="360" y="152" width="56" height="5" rx="2" fill="#9C7426" opacity=".45"/><rect x="284" y="166" width="56" height="5" rx="2" fill="#C9CFC6"/><rect x="360" y="166" width="56" height="5" rx="2" fill="#9C7426" opacity=".45"/><g transform="rotate(-4 535.0 117.0)"><rect x="466" y="58" width="150" height="130" rx="6" fill="#0F2216" opacity=".35"/><rect x="460" y="52" width="150" height="130" rx="6" fill="#fff"/><rect x="460" y="52" width="150" height="30" rx="6" fill="#F5EDD4"/><text x="472" y="73" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">법인세 신고</text><rect x="474" y="94" width="122" height="6" rx="3" fill="#D5DBD3"/><rect x="474" y="110" width="92" height="6" rx="3" fill="#D5DBD3"/><rect x="474" y="126" width="122" height="6" rx="3" fill="#D5DBD3"/><rect x="474" y="142" width="92" height="6" rx="3" fill="#D5DBD3"/><rect x="474" y="158" width="122" height="6" rx="3" fill="#D5DBD3"/></g><ellipse cx="660" cy="190" rx="24" ry="6.0" fill="#E8C46A" stroke="#9C7426"/><rect x="636" y="182" width="48" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="660" cy="182" rx="24" ry="6.0" fill="#E8C46A" stroke="#9C7426"/><rect x="636" y="174" width="48" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="660" cy="174" rx="24" ry="6.0" fill="#E8C46A" stroke="#9C7426"/><rect x="636" y="166" width="48" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="660" cy="166" rx="24" ry="6.0" fill="#E8C46A" stroke="#9C7426"/><rect x="636" y="158" width="48" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="660" cy="158" rx="24" ry="6.0" fill="#E8C46A" stroke="#9C7426"/><circle cx="720" cy="150" r="22" fill="#E8C46A" stroke="#9C7426" stroke-width="2.5"/><circle cx="720" cy="150" r="16" fill="none" stroke="#9C7426" stroke-width="1.5"/><text x="720" y="158.36" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="22.0" fill="#7A5A1A">₩</text></svg></figure><ol class="dl"><li><a href="#s15">1. 무엇이 수익사업인가</a></li><li><a href="#s18">2. 고유목적사업에 쓰던 자산을 팔 때</a></li><li><a href="#s19">3. 구분경리</a></li><li><a href="#s20">4. 세율과 신고</a></li><li><a href="#s23">5. 이자소득은 신고하지 않아도 됩니다</a></li><li><a href="#s24">6. 부동산·주식 양도는 양도소득세 방식도 됩니다</a></li><li><a href="#s25">7. 중간예납과 법인지방소득세</a></li></ol></section><section class="ch" id="c2"><h2 id="s14">2장 수익사업과 법인세</h2>
+<p>비영리법인의 법인세는 수익사업에서 생긴 소득에만 붙습니다. 이 장은 무엇이 수익사업인지, 고유목적사업에 쓰던 자산을 팔 때, 법인세 세율과 신고, 이자소득과 양도소득을 신고 없이 끝내는 특례, 중간예납과 법인지방소득세를 정리합니다.</p>
+<h3 id="s15">1. 무엇이 수익사업인가</h3>
+<h4 id="s16">법이 정한 일곱 가지</h4>
+<p>비영리법인의 각 사업연도 소득은 다음 사업이나 수입에서 생긴 소득으로 한정됩니다(법인세법 제4조제3항).</p>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>호</th>
+<th class="nw">수익사업</th>
+<th class="nw">예</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">1호</td>
+<td>한국표준산업분류에 따른 사업(시행령 제외 사업 빼고)</td>
+<td>임대, 카페, 출판, 유료 교육</td>
+</tr>
+<tr class="even">
+<td class="nw">2호</td>
+<td class="nw">이자소득</td>
+<td class="nw">예금·채권 이자</td>
+</tr>
+<tr class="odd">
+<td class="nw">3호</td>
+<td class="nw">배당소득</td>
+<td>주식 배당, 집합투자 분배금</td>
+</tr>
+<tr class="even">
+<td class="nw">4호</td>
+<td>주식·신주인수권·출자지분 양도 수입</td>
+<td class="nw">상장주식 매도</td>
+</tr>
+<tr class="odd">
+<td class="nw">5호</td>
+<td>유형자산·무형자산 처분 수입</td>
+<td>건물, 토지 매각</td>
+</tr>
+<tr class="even">
+<td class="nw">6호</td>
+<td>부동산에 관한 권리, 기타자산 양도 수입</td>
+<td class="nw">분양권, 회원권</td>
+</tr>
+<tr class="odd">
+<td class="nw">7호</td>
+<td>대가를 얻는 계속적 행위 중 시행령이 정한 것</td>
+<td class="nw">채권 매매익</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="s17">사업이라도 수익사업에서 빠지는 것</h4>
+<p>1호의 사업이라도 다음은 수익사업이 아닙니다(법인세법 시행령 제3조제1항).</p>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>빠지는 사업</th>
+<th class="nw">조건</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>축산업 외의 농업</td>
+<td>축산업과 축산 관련 서비스업은 수익사업</td>
+</tr>
+<tr class="even">
+<td class="nw">연구개발업</td>
+<td>계약에 따라 대가를 받는 연구용역은 수익사업</td>
+</tr>
+<tr class="odd">
+<td class="nw">교육서비스업</td>
+<td>유치원, 초·중·고, 대학 등에서 법에 따른 교육과정으로 제공하는 것</td>
+</tr>
+<tr class="even">
+<td class="nw">사회복지사업</td>
+<td>사회복지관, 아동·노인(노인전문병원 제외)·장애인 복지시설, 장기요양기관, 어린이집 등에서 제공하는 것</td>
+</tr>
+<tr class="odd">
+<td class="nw">종교단체 용역</td>
+<td>주무관청에 등록된 종교단체가 공급하는 부가가치세 면제 용역</td>
+</tr>
+<tr class="even">
+<td class="nw">경기단체 심사</td>
+<td>대한체육회 가맹 경기단체와 국기원의 승단·승급·승품 심사</td>
+</tr>
+</tbody>
+</table></div>
+<p>이름이 교육이나 복지라도 위 시설·과정 밖에서 돈을 받고 하면 1호 수익사업입니다. 법인이 운영하는 문화센터의 유료 강좌나 회관 대관이 대표적입니다.</p>
+<figure class="dia"><svg viewBox="0 0 800 326" role="img" aria-label="수익사업 판단: 이자·배당·자산 처분 등은 수익사업, 대가를 받는 사업은 시행령 제외 사업이 아니면 수익사업" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="20" width="250" height="96" rx="10" fill="#1E3A2A"/><text x="36" y="50" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#E8C46A">돈이 들어오는 활동</text><text x="36" y="76" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#F2F3EE">이자·배당·주식 양도·</text><text x="36" y="98" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#F2F3EE">자산 처분·채권 매매?</text><path d="M270 52H330" stroke="#C4993C" stroke-width="3"/><text x="300" y="44" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="13" fill="#1E3A2A">예</text><path d="M328 45l9 7-9 7z" fill="#C4993C"/><path d="M145 116V150" stroke="#C4993C" stroke-width="3"/><text x="160" y="140" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="13" fill="#1E3A2A">아니오</text><path d="M138 148l7 9 7-9z" fill="#C4993C"/><rect x="340" y="20" width="440" height="96" rx="10" fill="#E8C46A"/><text x="356" y="50" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">수익사업(2~7호)</text><text x="356" y="76" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">예금 이자, 배당, 주식 매도, 건물 매각, 분양권 양도</text><text x="356" y="98" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">고유목적에 3년 이상 직접 쓴 자산 처분은 제외</text><rect x="20" y="160" width="250" height="96" rx="10" fill="#E8EBE3"/><text x="36" y="190" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">대가를 받는 사업</text><text x="36" y="216" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">한국표준산업분류 사업?</text><text x="36" y="238" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">임대·카페·출판·강좌</text><path d="M278 208H287" stroke="#C4993C" stroke-width="3"/><path d="M285 201L293 208L285 215z" fill="#C4993C"/><rect x="304" y="160" width="220" height="96" rx="10" fill="#E8EBE3"/><text x="320" y="190" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">제외 사업인가</text><text x="320" y="216" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">교육과정·복지시설·</text><text x="320" y="238" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">종교 면세용역 등</text><path d="M532 208H541" stroke="#C4993C" stroke-width="3"/><path d="M539 201L547 208L539 215z" fill="#C4993C"/><rect x="558" y="160" width="222" height="96" rx="10" fill="#1E3A2A"/><text x="574" y="190" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#E8C46A">아니면 수익사업</text><text x="574" y="216" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#F2F3EE">1호 수익사업</text><text x="574" y="238" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#F2F3EE">법인세 신고 대상</text><rect x="20" y="270" width="760" height="40" rx="8" fill="#F2F3EE"/><text x="36" y="295" font-family="'Noto Sans KR',sans-serif" font-size="13" fill="#1E3A2A">후원금·회비처럼 대가 없이 받는 돈은 여기에 들지 않습니다. 이름이 교육·복지라도 시설 밖 유료 사업은 1호입니다.</text></svg><figcaption>2장 1절을 그림으로 본 것. 제외 사업의 정확한 범위는 법인세법 시행령 제3조제1항으로 확인합니다</figcaption></figure>
+<h3 id="s18">2. 고유목적사업에 쓰던 자산을 팔 때</h3>
+<p>고유목적사업에 직접 쓰던 건물이나 토지를 팔면, 다음 금액은 수익사업 수입에서 빠집니다(법인세법 시행령 제3조제2항). 두 가지에 모두 해당하면 큰 쪽을 뺍니다.</p>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>사용 기간</th>
+<th>수익사업에서 빠지는 금액</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>처분일 현재 3년 이상 계속 고유목적사업에 직접 사용</td>
+<td class="nw">처분 수입 전부</td>
+</tr>
+<tr class="even">
+<td>10년 이상 고유목적사업에 직접 사용(처분일 현재 쓰지 않아도)</td>
+<td>처분 수입 × 직접 사용 일수 ÷ 보유 일수</td>
+</tr>
+</tbody>
+</table></div>
+<p>자산을 유지하려고 받는 관람료·입장료 같은 부수 수입이 있어도 직접 사용한 자산으로 봅니다. 수익사업에 쓰던 자산을 고유목적사업으로 옮긴 뒤 팔면, 옮길 때의 시가를 취득가액으로 봅니다.</p>
+<h3 id="s19">3. 구분경리</h3>
+<p>수익사업과 고유목적사업을 함께 하면 자산·부채와 손익을 나눠 적어야 법인세 계산이 됩니다(법인세법 제113조). 공통으로 쓴 비용은 나누는 기준을 정해 두고 해마다 같은 기준을 씁니다. 수익사업에서 번 돈을 고유목적사업에 쓰는 만큼 수익사업 소득에서 빼려면 3장의 고유목적사업준비금 제도를 씁니다.</p>
+<h3 id="s20">4. 세율과 신고</h3>
+<h4 id="s21">법인세 세율</h4>
+<p>수익사업 소득에 대한 세율은 영리법인과 같습니다(법인세법 제55조제1항).</p>
+<div class="scroll"><table>
+<thead class="nw">
+<tr class="header">
+<th>과세표준</th>
+<th class="nw">세율</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">2억 원 이하</td>
+<td class="nw">10%</td>
+</tr>
+<tr class="even">
+<td>2억 원 초과 200억 원 이하</td>
+<td class="nw">20%</td>
+</tr>
+<tr class="odd">
+<td>200억 원 초과 3,000억 원 이하</td>
+<td class="nw">22%</td>
+</tr>
+<tr class="even">
+<td>3,000억 원 초과</td>
+<td class="nw">25%</td>
+</tr>
+</tbody>
+</table></div>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th>예시: 수익사업 과세표준 3억 원</th>
+<th class="nw">금액</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>2억 원 × 10%</td>
+<td class="nw">2,000만 원</td>
+</tr>
+<tr class="even">
+<td>1억 원 × 20%</td>
+<td class="nw">2,000만 원</td>
+</tr>
+<tr class="odd">
+<td class="nw">법인세</td>
+<td class="nw">4,000만 원</td>
+</tr>
+</tbody>
+</table></div>
+<p>주택이나 비사업용 토지를 팔면 위 법인세와 별도로 토지등 양도소득에 대한 법인세(주택 20%, 비사업용 토지 10%, 미등기 40%)를 더 냅니다(같은 법 제55조의2). 비영리법인이 1990년 12월 31일 이전에 취득한 토지와 건물은 1991년 1월 1일 현재 「상속세 및 증여세법」상 평가액과 장부가액 중 큰 금액을 양도가액에서 뺄 수 있습니다(같은 조 제6항).</p>
+<h4 id="s22">신고 기한과 서류</h4>
+<p>사업연도가 끝난 달의 말일부터 3개월 안에 신고합니다(법인세법 제60조제1항). 12월 결산이면 3월 31일입니다. 수익사업 소득이 없거나 결손이어도 신고합니다(같은 조 제3항). 재무제표와 세무조정계산서를 붙이지 않으면 신고하지 않은 것으로 보지만, 사업 형태의 수익사업이나 채권 매매(제4조제3항제1호·제7호)가 없는 비영리법인은 예외입니다(같은 조 제5항). 고유목적사업준비금을 쓰면 준비금 조정명세서를 함께 냅니다(같은 법 시행령 제56조제9항).</p>
+<h3 id="s23">5. 이자소득은 신고하지 않아도 됩니다</h3>
+<p>비영리법인이 받은 이자는 은행이 14%를 원천징수합니다(법인세법 제73조). 원천징수된 이자소득(비영업대금 이익 제외)은 법인세 신고에 넣지 않고 원천징수로 끝낼 수 있습니다(같은 법 제62조). 일부 예금만 빼고 신고하는 것도 됩니다(같은 법 시행령 제99조제1항).</p>
+<p>다만 한 번 신고에서 뺀 이자는 나중에 수정신고나 경정으로 다시 넣을 수 없습니다(같은 조 제2항). 이자를 신고에 넣으면 그 이자에 대해 고유목적사업준비금을 100% 쌓아 세금을 줄일 수 있으니(3장 1절), 준비금을 쓸 계획이면 신고하는 편이 나을 수 있습니다. 결손이 나는 수익사업이 있다면 신고에 넣어 결손과 상계하는 것도 비교합니다.</p>
+<h3 id="s24">6. 부동산·주식 양도는 양도소득세 방식도 됩니다</h3>
+<p>사업 형태의 수익사업(제4조제3항제1호)이 없는 비영리법인은 주식, 토지·건물, 부동산에 관한 권리를 팔 때 법인세 대신 「소득세법」의 양도소득세 방식으로 계산해 낼 수 있습니다(법인세법 제62조의2). 이 경우 양도소득세처럼 예정신고를 합니다. 어느 쪽이 유리한지는 자산마다 다르니 두 방식으로 모두 계산해 보고 고릅니다.</p>
+<h3 id="s25">7. 중간예납과 법인지방소득세</h3>
+<h4 id="s26">중간예납</h4>
+<p>사업연도가 6개월을 넘는 법인은 사업연도 개시일부터 6개월간의 법인세를 그 기간이 끝난 날부터 2개월 안에 미리 냅니다(법인세법 제63조). 12월 결산이면 8월 31일입니다. 새로 설립한 법인의 첫 사업연도, 사립학교를 경영하는 학교법인과 산학협력단, 직전 사업연도 중소기업으로서 직전 실적 기준 중간예납세액이 50만 원 미만인 법인은 내지 않습니다. 1,000만 원을 넘으면 나눠 낼 수 있습니다.</p>
+<h4 id="s27">법인지방소득세</h4>
+<p>법인세와 별도로, 사업연도가 끝난 달의 말일부터 4개월 안에 법인지방소득세를 사업장 소재지 지방자치단체에 신고합니다(지방세법 제103조의23). 12월 결산이면 4월 30일입니다. 소득이 없거나 결손이어도 신고합니다.</p></section>
+<section class="div" id="vs28"><p class="dn">3장</p><h2 class="dt">고유목적사업준비금</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="고유목적사업준비금 장부와 5년 달력, 쌓인 동전" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rb3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C5040"/><stop offset="1" stop-color="#1E3A2A"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#rb3)"/><circle cx="660" cy="70" r="110" fill="#C4993C" opacity=".18"/><circle cx="660" cy="70" r="64" fill="#C4993C" opacity=".22"/><rect x="0" y="196" width="800" height="34" fill="#16301F"/><rect x="0" y="196" width="800" height="3" fill="#C4993C" opacity=".5"/><g fill="#3B6352" opacity=".45"><rect x="560" y="110" width="50" height="86"/><rect x="616" y="80" width="64" height="116"/><rect x="686" y="120" width="40" height="76"/><rect x="730" y="96" width="56" height="100"/></g><rect x="76" y="76" width="190" height="124" rx="6" fill="#0F2216" opacity=".35"/><rect x="70" y="70" width="190" height="124" rx="6" fill="#fff"/><rect x="70" y="70" width="190" height="24" rx="6" fill="#2C5040"/><text x="82" y="87" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="13" fill="#F2F3EE">장부</text><path d="M165.0 98v90" stroke="#C4993C" stroke-width="2"/><rect x="84" y="104" width="71" height="5" rx="2" fill="#C9CFC6"/><rect x="175" y="104" width="71" height="5" rx="2" fill="#9C7426" opacity=".45"/><rect x="84" y="118" width="71" height="5" rx="2" fill="#C9CFC6"/><rect x="175" y="118" width="71" height="5" rx="2" fill="#9C7426" opacity=".45"/><rect x="84" y="132" width="71" height="5" rx="2" fill="#C9CFC6"/><rect x="175" y="132" width="71" height="5" rx="2" fill="#9C7426" opacity=".45"/><rect x="84" y="146" width="71" height="5" rx="2" fill="#C9CFC6"/><rect x="175" y="146" width="71" height="5" rx="2" fill="#9C7426" opacity=".45"/><rect x="84" y="160" width="71" height="5" rx="2" fill="#C9CFC6"/><rect x="175" y="160" width="71" height="5" rx="2" fill="#9C7426" opacity=".45"/><rect x="84" y="174" width="71" height="5" rx="2" fill="#C9CFC6"/><rect x="175" y="174" width="71" height="5" rx="2" fill="#9C7426" opacity=".45"/><rect x="90" y="40" width="120" height="31" rx="15.5" fill="#E8C46A"/><text x="150.0" y="60" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">준비금</text><rect x="306" y="72" width="130" height="110" rx="8" fill="#0F2216" opacity=".35"/><rect x="300" y="66" width="130" height="110" rx="8" fill="#fff"/><rect x="300" y="66" width="130" height="34" rx="8" fill="#C0533F"/><rect x="300" y="88" width="130" height="12" fill="#C0533F"/><circle cx="328" cy="66" r="5" fill="#1E3A2A"/><circle cx="402" cy="66" r="5" fill="#1E3A2A"/><text x="365.0" y="90" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#fff">5년</text><rect x="312.0" y="114" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="333.2" y="114" width="17.2" height="13" rx="2" fill="#C4993C"/><rect x="354.4" y="114" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="375.6" y="114" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="396.8" y="114" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="312.0" y="132" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="333.2" y="132" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="354.4" y="132" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="375.6" y="132" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="396.8" y="132" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="312.0" y="150" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="333.2" y="150" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="354.4" y="150" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="375.6" y="150" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="396.8" y="150" width="17.2" height="13" rx="2" fill="#D5DBD3"/><ellipse cx="480" cy="190" rx="26" ry="6.5" fill="#E8C46A" stroke="#9C7426"/><rect x="454" y="182" width="52" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="480" cy="182" rx="26" ry="6.5" fill="#E8C46A" stroke="#9C7426"/><rect x="454" y="174" width="52" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="480" cy="174" rx="26" ry="6.5" fill="#E8C46A" stroke="#9C7426"/><rect x="454" y="166" width="52" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="480" cy="166" rx="26" ry="6.5" fill="#E8C46A" stroke="#9C7426"/><rect x="454" y="158" width="52" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="480" cy="158" rx="26" ry="6.5" fill="#E8C46A" stroke="#9C7426"/><rect x="454" y="150" width="52" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="480" cy="150" rx="26" ry="6.5" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="550" cy="190" rx="22" ry="5.5" fill="#E8C46A" stroke="#9C7426"/><rect x="528" y="182" width="44" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="550" cy="182" rx="22" ry="5.5" fill="#E8C46A" stroke="#9C7426"/><rect x="528" y="174" width="44" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="550" cy="174" rx="22" ry="5.5" fill="#E8C46A" stroke="#9C7426"/><rect x="528" y="166" width="44" height="8" fill="#E8C46A" stroke="#9C7426"/><ellipse cx="550" cy="166" rx="22" ry="5.5" fill="#E8C46A" stroke="#9C7426"/><circle cx="640" cy="120" r="34" fill="#E8C46A" stroke="#9C7426" stroke-width="2.5"/><circle cx="640" cy="120" r="28" fill="none" stroke="#9C7426" stroke-width="1.5"/><text x="640" y="132.92" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="34.0" fill="#7A5A1A">%</text></svg></figure><ol class="dl"><li><a href="#s29">1. 얼마까지 쌓을 수 있나</a></li><li><a href="#s32">2. 무엇에 써야 하나</a></li><li><a href="#s36">3. 5년 안에 쓰지 못하면</a></li><li><a href="#s37">4. 다른 감면과 함께 받을 수 있나</a></li><li><a href="#s38">5. 수익사업 소득 100%까지 되는 법인</a></li></ol></section><section class="ch" id="c3"><h2 id="s28">3장 고유목적사업준비금</h2>
+<p>고유목적사업준비금은 수익사업에서 번 돈을 앞으로 고유목적사업에 쓰겠다고 미리 떼어 두면, 그 금액을 올해 손금으로 인정해 주는 제도입니다. 비영리법인 법인세에서 가장 큰 절세 수단입니다. 이 장은 한도 계산, 언제 무엇에 써야 하는지, 5년 안에 쓰지 못했을 때, 다른 감면과의 관계, 100% 한도를 주는 조세특례를 정리합니다.</p>
+<h3 id="s29">1. 얼마까지 쌓을 수 있나</h3>
+<h4 id="s30">한도 계산</h4>
+<p>결산을 확정할 때 준비금을 비용으로 잡으면, 다음 금액의 합계까지 손금에 넣습니다(법인세법 제29조제1항).</p>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>소득</th>
+<th class="nw">한도</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>이자소득(비영업대금 이익 제외)</td>
+<td class="nw">100%</td>
+</tr>
+<tr class="even">
+<td>배당소득(출연받은 주식으로 증여세 등이 과세된 주식의 배당 제외)</td>
+<td class="nw">100%</td>
+</tr>
+<tr class="odd">
+<td>특별법 법인이 회원에게 빌려준 복지 융자금 이자</td>
+<td class="nw">100%</td>
+</tr>
+<tr class="even">
+<td>그 밖의 수익사업 소득</td>
+<td class="nw">50%</td>
+</tr>
+<tr class="odd">
+<td>그 밖의 수익사업 소득(공익법인법 법인으로 고유목적사업 지출의 50% 이상을 장학금으로 쓰는 경우)</td>
+<td class="nw">80%</td>
+</tr>
+</tbody>
+</table></div>
+<p>"그 밖의 수익사업 소득"은 준비금과 특례기부금을 빼기 전의 수익사업 소득에서 이자·배당 등 100% 대상 금액, 이월결손금, 특례기부금을 뺀 금액입니다(법인세법 시행령 제56조제3항). 그 밖의 수익사업에서 결손이 나면 이자·배당 한도에서 그 결손금을 뺍니다.</p>
+<figure class="dia"><svg viewBox="0 0 800 356" role="img" aria-label="고유목적사업준비금 예시: 이자 1,000만 원 100%와 그 밖 소득 1억 원의 50%로 한도 6,000만 원, 법인세 1,100만 원이 500만 원으로" xmlns="http://www.w3.org/2000/svg"><text x="20" y="30" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">이자소득 1,000만 원, 그 밖의 수익사업 소득 1억 원인 법인</text><text x="20" y="72" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">이자 100%</text><rect x="130" y="52" width="70" height="30" rx="6" fill="#C4993C"/><text x="212.0" y="73" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="13" fill="#1E3A2A">1,000만 원</text><text x="20" y="126" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">그 밖 50%</text><rect x="130" y="106" width="350" height="30" rx="6" fill="#2C5040"/><text x="492.0" y="127" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="13" fill="#1E3A2A">1억 원 × 50% = 5,000만 원</text><text x="20" y="180" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">준비금 한도</text><rect x="130" y="160" width="420" height="30" rx="6" fill="#E8C46A"/><text x="562.0" y="181" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="13" fill="#1E3A2A">6,000만 원까지 손금</text><rect x="20" y="214" width="370" height="76" rx="10" fill="#E8C46A"/><text x="36" y="244" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">준비금을 쌓으면</text><text x="36" y="270" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">과세표준 5,000만 원 × 10% = 500만 원</text><rect x="410" y="214" width="370" height="76" rx="10" fill="#E8EBE3"/><text x="426" y="244" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">쌓지 않으면</text><text x="426" y="270" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">과세표준 1억1,000만 원 × 10% = 1,100만 원</text><rect x="20" y="302" width="760" height="40" rx="8" fill="#F2F3EE"/><text x="36" y="327" font-family="'Noto Sans KR',sans-serif" font-size="13" fill="#1E3A2A">법인세 세율은 과세표준 2억 원까지 10%입니다. 지방소득세는 따로 냅니다.</text></svg><figcaption>3장 1절 한도를 예시로 계산한 것. 이자소득을 원천징수로 끝내면 그 이자는 한도 계산에서 빠집니다</figcaption></figure>
+<h4 id="s31">비용으로 잡아야 인정됩니다</h4>
+<p>준비금은 결산서에 비용으로 잡아야 손금이 됩니다. 외부 감사인의 회계감사를 받는 법인은 세무조정계산서에 적고 이익처분 때 준비금으로 적립하면 비용으로 잡은 것으로 봅니다(법인세법 제29조제2항). 법인으로 보는 단체는 일반기부금단체, 법령에 따라 설치된 기금, 공동주택 입주자대표회의 등만 준비금을 쌓을 수 있습니다(같은 법 시행령 제56조제1항).</p>
+<h3 id="s32">2. 무엇에 써야 하나</h3>
+<h4 id="s33">고유목적사업과 일반기부금</h4>
+<p>준비금은 법령이나 정관에 정한 설립목적을 직접 수행하는 사업(수익사업 제외)과 일반기부금에 씁니다(법인세법 제29조제1항, 같은 법 시행령 제56조제5항). 쓴 금액은 먼저 쌓은 사업연도의 준비금부터 차례로 상계하고, 지난해 말 잔액보다 더 쓰면 그 초과분은 올해 쌓을 준비금에서 쓴 것으로 봅니다(같은 법 제29조제3항).</p>
+<h4 id="s34">자산 취득비와 인건비</h4>
+<p>고유목적사업에 직접 쓰는 유형·무형자산을 사는 돈(자본적 지출 포함)과 인건비 등 필요경비도 사용한 것으로 봅니다(법인세법 시행령 제56조제6항제1호). 다만 그 자산을 3년 이상 고유목적사업에 직접 쓰지 않고 처분하면 사용한 것으로 보지 않습니다.</p>
+<h4 id="s35">고액 인건비</h4>
+<p>준비금을 수익사업 소득의 50%를 넘게 손금에 넣는 법인 등은 임직원 한 사람의 총급여가 8,000만 원을 넘으면 그 넘는 금액을 인건비로 보지 않습니다(법인세법 시행령 제56조제11항). 법인세 신고 전에 인건비 지급규정을 주무관청에서 승인받으면 이 제한이 없고, 승인은 3년마다 다시 받습니다(같은 조 제13항).</p>
+<h3 id="s36">3. 5년 안에 쓰지 못하면</h3>
+<p>준비금을 손금에 넣은 사업연도가 끝난 뒤 5년이 되는 날까지 쓰지 못한 잔액은 그때 익금에 다시 넣습니다(법인세법 제29조제5항제4호). 고유목적사업이 아닌 데 쓴 금액, 해산(다른 비영리법인에 포괄 양도해 승계한 경우 제외), 고유목적사업 전부 폐지도 같습니다.</p>
+<p>5년 안에 법인이 스스로 일부를 줄여 익금에 넣을 수도 있습니다(같은 조 제6항). 5년 미사용, 다른 용도 사용, 스스로 줄인 경우에는 이자상당액을 법인세에 더해 냅니다(같은 조 제7항).</p>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>이자상당액 계산</th>
+<th class="nw">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">기준 금액</td>
+<td>준비금을 손금에 넣어 줄었던 법인세액</td>
+</tr>
+<tr class="even">
+<td class="nw">율</td>
+<td>1일 10만분의 22</td>
+</tr>
+<tr class="odd">
+<td class="nw">기간</td>
+<td>손금에 넣은 다음 사업연도 개시일부터 익금에 넣은 사업연도 종료일까지</td>
+</tr>
+</tbody>
+</table></div>
+<p>(법인세법 시행령 제56조제7항)</p>
+<figure class="dia"><svg viewBox="0 0 800 310" role="img" aria-label="준비금 5년 사용 기간: 2026년 손금 산입분은 2031년까지 쓰고, 못 쓴 잔액은 익금에 넣고 하루 10만분의 22 이자상당액을 더함" xmlns="http://www.w3.org/2000/svg"><text x="20" y="30" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">2026년(12월 결산)에 준비금을 손금에 넣은 경우</text><rect x="30" y="50" width="112" height="44" rx="8" fill="#C4993C"/><text x="86" y="78" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">2026</text><rect x="155" y="50" width="112" height="44" rx="8" fill="#BFD3C6"/><text x="211" y="78" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">2027</text><rect x="280" y="50" width="112" height="44" rx="8" fill="#BFD3C6"/><text x="336" y="78" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">2028</text><rect x="405" y="50" width="112" height="44" rx="8" fill="#BFD3C6"/><text x="461" y="78" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">2029</text><rect x="530" y="50" width="112" height="44" rx="8" fill="#BFD3C6"/><text x="586" y="78" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">2030</text><rect x="655" y="50" width="112" height="44" rx="8" fill="#E8C46A"/><text x="711" y="78" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">2031</text><text x="86" y="116" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#1E3A2A">손금 산입</text><text x="400" y="116" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#1E3A2A">2027~2031년에 고유목적사업에 사용</text><text x="711" y="116" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#1E3A2A">남은 잔액 익금</text><rect x="20" y="140" width="760" height="100" rx="10" fill="#1E3A2A"/><text x="36" y="170" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#E8C46A">전액을 쓰지 못한 경우 이자상당액</text><text x="36" y="196" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#F2F3EE">줄었던 법인세 500만 원 × 1일 10만분의 22 × 1,826일 = 2,008,600원</text><text x="36" y="218" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#F2F3EE">기간: 2027년 1월 1일 ~ 2031년 12월 31일</text><rect x="20" y="254" width="760" height="40" rx="8" fill="#F2F3EE"/><text x="36" y="279" font-family="'Noto Sans KR',sans-serif" font-size="13" fill="#1E3A2A">다른 용도로 쓰거나 5년 안에 스스로 환입해도 이자상당액이 붙습니다.</text></svg><figcaption>3장 3절을 그림으로 본 것. 이자상당액은 손금에 넣어 줄었던 법인세 500만 원 전액을 쓰지 못했다고 가정했습니다</figcaption></figure>
+<h3 id="s37">4. 다른 감면과 함께 받을 수 있나</h3>
+<p>수익사업 소득에 비과세·면제, 다른 준비금, 소득공제, 세액감면을 받으면 고유목적사업준비금을 쌓을 수 없습니다(법인세법 제29조제8항, 같은 법 시행령 제56조제8항). 세액공제는 이 목록에서 빠져 있어 고용증대·통합고용 세액공제 같은 세액공제와는 함께 받을 수 있습니다.</p>
+<p>수익사업이 중소기업 요건을 갖추면 비영리법인도 중소기업특별세액감면을 받을 수 있다고 봅니다(법인46012-762, 2000.3.23.). 그러나 감면과 준비금은 둘 중 하나만 됩니다. 둘 다 받았다가 준비금만 받는 것으로 수정신고하면 준비금이 인정됩니다(같은 법 시행령 제56조제8항 단서). 감면율과 준비금 한도로 각각 세액을 계산해 보고 고릅니다.</p>
+<h3 id="s38">5. 수익사업 소득 100%까지 되는 법인</h3>
+<p>다음 법인은 2028년 12월 31일 이전에 끝나는 사업연도까지 수익사업 소득 전부를 준비금으로 쌓을 수 있습니다(조세특례제한법 제74조제1항).</p>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>법인</th>
+<th class="nw">비고</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>사립학교법 학교법인, 산학협력단, 서울대·인천대와 발전기금 등</td>
+<td class="nw">제1호</td>
+</tr>
+<tr class="even">
+<td>사회복지사업법 사회복지법인</td>
+<td class="nw">제2호</td>
+</tr>
+<tr class="odd">
+<td>국립대학병원, 지방의료원, 대한적십자사 병원 등</td>
+<td class="nw">제3호</td>
+</tr>
+<tr class="even">
+<td>등록 도서관·박물관·미술관을 운영하는 법인</td>
+<td>그 시설 이용자를 대상으로 한 수익사업만</td>
+</tr>
+<tr class="odd">
+<td>정부 허가·인가를 받은 문화예술·체육 단체 중 시행령이 정한 법인</td>
+<td>체육단체는 국가대표 활동 관련 수익사업만</td>
+</tr>
+<tr class="even">
+<td>공익법인법 법인으로 고유목적사업 지출의 80% 이상을 장학금으로 쓰는 법인</td>
+<td class="nw">제8호</td>
+</tr>
+</tbody>
+</table></div>
+<p>수도권 과밀억제권역과 광역시를 뺀 지역 중 시행령이 정한 지역에서 의원이나 병원을 열어 의료업을 하는 비영리법인도 같은 기한까지 100% 특례가 있습니다(같은 조 제4항). 사회복지법인(제2호)과 장학 공익법인(제8호)이 수익사업 소득의 50%를 넘게 준비금으로 손금에 넣으면 2절의 8,000만 원 인건비 제한을 받습니다(법인세법 시행령 제56조제11항제2호).</p></section>
+<section class="div" id="vs39"><p class="dn">4장</p><h2 class="dt">부가가치세와 계산서</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="면세와 과세 표시가 붙은 계산서와 세금계산서, 계산기" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rb4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C5040"/><stop offset="1" stop-color="#1E3A2A"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#rb4)"/><circle cx="660" cy="70" r="110" fill="#C4993C" opacity=".18"/><circle cx="660" cy="70" r="64" fill="#C4993C" opacity=".22"/><rect x="0" y="196" width="800" height="34" fill="#16301F"/><rect x="0" y="196" width="800" height="3" fill="#C4993C" opacity=".5"/><g fill="#3B6352" opacity=".5"><rect x="560" y="110" width="50" height="86"/><rect x="616" y="80" width="64" height="116"/><rect x="686" y="120" width="40" height="76"/><rect x="730" y="96" width="56" height="100"/></g><g transform="rotate(-4 150.0 117.0)"><rect x="76" y="58" width="160" height="130" rx="6" fill="#0F2216" opacity=".35"/><rect x="70" y="52" width="160" height="130" rx="6" fill="#fff"/><rect x="70" y="52" width="160" height="30" rx="6" fill="#F5EDD4"/><text x="82" y="73" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">계산서</text><rect x="84" y="94" width="132" height="6" rx="3" fill="#D5DBD3"/><rect x="84" y="110" width="102" height="6" rx="3" fill="#D5DBD3"/><rect x="84" y="126" width="132" height="6" rx="3" fill="#D5DBD3"/><rect x="84" y="142" width="102" height="6" rx="3" fill="#D5DBD3"/><rect x="84" y="158" width="132" height="6" rx="3" fill="#D5DBD3"/></g><g transform="rotate(5 260.0 134.0)"><rect x="186" y="86" width="160" height="108" rx="6" fill="#0F2216" opacity=".35"/><rect x="180" y="80" width="160" height="108" rx="6" fill="#fff"/><rect x="180" y="80" width="160" height="30" rx="6" fill="#F5EDD4"/><text x="192" y="101" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">세금계산서</text><rect x="194" y="122" width="132" height="6" rx="3" fill="#D5DBD3"/><rect x="194" y="138" width="102" height="6" rx="3" fill="#D5DBD3"/><rect x="194" y="154" width="132" height="6" rx="3" fill="#D5DBD3"/></g><rect x="385" y="81" width="86" height="116" rx="9" fill="#0F2216" opacity=".35"/><rect x="380" y="76" width="86" height="116" rx="9" fill="#3B6352"/><rect x="389" y="86" width="68" height="24" rx="3" fill="#BFE5CC"/><text x="452" y="104" text-anchor="end" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">10%</text><rect x="390" y="120" width="14" height="12" rx="2" fill="#D5DBD3"/><rect x="409" y="120" width="14" height="12" rx="2" fill="#D5DBD3"/><rect x="428" y="120" width="14" height="12" rx="2" fill="#D5DBD3"/><rect x="447" y="120" width="14" height="12" rx="2" fill="#D5DBD3"/><rect x="390" y="137" width="14" height="12" rx="2" fill="#D5DBD3"/><rect x="409" y="137" width="14" height="12" rx="2" fill="#D5DBD3"/><rect x="428" y="137" width="14" height="12" rx="2" fill="#D5DBD3"/><rect x="447" y="137" width="14" height="12" rx="2" fill="#D5DBD3"/><rect x="390" y="154" width="14" height="12" rx="2" fill="#D5DBD3"/><rect x="409" y="154" width="14" height="12" rx="2" fill="#D5DBD3"/><rect x="428" y="154" width="14" height="12" rx="2" fill="#D5DBD3"/><rect x="447" y="154" width="14" height="12" rx="2" fill="#D5DBD3"/><rect x="390" y="171" width="14" height="12" rx="2" fill="#D5DBD3"/><rect x="409" y="171" width="14" height="12" rx="2" fill="#D5DBD3"/><rect x="428" y="171" width="14" height="12" rx="2" fill="#D5DBD3"/><rect x="447" y="171" width="14" height="12" rx="2" fill="#C4993C"/><rect x="500" y="70" width="100" height="31" rx="15.5" fill="#E8C46A"/><text x="550.0" y="90" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">면세</text><rect x="500" y="130" width="140" height="31" rx="15.5" fill="#E8C46A"/><text x="570.0" y="150" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">과세 10%</text></svg></figure><ol class="dl"><li><a href="#s40">1. 비영리법인도 부가가치세를 냅니다</a></li><li><a href="#s41">2. 면세되는 공급</a></li><li><a href="#s44">3. 사업자등록과 신고 시기</a></li><li><a href="#s48">4. 계산서와 합계표</a></li></ol></section><section class="ch" id="c4"><h2 id="s39">4장 부가가치세와 계산서</h2>
+<p>법인세는 수익사업 소득에만 붙지만, 부가가치세는 무엇을 공급하느냐로 정해집니다. 이 장은 비영리법인이 부가가치세를 내는 경우와 면세되는 경우, 사업자등록과 신고 시기, 계산서와 합계표를 정리합니다.</p>
+<h3 id="s40">1. 비영리법인도 부가가치세를 냅니다</h3>
+<p>부가가치세법의 사업자는 "사업 목적이 영리이든 비영리이든 관계없이 사업상 독립적으로 재화 또는 용역을 공급하는 자"입니다(부가가치세법 제2조제3호). 법인격이 없는 사단·재단과 그 밖의 단체도 사업자이면 부가가치세를 낼 의무가 있습니다(같은 법 제3조제1항). 과세 대상은 사업자가 하는 재화·용역의 공급입니다(같은 법 제4조).</p>
+<p>법원도 비영리법인이 사업상 독립적으로 재화나 용역을 공급하면 부가가치세 납세의무자라고 봅니다(서울고등법원 96구7757, 1997.7.30.). 법인세법상 수익사업이 아니더라도 과세되는 재화나 용역을 공급하면 부가가치세는 따로 따져야 합니다.</p>
+<h3 id="s41">2. 면세되는 공급</h3>
+<h4 id="s42">비영리법인과 관계가 깊은 면세</h4>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+</colgroup>
+<thead>
+<tr class="header">
+<th>부가가치세법 제26조제1항</th>
+<th class="nw">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">제6호</td>
+<td>시행령이 정한 교육용역</td>
+</tr>
+<tr class="even">
+<td class="nw">제12호</td>
+<td>주택과 그 부수 토지의 임대 용역 중 시행령이 정한 것</td>
+</tr>
+<tr class="odd">
+<td class="nw">제16호</td>
+<td>예술창작품, 예술행사, 문화행사, 아마추어 운동경기 중 시행령이 정한 것</td>
+</tr>
+<tr class="even">
+<td class="nw">제17호</td>
+<td>도서관, 과학관, 박물관, 미술관, 동물원, 식물원 등의 입장</td>
+</tr>
+<tr class="odd">
+<td class="nw">제18호</td>
+<td>종교·자선·학술·구호 그 밖의 공익을 목적으로 하는 단체가 공급하는 재화·용역 중 시행령이 정한 것</td>
+</tr>
+<tr class="even">
+<td class="nw">제20호</td>
+<td>국가, 지방자치단체, 지방자치단체조합, 시행령이 정한 공익단체에 무상으로 공급하는 재화·용역</td>
+</tr>
+</tbody>
+</table></div>
+<p>면세되는 재화·용역의 공급에 통상 딸린 재화·용역도 면세됩니다(같은 조 제2항).</p>
+<h4 id="s43">공익단체 면세의 범위</h4>
+<p>제18호의 공익단체 면세는 모든 공급이 아니라 다음 경우로 한정됩니다(부가가치세법 시행령 제45조).</p>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>호</th>
+<th class="nw">면세되는 공급</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">1</td>
+<td>주무관청의 허가·인가를 받거나 등록된 단체(종교단체의 소속단체 포함)로서 상속세 및 증여세법 시행령 제12조 각 호의 사업 등을 하는 단체가 고유사업목적을 위해 일시적으로 공급하거나 실비 또는 무상으로 공급하는 재화·용역</td>
+</tr>
+<tr class="even">
+<td class="nw">2</td>
+<td>학술·기술 연구와 발표를 주된 목적으로 하는 단체가 그 연구와 관련해 실비나 무상으로 공급하는 재화·용역</td>
+</tr>
+<tr class="odd">
+<td class="nw">3</td>
+<td>지정문화유산이나 천연기념물 등을 소유·관리하는 종교단체의 전통사찰보존지와 그 안 건물·공작물의 임대용역</td>
+</tr>
+<tr class="even">
+<td class="nw">4</td>
+<td>공익 목적 기숙사를 운영하는 자가 학생이나 근로자에게 실비나 무상으로 공급하는 음식·숙박용역</td>
+</tr>
+<tr class="odd">
+<td class="nw">5</td>
+<td>저작권위탁관리업자가 저작권자를 위해 실비나 무상으로 공급하는 신탁관리 용역</td>
+</tr>
+<tr class="even">
+<td class="nw">6</td>
+<td>보상금수령단체가 저작권자를 위해 실비나 무상으로 공급하는 보상금 수령 관련 용역</td>
+</tr>
+<tr class="odd">
+<td class="nw">7</td>
+<td>비영리 교육재단이 외국인학교를 설립·경영하는 자에게 제공하는 학교시설 이용 등의 용역</td>
+</tr>
+</tbody>
+</table></div>
+<p>시중 가격으로 계속 파는 카페 음료나 강좌, 주차는 "일시적"이나 "실비"에 해당하기 어렵습니다. 이런 공급은 과세로 보고 등록과 신고를 준비합니다.</p>
+<h3 id="s44">3. 사업자등록과 신고 시기</h3>
+<h4 id="s45">과세사업이 있으면</h4>
+<p>과세되는 재화·용역을 공급하면 사업장마다 사업 개시일부터 20일 안에 부가가치세 사업자등록을 신청합니다(부가가치세법 제8조제1항, 1장 3절). 부가가치세법에 따라 등록하면 법인세법상 사업자등록도 한 것으로 봅니다(법인세법 제111조제2항).</p>
+<h4 id="s46">면세사업만 있으면</h4>
+<p>면세사업만 하는 법인은 부가가치세법이 아니라 법인세법 제111조제1항에 따라 납세지 관할 세무서에 등록합니다. 법인 설립신고를 했다면 사업자등록 신청을 한 것으로 봅니다(같은 조 제5항).</p>
+<h4 id="s47">신고와 납부</h4>
+<p>일반과세자의 과세기간은 1기 1월 1일부터 6월 30일, 2기 7월 1일부터 12월 31일입니다(부가가치세법 제5조제1항).</p>
+<div class="scroll"><table>
+<thead class="nw">
+<tr class="header">
+<th>구분</th>
+<th class="nw">기한</th>
+<th class="nw">근거</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1기 예정 (1~3월)</td>
+<td class="nw">4월 25일</td>
+<td>부가가치세법 제48조제1항</td>
+</tr>
+<tr class="even">
+<td>1기 확정 (1~6월)</td>
+<td class="nw">7월 25일</td>
+<td>같은 법 제49조제1항</td>
+</tr>
+<tr class="odd">
+<td>2기 예정 (7~9월)</td>
+<td class="nw">10월 25일</td>
+<td>같은 법 제48조제1항</td>
+</tr>
+<tr class="even">
+<td>2기 확정 (7~12월)</td>
+<td>다음 해 1월 25일</td>
+<td>같은 법 제49조제1항</td>
+</tr>
+</tbody>
+</table></div>
+<p>직전 과세기간 공급가액 합계가 1억5천만 원 미만인 법인은 예정신고 대신 세무서가 직전 과세기간 납부세액의 50%를 고지하고, 그 금액이 50만 원 미만이면 걷지 않습니다(같은 법 제48조제3항, 같은 법 시행령 제90조제4항). 사업 부진 등으로 예정신고를 하고 싶으면 할 수 있습니다(같은 법 제48조제4항).</p>
+<h3 id="s48">4. 계산서와 합계표</h3>
+<h4 id="s49">면세 공급에는 전자계산서</h4>
+<p>법인은 재화나 용역을 공급하면 계산서나 영수증을 발급하고, 계산서는 전자계산서로 발급합니다(법인세법 제121조제1항). 세금계산서를 발급한 공급은 계산서를 발급한 것으로 보고(같은 조 제6항), 토지와 건축물을 공급할 때는 계산서를 발급하지 않습니다(같은 조 제4항, 같은 법 시행령 제164조제3항).</p>
+<p>전자계산서를 발급하면 발급일 다음 날까지 국세청에 발급명세를 전송합니다(같은 법 시행령 제164조제5항).</p>
+<h4 id="s50">합계표는 2월 10일</h4>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>서류</th>
+<th class="nw">대상</th>
+<th class="nw">기한</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>매출·매입처별 계산서합계표</td>
+<td>계산서를 발급하거나 받은 법인</td>
+<td>매년 2월 10일 (법인세법 제121조제5항, 같은 법 시행령 제164조제4항)</td>
+</tr>
+<tr class="even">
+<td>매입처별 세금계산서합계표</td>
+<td>면세사업 법인이 세금계산서를 받은 경우</td>
+<td>매년 2월 10일 (같은 법 제120조의3, 같은 법 시행령 제163조의2제1항)</td>
+</tr>
+</tbody>
+</table></div>
+<p>전자계산서를 발급하거나 받고 발급명세가 전송된 분은 계산서합계표를 내지 않아도 됩니다(법인세법 제121조제5항제2호). 부가가치세 신고 때 매입처별 세금계산서합계표를 낸 분도 따로 내지 않습니다(같은 법 제120조의3제1항 단서).</p>
+<h4 id="s51">가산세</h4>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>경우</th>
+<th class="nw">가산세</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>계산서를 발급하지 않음, 거래 없이 발급하거나 받음</td>
+<td class="nw">공급가액의 2%</td>
+</tr>
+<tr class="even">
+<td>전자계산서 대신 종이 계산서 발급, 기한 지나 다음 해 1월 25일까지 발급</td>
+<td class="nw">1%</td>
+</tr>
+<tr class="odd">
+<td>계산서 기재사항 누락·오류</td>
+<td class="nw">1%</td>
+</tr>
+<tr class="even">
+<td>전자계산서 발급명세 지연 전송 / 미전송</td>
+<td>0.3% / 0.5%</td>
+</tr>
+<tr class="odd">
+<td>계산서합계표·매입처별 세금계산서합계표 미제출·오류</td>
+<td class="nw">0.5%</td>
+</tr>
+</tbody>
+</table></div>
+<p>(법인세법 제75조의8제1항)</p>
+<p>비영리법인은 수익사업과 관련된 부분에만 이 가산세가 붙습니다(같은 법 시행령 제120조제3항제2호). 고유목적사업 쪽 계산서는 가산세 대상이 아니지만 발급 의무 자체가 없어지는 것은 아니므로, 수익사업 쪽부터 빠짐없이 챙깁니다.</p></section>
+<section class="div" id="vs52"><p class="dn">5장</p><h2 class="dt">원천징수와 지급명세서</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="직원과 강사, 원천징수 달력과 지급명세서" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rb5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C5040"/><stop offset="1" stop-color="#1E3A2A"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#rb5)"/><circle cx="660" cy="70" r="110" fill="#C4993C" opacity=".18"/><circle cx="660" cy="70" r="64" fill="#C4993C" opacity=".22"/><rect x="0" y="196" width="800" height="34" fill="#16301F"/><rect x="0" y="196" width="800" height="3" fill="#C4993C" opacity=".5"/><g fill="#3B6352" opacity=".45"><rect x="560" y="110" width="50" height="86"/><rect x="616" y="80" width="64" height="116"/><rect x="686" y="120" width="40" height="76"/><rect x="730" y="96" width="56" height="100"/></g><g transform="translate(110 196) scale(1.15)"><ellipse cx="0" cy="2" rx="26" ry="4" fill="#0F2216" opacity=".35"/><path d="M-24 0v-34q0-22 24-22q24 0 24 22v34z" fill="#C4993C"/><circle cx="0" cy="-74" r="18" fill="#F1C9A5"/><path d="M-18 -76q0-20 18-20q18 0 18 20q-6-10-18-10q-12 0-18 10z" fill="#1E3A2A"/><circle cx="-6" cy="-73" r="2" fill="#2A2F2B"/><circle cx="6" cy="-73" r="2" fill="#2A2F2B"/><path d="M-5 -66q5 4 10 0" fill="none" stroke="#2A2F2B" stroke-width="1.6" stroke-linecap="round"/></g><g transform="translate(190 196) scale(1.0)"><ellipse cx="0" cy="2" rx="26" ry="4" fill="#0F2216" opacity=".35"/><path d="M-24 0v-34q0-22 24-22q24 0 24 22v34z" fill="#5E9C7A"/><circle cx="0" cy="-74" r="18" fill="#F1C9A5"/><path d="M-18 -76q0-20 18-20q18 0 18 20q-6-10-18-10q-12 0-18 10z" fill="#6E5A3A"/><circle cx="-6" cy="-73" r="2" fill="#2A2F2B"/><circle cx="6" cy="-73" r="2" fill="#2A2F2B"/><path d="M-5 -66q5 4 10 0" fill="none" stroke="#2A2F2B" stroke-width="1.6" stroke-linecap="round"/></g><g transform="rotate(-4 345.0 117.0)"><rect x="276" y="58" width="150" height="130" rx="6" fill="#0F2216" opacity=".35"/><rect x="270" y="52" width="150" height="130" rx="6" fill="#fff"/><rect x="270" y="52" width="150" height="30" rx="6" fill="#F5EDD4"/><text x="282" y="73" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">지급명세서</text><rect x="284" y="94" width="122" height="6" rx="3" fill="#D5DBD3"/><rect x="284" y="110" width="92" height="6" rx="3" fill="#D5DBD3"/><rect x="284" y="126" width="122" height="6" rx="3" fill="#D5DBD3"/><rect x="284" y="142" width="92" height="6" rx="3" fill="#D5DBD3"/><rect x="284" y="158" width="122" height="6" rx="3" fill="#D5DBD3"/></g><g transform="rotate(5 445.0 134.0)"><rect x="376" y="86" width="150" height="108" rx="6" fill="#0F2216" opacity=".35"/><rect x="370" y="80" width="150" height="108" rx="6" fill="#fff"/><rect x="370" y="80" width="150" height="30" rx="6" fill="#F5EDD4"/><text x="382" y="101" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">원천징수</text><rect x="384" y="122" width="122" height="6" rx="3" fill="#D5DBD3"/><rect x="384" y="138" width="92" height="6" rx="3" fill="#D5DBD3"/><rect x="384" y="154" width="122" height="6" rx="3" fill="#D5DBD3"/></g><rect x="606" y="72" width="130" height="110" rx="8" fill="#0F2216" opacity=".35"/><rect x="600" y="66" width="130" height="110" rx="8" fill="#fff"/><rect x="600" y="66" width="130" height="34" rx="8" fill="#C0533F"/><rect x="600" y="88" width="130" height="12" fill="#C0533F"/><circle cx="628" cy="66" r="5" fill="#1E3A2A"/><circle cx="702" cy="66" r="5" fill="#1E3A2A"/><text x="665.0" y="90" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#fff">10일</text><rect x="612.0" y="114" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="633.2" y="114" width="17.2" height="13" rx="2" fill="#C4993C"/><rect x="654.4" y="114" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="675.6" y="114" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="696.8" y="114" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="612.0" y="132" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="633.2" y="132" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="654.4" y="132" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="675.6" y="132" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="696.8" y="132" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="612.0" y="150" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="633.2" y="150" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="654.4" y="150" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="675.6" y="150" width="17.2" height="13" rx="2" fill="#D5DBD3"/><rect x="696.8" y="150" width="17.2" height="13" rx="2" fill="#D5DBD3"/></svg></figure><ol class="dl"><li><a href="#s53">1. 원천징수하고 다음 달 10일에 냅니다</a></li><li><a href="#s54">2. 소득별 원천징수 세율</a></li><li><a href="#s55">3. 강사료와 일용직 계산</a></li><li><a href="#s58">4. 지급명세서와 간이지급명세서</a></li></ol></section><section class="ch" id="c5"><h2 id="s52">5장 원천징수와 지급명세서</h2>
+<p>비영리법인도 직원에게 급여를 주거나 강사·전문가에게 보수를 주면 원천징수의무자입니다. 고유목적사업에서 준 돈인지 수익사업에서 준 돈인지는 묻지 않습니다. 이 장은 원천징수 세액과 납부, 강사료와 일용직 계산, 지급명세서 기한을 정리합니다.</p>
+<h3 id="s53">1. 원천징수하고 다음 달 10일에 냅니다</h3>
+<p>원천징수한 소득세는 원천징수한 달의 다음 달 10일까지 냅니다(소득세법 제128조제1항). 직전 연도 상시고용인원이 20명 이하인 원천징수의무자(금융·보험업 제외)와 종교단체는 세무서 승인을 받아 반기마다 낼 수 있습니다(같은 조 제2항, 같은 법 시행령 제186조). 1~6월분은 7월 10일, 7~12월분은 다음 해 1월 10일까지입니다.</p>
+<p>소득세를 원천징수하면 그 10%를 개인지방소득세로 함께 특별징수해 다음 달 10일까지 지방자치단체에 냅니다(지방세법 제103조의13).</p>
+<p>원천징수할 소득세가 1,000원 미만이면 걷지 않습니다(소득세법 제86조제1호).</p>
+<h3 id="s54">2. 소득별 원천징수 세율</h3>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>지급하는 돈</th>
+<th class="nw">소득 구분</th>
+<th class="nw">원천징수</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">직원 급여</td>
+<td class="nw">근로소득</td>
+<td>근로소득 간이세액표 (소득세법 제134조제1항)</td>
+</tr>
+<tr class="even">
+<td class="nw">일용직 일당</td>
+<td class="nw">근로소득</td>
+<td>(일당 − 15만 원) × 6% × 45% (같은 법 제134조제3항)</td>
+</tr>
+<tr class="odd">
+<td>계속·반복해서 강의하는 강사, 프리랜서</td>
+<td class="nw">사업소득</td>
+<td>지급액의 3% (같은 법 제129조제1항제3호)</td>
+</tr>
+<tr class="even">
+<td>고용관계 없이 일시적으로 하는 강연·심사·자문</td>
+<td class="nw">기타소득</td>
+<td>(지급액 − 필요경비 60%) × 20% (같은 법 제129조제1항제6호)</td>
+</tr>
+</tbody>
+</table></div>
+<p>직원의 1년 급여는 다음 해 2월분 급여를 줄 때 연말정산합니다. 2월분 급여를 2월 말일까지 주지 않으면 2월 말일에 합니다(같은 법 제134조제2항).</p>
+<h3 id="s55">3. 강사료와 일용직 계산</h3>
+<h4 id="s56">강사료 100만 원</h4>
+<p>외부 강사에게 강사료 100만 원을 줄 때 소득 구분에 따라 원천징수가 달라집니다.</p>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>구분</th>
+<th class="nw">소득세</th>
+<th class="nw">지방소득세</th>
+<th class="nw">합계</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>사업소득 (계속·반복 강의)</td>
+<td>100만 × 3% = 30,000원</td>
+<td class="nw">3,000원</td>
+<td class="nw">33,000원</td>
+</tr>
+<tr class="even">
+<td>기타소득 (일시 강연)</td>
+<td>100만 × (1 − 60%) × 20% = 80,000원</td>
+<td class="nw">8,000원</td>
+<td class="nw">88,000원</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="dia"><svg viewBox="0 0 800 308" role="img" aria-label="강사료 100만 원 원천징수: 사업소득이면 33,000원, 기타소득이면 88,000원" xmlns="http://www.w3.org/2000/svg"><text x="20" y="30" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">외부 강사에게 강사료 100만 원을 줄 때</text><rect x="20" y="48" width="360" height="190" rx="10" fill="#E8EBE3"/><text x="36" y="78" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">사업소득(계속·반복 강의)</text><text x="36" y="104" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">지급액의 3% = 30,000원</text><text x="36" y="126" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">지방소득세 3,000원</text><text x="36" y="148" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">원천징수 합계 33,000원</text><text x="36" y="170" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">강사에게 967,000원 지급</text><text x="36" y="192" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">간이지급명세서 다음 달 말일</text><rect x="420" y="48" width="360" height="190" rx="10" fill="#1E3A2A"/><text x="436" y="78" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#E8C46A">기타소득(일시 강연)</text><text x="436" y="104" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#F2F3EE">필요경비 60% 빼고 40만 원</text><text x="436" y="126" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#F2F3EE">40만 원 × 20% = 80,000원</text><text x="436" y="148" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#F2F3EE">지방소득세 8,000원 → 합계 88,000원</text><text x="436" y="170" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#F2F3EE">강사에게 912,000원 지급</text><text x="436" y="192" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#F2F3EE">간이지급명세서 다음 달 말일</text><rect x="20" y="252" width="760" height="40" rx="8" fill="#F2F3EE"/><text x="36" y="277" font-family="'Noto Sans KR',sans-serif" font-size="13" fill="#1E3A2A">어느 소득인지는 강사가 그 일을 계속·반복하는지로 정해지고, 법인이 고를 수 없습니다.</text></svg><figcaption>5장 3절 표를 그림으로 본 것. 기타소득금액이 건별 5만 원 이하이면 원천징수하지 않습니다</figcaption></figure>
+<p>기타소득은 고용관계 없이 다수인에게 강연하는 것처럼 인적용역을 일시적으로 제공하고 받는 대가입니다(소득세법 제21조제1항제19호). 필요경비는 지급액의 60%로 봅니다(같은 법 시행령 제87조제1호의2). 어느 소득인지는 강사가 그 일을 계속·반복해서 하는지로 정해지며, 지급하는 쪽이 골라 정할 수 있는 것은 아닙니다.</p>
+<p>기타소득금액(지급액 − 필요경비)이 건별로 5만 원 이하이면 소득세를 매기지 않습니다(같은 법 제84조제4호). 필요경비 60%를 빼면 지급액 12만5천 원까지가 여기에 해당합니다.</p>
+<h4 id="s57">일용직 일당 20만 원</h4>
+<p>일용근로자는 하루 15만 원을 빼고(소득세법 제47조제2항) 6%를 곱한 뒤 산출세액의 55%를 세액공제합니다(같은 법 제59조제3항).</p>
+<div class="scroll"><table>
+<thead class="nw">
+<tr class="header">
+<th>단계</th>
+<th class="nw">금액</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">일당</td>
+<td class="nw">200,000원</td>
+</tr>
+<tr class="even">
+<td class="nw">근로소득공제</td>
+<td class="nw">150,000원</td>
+</tr>
+<tr class="odd">
+<td class="nw">근로소득금액</td>
+<td class="nw">50,000원</td>
+</tr>
+<tr class="even">
+<td>산출세액 (6%)</td>
+<td class="nw">3,000원</td>
+</tr>
+<tr class="odd">
+<td>근로소득세액공제 (55%)</td>
+<td class="nw">1,650원</td>
+</tr>
+<tr class="even">
+<td class="nw">원천징수 소득세</td>
+<td class="nw">1,350원</td>
+</tr>
+<tr class="odd">
+<td>지방소득세 (10%)</td>
+<td class="nw">135원</td>
+</tr>
+</tbody>
+</table></div>
+<p>일당이 18만7천 원 이하이면 원천징수 소득세가 1,000원 미만이 되어 걷지 않습니다(같은 법 제86조제1호).</p>
+<h3 id="s58">4. 지급명세서와 간이지급명세서</h3>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>서류</th>
+<th class="nw">대상 소득</th>
+<th class="nw">기한</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">지급명세서</td>
+<td>근로·원천징수 사업·퇴직·종교인소득</td>
+<td>다음 해 3월 10일</td>
+</tr>
+<tr class="even">
+<td class="nw">지급명세서</td>
+<td>이자·배당·기타소득</td>
+<td>다음 해 2월 말일</td>
+</tr>
+<tr class="odd">
+<td class="nw">지급명세서</td>
+<td class="nw">일용근로소득</td>
+<td>지급일이 속하는 달의 다음 달 말일</td>
+</tr>
+<tr class="even">
+<td class="nw">간이지급명세서</td>
+<td>원천징수 사업소득, 일시 인적용역 기타소득</td>
+<td>지급일이 속하는 달의 다음 달 말일</td>
+</tr>
+<tr class="odd">
+<td class="nw">간이지급명세서</td>
+<td>일용직이 아닌 근로소득</td>
+<td>2026년 지급분은 반기마다(7월 말일, 다음 해 1월 말일), 2027년 지급분부터 매월 다음 달 말일</td>
+</tr>
+</tbody>
+</table></div>
+<p>(소득세법 제164조, 제164조의3)</p>
+<h4 id="s59">종교인소득</h4>
+<p>종교단체가 종교 관련 종사자에게 주는 종교인소득은 원천징수를 하지 않을 수 있습니다. 원천징수하지 않으면 받은 사람이 종합소득세를 직접 신고합니다(소득세법 제155조의6). 원천징수하면 다음 해 2월분을 줄 때 연말정산합니다(같은 법 제145조의3).</p></section>
+<section class="div" id="vs60"><p class="dn">6장</p><h2 class="dt">기부금단체와 공익법인</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="모금함과 기부금영수증, 공익법인 건물과 공시 서류" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rb6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C5040"/><stop offset="1" stop-color="#1E3A2A"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#rb6)"/><circle cx="660" cy="70" r="110" fill="#C4993C" opacity=".18"/><circle cx="660" cy="70" r="64" fill="#C4993C" opacity=".22"/><rect x="0" y="196" width="800" height="34" fill="#16301F"/><rect x="0" y="196" width="800" height="3" fill="#C4993C" opacity=".5"/><g fill="#3B6352" opacity=".5"><rect x="560" y="110" width="50" height="86"/><rect x="616" y="80" width="64" height="116"/><rect x="686" y="120" width="40" height="76"/><rect x="730" y="96" width="56" height="100"/></g><rect x="74" y="114" width="80" height="70" rx="6" fill="#0F2216" opacity=".3"/><rect x="70" y="110" width="80" height="70" rx="6" fill="#5E9C7A"/><rect x="94" y="118" width="32" height="6" rx="3" fill="#16301F"/><path transform="translate(96 134) scale(0.7)" d="M0 8C0-4 18-6 20 6C22-6 40-4 40 8C40 22 20 32 20 36C20 32 0 22 0 8z" fill="#E8C46A"/><text x="110" y="174" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12" fill="#F2F3EE">기부</text><path transform="translate(180 80) scale(1.1)" d="M0 8C0-4 18-6 20 6C22-6 40-4 40 8C40 22 20 32 20 36C20 32 0 22 0 8z" fill="#D9826B"/><g transform="rotate(-4 325.0 117.0)"><rect x="256" y="58" width="150" height="130" rx="6" fill="#0F2216" opacity=".35"/><rect x="250" y="52" width="150" height="130" rx="6" fill="#fff"/><rect x="250" y="52" width="150" height="30" rx="6" fill="#F5EDD4"/><text x="262" y="73" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">기부금영수증</text><rect x="264" y="94" width="122" height="6" rx="3" fill="#D5DBD3"/><rect x="264" y="110" width="92" height="6" rx="3" fill="#D5DBD3"/><rect x="264" y="126" width="122" height="6" rx="3" fill="#D5DBD3"/><rect x="264" y="142" width="92" height="6" rx="3" fill="#D5DBD3"/><rect x="264" y="158" width="122" height="6" rx="3" fill="#D5DBD3"/></g><rect x="476" y="106" width="150" height="96" fill="#0F2216" opacity=".3"/><path d="M458 100L545.0 56L632 100z" fill="#C4993C"/><rect x="464" y="100" width="162" height="16" fill="#D9C08A"/><rect x="470" y="116" width="150" height="80" fill="#F2F3EE"/><rect x="488.0" y="126" width="14" height="56" fill="#E3E8E1"/><rect x="516.5" y="126" width="14" height="56" fill="#E3E8E1"/><rect x="545.0" y="126" width="14" height="56" fill="#E3E8E1"/><rect x="573.5" y="126" width="14" height="56" fill="#E3E8E1"/><rect x="602.0" y="126" width="14" height="56" fill="#E3E8E1"/><rect x="460" y="186" width="170" height="12" fill="#C9CFC6"/><rect x="483.0" y="140" width="124" height="26" rx="4" fill="#1E3A2A"/><text x="545.0" y="158" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="13" fill="#E8C46A">공익법인</text><g transform="rotate(5 695.0 125.0)"><rect x="646" y="76" width="110" height="110" rx="6" fill="#0F2216" opacity=".35"/><rect x="640" y="70" width="110" height="110" rx="6" fill="#fff"/><rect x="640" y="70" width="110" height="30" rx="6" fill="#F5EDD4"/><text x="652" y="91" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">공시</text><rect x="654" y="112" width="82" height="6" rx="3" fill="#D5DBD3"/><rect x="654" y="128" width="52" height="6" rx="3" fill="#D5DBD3"/><rect x="654" y="144" width="82" height="6" rx="3" fill="#D5DBD3"/></g></svg></figure><ol class="dl"><li><a href="#s61">1. 일반기부금단체의 의무</a></li><li><a href="#s62">2. 기부금영수증</a></li><li><a href="#s63">3. 공익법인의 출연재산 사후관리</a></li><li><a href="#s65">4. 규모별 의무와 가산세</a></li></ol></section><section class="ch" id="c6"><h2 id="s60">6장 기부금단체와 공익법인</h2>
+<p>기부금을 받는 단체와 재산을 출연받는 공익법인에는 법인세와 별도로 지켜야 할 의무가 있습니다. 일반기부금단체의 공개 의무는 법인세법 시행령이, 공익법인의 출연재산 사후관리와 공시·감사 의무는 상속세 및 증여세법이 정합니다. 두 법의 대상은 대부분 겹치지만 같지는 않으니 내 법인이 어디에 해당하는지 먼저 봅니다.</p>
+<h3 id="s61">1. 일반기부금단체의 의무</h3>
+<p>기부자가 일반기부금으로 손금이나 세액공제를 받을 수 있는 단체는 법인세법 시행령 제39조제1항제1호에 열거되어 있습니다.</p>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>구분</th>
+<th class="nw">단체</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">가목</td>
+<td class="nw">사회복지법인</td>
+</tr>
+<tr class="even">
+<td class="nw">나목</td>
+<td class="nw">어린이집</td>
+</tr>
+<tr class="odd">
+<td class="nw">다목</td>
+<td>유치원, 학교, 기능대학, 전공대학·원격대학 형태의 평생교육시설</td>
+</tr>
+<tr class="even">
+<td class="nw">라목</td>
+<td>의료법인, 의료기술협력단</td>
+</tr>
+<tr class="odd">
+<td class="nw">마목</td>
+<td>문화체육관광부장관이나 지방자치단체장의 허가를 받은 종교 비영리법인과 그 소속 단체</td>
+</tr>
+<tr class="even">
+<td class="nw">바목</td>
+<td>재정경제부장관이 지정·고시한 법인</td>
+</tr>
+</tbody>
+</table></div>
+<p>바목 법인에 낸 기부금은 지정일이 속하는 연도의 1월 1일부터 3년 동안 낸 것만 인정됩니다. 지정 기간이 끝난 뒤 2년 안에 다시 지정되면 재지정일이 속하는 사업연도의 1월 1일부터 6년입니다(같은 항 단서).</p>
+<p>마목 종교단체를 뺀 일반기부금단체는 다음 의무를 지킵니다. 바목 법인은 지정 기간 동안 지킵니다(같은 조 제5항).</p>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>의무</th>
+<th class="nw">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">공익 사용</td>
+<td>민법상 비영리법인은 수입을 회원이 아닌 공익을 위해 쓰고 직접 수혜자가 불특정 다수일 것</td>
+</tr>
+<tr class="even">
+<td class="nw">모금액 공개</td>
+<td>기부금 모금액과 활용실적을 사업연도 종료일부터 4개월 안에 자기 홈페이지와 국세청 홈페이지에 공개(국세청 표준서식으로 공시하면 둘 다 한 것으로 봄)</td>
+</tr>
+<tr class="odd">
+<td class="nw">선거운동 금지</td>
+<td>선거운동을 한 사실이 없을 것</td>
+</tr>
+<tr class="even">
+<td class="nw">지출 비율</td>
+<td>수익사업 지출을 뺀 지출액의 80% 이상을 직접 고유목적사업에 쓸 것</td>
+</tr>
+<tr class="odd">
+<td class="nw">최근 2년</td>
+<td>최근 2년 동안 고유목적사업 지출이 있을 것</td>
+</tr>
+<tr class="even">
+<td class="nw">전용계좌</td>
+<td>상속세 및 증여세법의 공익법인 전용계좌를 개설해 쓸 것</td>
+</tr>
+<tr class="odd">
+<td class="nw">결산서류 공시</td>
+<td>결산서류를 사업연도 종료일부터 4개월 안에 공시(간편공시 대상 법인은 제외)</td>
+</tr>
+<tr class="even">
+<td class="nw">회계감사</td>
+<td>외부 회계감사를 받을 것(상속세 및 증여세법 시행령 제43조제3항·제4항 제외 법인은 빼고)</td>
+</tr>
+</tbody>
+</table></div>
+<p>예전에는 단체가 의무이행 여부를 따로 보고하는 규정(같은 조 제6항)이 있었으나 2026년 2월 27일 삭제되었습니다. 지금은 국세청장이 이행 여부를 점검하고, 모금액·활용실적을 공개하지 않거나 틀리게 공개하면 1개월 안에 세부 내용을 내라고 요구할 수 있습니다(같은 조 제7항). 의무를 지키지 않으면 지정 취소를 요청하는 사유가 됩니다(같은 조 제8항).</p>
+<h3 id="s62">2. 기부금영수증</h3>
+<p>기부금을 받은 단체는 기부금영수증을 발급하고 그 발급명세를 5년 동안 보관해야 합니다. 전자기부금영수증으로 발급한 것은 보관 의무가 없습니다(법인세법 제112조의2제1항).</p>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>의무</th>
+<th class="nw">기한</th>
+<th class="nw">근거</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>기부금영수증 발급합계표 제출</td>
+<td>사업연도 종료일이 속하는 달의 말일부터 6개월 안(12월 결산이면 6월 30일). 전자기부금영수증 발급분은 제외</td>
+<td class="nw">같은 조 제3항</td>
+</tr>
+<tr class="even">
+<td>전자기부금영수증 의무 발급</td>
+<td>직전 사업연도 발급액 합계가 3억 원을 넘으면, 해당 사업연도에 받은 기부금은 받은 날이 속하는 연도의 다음 연도 1월 10일까지 전자로 발급</td>
+<td class="nw">같은 조 제4항</td>
+</tr>
+</tbody>
+</table></div>
+<p>전자기부금영수증 의무는 2025년 1월 1일 이후 받는 기부금부터 적용됩니다(법률 제20613호 부칙 제9조).</p>
+<p>영수증을 사실과 다르게 적어 발급하면 사실과 다르게 적힌 금액의 5%(기부자 인적사항 등이 틀리면 영수증에 적힌 금액의 5%), 발급명세를 작성·보관하지 않으면 작성·보관하지 않은 금액의 0.2%를 가산세로 냅니다. 법인세 산출세액이 없어도 냅니다(법인세법 제75조의4).</p>
+<p>예를 들어 실제로 300만 원을 받고 영수증에 1,000만 원을 적어 주면 차이 700만 원의 5%인 35만 원이 가산세입니다.</p>
+<h3 id="s63">3. 공익법인의 출연재산 사후관리</h3>
+<p>상속세 및 증여세법의 공익법인등은 종교, 학교·유치원, 사회복지법인, 의료법인, 특례기부금을 받는 자, 일반기부금단체와 일부 공익단체 등 시행령 제12조에 열거된 법인입니다. 공익법인등이 출연받은 재산에는 증여세를 매기지 않습니다(상속세 및 증여세법 제48조제1항). 상속재산을 상속세 신고기한까지 공익법인등에 출연해도 상속세 과세가액에 넣지 않습니다(같은 법 제16조). 다만 같은 회사의 의결권 있는 주식을 일정 비율을 넘게 출연받으면 넘는 부분은 과세됩니다.</p>
+<p>그 대신 출연받은 뒤의 쓰임을 계속 관리받습니다.</p>
+<figure class="dia"><svg viewBox="0 0 800 336" role="img" aria-label="출연재산 사후관리: 출연 때 증여세 없음, 3년 안 사용과 계속 사용, 매년 보고, 어기면 즉시 증여세나 가산세" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="20" width="178" height="108" rx="10" fill="#1E3A2A"/><circle cx="42" cy="45" r="13" fill="#C4993C"/><text x="42" y="50" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">1</text><text x="62" y="51" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#F2F3EE">출연받음</text><text x="36" y="78" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#E8C46A">증여세 없음</text><text x="36" y="99" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#E8C46A">주식은 비율 주의</text><rect x="215" y="20" width="178" height="108" rx="10" fill="#E8EBE3"/><circle cx="237" cy="45" r="13" fill="#C4993C"/><text x="237" y="50" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">2</text><text x="257" y="51" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">3년 안에</text><text x="231" y="78" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">직접 공익목적사업</text><text x="231" y="99" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">에 사용 시작</text><rect x="410" y="20" width="178" height="108" rx="10" fill="#E8EBE3"/><circle cx="432" cy="45" r="13" fill="#C4993C"/><text x="432" y="50" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">3</text><text x="452" y="51" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">계속 사용</text><text x="426" y="78" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">운용소득도</text><text x="426" y="99" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">공익목적사업에</text><rect x="605" y="20" width="178" height="108" rx="10" fill="#E8EBE3"/><circle cx="627" cy="45" r="13" fill="#C4993C"/><text x="627" y="50" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">4</text><text x="647" y="51" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">매년 4개월 안</text><text x="621" y="78" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">출연재산 보고서</text><text x="621" y="99" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">결산 공시</text><path d="M198 74H207" stroke="#C4993C" stroke-width="3"/><path d="M205 67L213 74L205 81z" fill="#C4993C"/><path d="M393 74H402" stroke="#C4993C" stroke-width="3"/><path d="M400 67L408 74L400 81z" fill="#C4993C"/><path d="M588 74H597" stroke="#C4993C" stroke-width="3"/><path d="M595 67L603 74L595 81z" fill="#C4993C"/><rect x="20" y="146" width="370" height="120" rx="10" fill="#E8C46A"/><text x="36" y="176" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">즉시 증여세</text><text x="36" y="202" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">3년 안 미사용, 다른 용도 사용</text><text x="36" y="224" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">판 대금 3년 지나도록 미사용</text><text x="36" y="246" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">출연자·친족에게 무상·저가 사용</text><rect x="410" y="146" width="370" height="120" rx="10" fill="#E8EBE3"/><text x="426" y="176" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">가산세</text><text x="426" y="202" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">출연재산가액 1% 의무지출 미달: 미달액 10%</text><text x="426" y="224" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">출연자 측 이사 1/5 초과: 관련 경비 전액</text><text x="426" y="246" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">보고서 미제출: 세액 상당액 1%</text><rect x="20" y="280" width="760" height="40" rx="8" fill="#F2F3EE"/><text x="36" y="305" font-family="'Noto Sans KR',sans-serif" font-size="13" fill="#1E3A2A">부득이한 사유를 보고서와 함께 알리고 사유가 끝난 날부터 1년 안에 쓰면 증여세가 없습니다.</text></svg><figcaption>6장 3절을 그림으로 본 것. 1% 의무지출에서 빠지는 법인은 본문을 봅니다</figcaption></figure>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>사유</th>
+<th class="nw">결과</th>
+<th class="nw">근거</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>출연재산을 직접 공익목적사업 외에 쓰거나, 3년 안에 직접 공익목적사업에 쓰지 않거나, 3년 뒤 계속 쓰지 않음</td>
+<td class="nw">즉시 증여세</td>
+<td>같은 법 제48조제2항제1호</td>
+</tr>
+<tr class="even">
+<td>운용소득을 직접 공익목적사업 외에 씀</td>
+<td class="nw">즉시 증여세</td>
+<td class="nw">같은 항 제3호</td>
+</tr>
+<tr class="odd">
+<td>출연재산을 판 대금을 3년이 지나도록 쓰지 않음</td>
+<td class="nw">즉시 증여세</td>
+<td class="nw">같은 항 제4호</td>
+</tr>
+<tr class="even">
+<td>출연자와 친족, 출연자가 출연한 다른 공익법인 등에게 출연재산을 빌려주거나 무상·저가로 쓰게 함</td>
+<td class="nw">즉시 증여세</td>
+<td class="nw">같은 조 제3항</td>
+</tr>
+<tr class="odd">
+<td>운용소득·매각대금을 기준금액에 못 미치게 씀</td>
+<td>미달액의 10% 가산세</td>
+<td>같은 조 제2항제5호, 제78조제9항</td>
+</tr>
+<tr class="even">
+<td>출연재산가액의 1%를 직접 공익목적사업에 쓰지 않음</td>
+<td>미달액의 10% 가산세</td>
+<td>같은 조 제2항제7호, 제78조제9항</td>
+</tr>
+</tbody>
+</table></div>
+<p>3년 안에 쓰기 어려운 부득이한 사유가 있으면 출연재산 보고서를 낼 때 세무서에 그 사실을 보고하고, 사유가 없어진 날부터 1년 안에 쓰면 증여세를 매기지 않습니다(같은 항 제1호 단서).</p>
+<p>1% 의무지출에서 직접 공익목적사업에는 소득세나 법인세가 과세되는 사업이 빠집니다. 회사 주식을 10% 넘게 보유할 수 있는 공익법인은 3%를 써야 하고, 미달하면 가산세가 미달액의 200%입니다(같은 법 제48조제2항제7호가목, 제78조제9항). 종교 공익법인, 간편공시 대상 법인(총자산 5억 원 미만이고 수입금액과 출연재산 합계가 3억 원 미만), 공공기관과 법률로 직접 설립된 기관은 1% 의무지출에서 빠집니다(같은 법 시행령 제38조제22항).</p>
+<h4 id="s64">이사와 임직원</h4>
+<p>출연자나 그 특수관계인이 이사 현원(5명 미만이면 5명으로 봄)의 5분의 1을 넘거나 임직원이 되면, 그 사람에게 쓴 직접·간접 경비 전액이 가산세입니다(같은 법 제48조제8항, 제78조제6항). 출연재산가액이 출연 당시 총 출연재산가액의 1%와 2천만 원 중 적은 금액 이하인 출연자는 이 판단에서 빠집니다. 사망 등으로 비율을 넘게 되었더라도 2개월 안에 이사를 보충하거나 바꾸면 가산세가 없습니다(같은 법 시행령 제41조의2제3항).</p>
+<h3 id="s65">4. 규모별 의무와 가산세</h3>
+<p>공익법인의 의무는 규모와 사업 종류에 따라 달라집니다. 아래 금액 기준의 총자산은 직전 사업연도 말 기준입니다.</p>
+<figure class="dia"><svg viewBox="0 0 800 320" role="img" aria-label="공익법인 규모별 의무 계단: 작은 법인 보고서·전용계좌·간편공시, 중간 법인 세무확인, 큰 법인 외부감사, 1천억 원 이상 감사인 지정" xmlns="http://www.w3.org/2000/svg"><text x="20" y="28" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">공익법인 규모별 의무(직전 사업연도 기준)</text><rect x="20" y="140" width="180" height="110" rx="10" fill="#E8EBE3"/><text x="34" y="170" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="16" fill="#1E3A2A">작은 법인</text><text x="34" y="196" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12" fill="#545D56">총자산 5억 원 미만</text><text x="34" y="218" font-family="'Noto Sans KR',sans-serif" font-size="12" fill="#1E3A2A">출연재산 보고서·전용계좌</text><text x="34" y="238" font-family="'Noto Sans KR',sans-serif" font-size="12" fill="#1E3A2A">간편공시</text><rect x="212" y="106" width="180" height="144" rx="10" fill="#BFD3C6"/><text x="226" y="136" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="16" fill="#1E3A2A">중간 법인</text><text x="226" y="162" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12" fill="#545D56">5억 원 이상 등</text><text x="226" y="184" font-family="'Noto Sans KR',sans-serif" font-size="12" fill="#1E3A2A">위에 더해 세무확인</text><text x="226" y="204" font-family="'Noto Sans KR',sans-serif" font-size="12" fill="#1E3A2A">표준공시</text><rect x="404" y="72" width="180" height="178" rx="10" fill="#E8C46A"/><text x="418" y="102" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="16" fill="#1E3A2A">큰 법인</text><text x="418" y="128" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12" fill="#545D56">100억·50억·20억 중 하나</text><text x="418" y="150" font-family="'Noto Sans KR',sans-serif" font-size="12" fill="#1E3A2A">위에 더해 외부감사</text><text x="418" y="170" font-family="'Noto Sans KR',sans-serif" font-size="12" fill="#1E3A2A">4개월 안 제출</text><rect x="596" y="38" width="180" height="212" rx="10" fill="#C4993C"/><text x="610" y="68" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="16" fill="#1E3A2A">1천억 이상</text><text x="610" y="94" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12" fill="#545D56">총자산 1,000억 원</text><text x="610" y="116" font-family="'Noto Sans KR',sans-serif" font-size="12" fill="#1E3A2A">감사인 지정</text><text x="610" y="136" font-family="'Noto Sans KR',sans-serif" font-size="12" fill="#1E3A2A">4년 선임 후 2년</text><rect x="20" y="264" width="760" height="40" rx="8" fill="#F2F3EE"/><text x="36" y="289" font-family="'Noto Sans KR',sans-serif" font-size="13" fill="#1E3A2A">종교 공익법인은 공시·전용계좌·감사, 학교는 감사에서 빠집니다. 작은 법인도 수입·출연 3억 원 이상이면 중간입니다.</text></svg><figcaption>6장 4절 표를 그림으로 본 것. 금액 기준과 제외 법인은 상속세 및 증여세법 시행령 제43조·제43조의5로 확인합니다</figcaption></figure>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>의무</th>
+<th class="nw">대상과 기한</th>
+<th class="nw">근거</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">출연재산 보고서</td>
+<td>재산을 출연받은 공익법인. 사업연도 종료일부터 4개월 안</td>
+<td>상속세 및 증여세법 제48조제5항, 시행령 제41조제1항</td>
+</tr>
+<tr class="even">
+<td>전용계좌 개설·신고</td>
+<td>공익법인이 된 날부터 3개월 안. 종교 공익법인은 제외</td>
+<td>같은 법 제50조의2, 시행령 제43조의4제1항</td>
+</tr>
+<tr class="odd">
+<td class="nw">결산서류 공시</td>
+<td>사업연도 종료일부터 4개월 안 국세청 홈페이지. 종교 공익법인은 제외, 총자산 5억 원 미만(수입금액과 출연재산 합계 3억 원 이상이면 제외)은 간편공시</td>
+<td>같은 법 제50조의3, 시행령 제43조의5</td>
+</tr>
+<tr class="even">
+<td>외부전문가 세무확인</td>
+<td>사업연도 종료일부터 4개월 안 결과 보고. 총자산 5억 원 미만(수입금액과 출연재산 합계 3억 원 이상이면 대상), 불특정 다수 출연 법인, 감사원 회계검사 법인은 제외</td>
+<td>같은 법 제50조제1항·제2항, 시행령 제43조제2항·제6항</td>
+</tr>
+<tr class="odd">
+<td class="nw">외부 회계감사</td>
+<td>총자산 100억 원 이상, 수입금액과 출연재산 합계 50억 원 이상, 출연재산 20억 원 이상 중 하나라도 해당하면 대상. 종교·학교 공익법인은 제외. 감사보고서는 4개월 안 제출</td>
+<td>같은 법 제50조제3항, 시행령 제43조제3항·제4항·제7항</td>
+</tr>
+<tr class="even">
+<td>주기적 감사인 지정</td>
+<td>총자산 1,000억 원 이상. 4개 사업연도 자유 선임 후 2개 사업연도 지정</td>
+<td>같은 법 제50조제4항, 시행령 제43조의2제1항</td>
+</tr>
+<tr class="odd">
+<td class="nw">장부 작성·보관</td>
+<td class="nw">10년 보관</td>
+<td>같은 법 제51조</td>
+</tr>
+</tbody>
+</table></div>
+<p>종교·학교 공익법인이라도 회사 주식을 5% 넘게 출연받는 등 시행령 제41조의2제6항에 해당하면 공시·전용계좌·감사 제외를 받지 못합니다.</p>
+<h4 id="s66">의무를 놓치면 내는 가산세</h4>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>어긴 의무</th>
+<th class="nw">가산세</th>
+<th class="nw">근거</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>출연재산 보고서 미제출·불분명</td>
+<td>그 금액에 대한 상속세·증여세 상당액의 1%</td>
+<td class="nw">제78조제3항</td>
+</tr>
+<tr class="even">
+<td>세무확인 보고, 장부 작성, 회계감사 미이행</td>
+<td>(수입금액 + 출연재산가액) × 0.07%. 세무확인은 최소 100만 원</td>
+<td class="nw">제78조제5항</td>
+</tr>
+<tr class="odd">
+<td>출연자 등 이사 초과, 임직원</td>
+<td>그 사람 관련 직접·간접 경비 전액</td>
+<td class="nw">제78조제6항</td>
+</tr>
+<tr class="even">
+<td class="nw">전용계좌 미사용</td>
+<td>사용하지 않은 금액의 0.5%</td>
+<td>제78조제10항제1호</td>
+</tr>
+<tr class="odd">
+<td>전용계좌 미개설·미신고</td>
+<td>시행령이 정하는 금액과 거래금액 합계의 0.5% 중 큰 금액</td>
+<td>제78조제10항제2호</td>
+</tr>
+<tr class="even">
+<td>결산서류 미공시·오류(시정 요구 기한까지 미이행)</td>
+<td>자산총액의 0.5%</td>
+<td class="nw">제78조제11항</td>
+</tr>
+</tbody>
+</table></div>
+<p>(근거는 모두 상속세 및 증여세법)</p>
+<p>가산세는 법인세 산출세액이나 증여세가 없어도 나옵니다. 4월 30일 한 날에 보고서·공시·세무확인·감사보고서 기한이 모여 있으니 1월부터 결산 일정을 거꾸로 잡아 둡니다.</p></section>
+<section class="div" id="vs67"><p class="dn">7장</p><h2 class="dt">지방세 감면과 추징</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="작은 집과 복지관 건물, 취득세 서류와 감면·추징 주의 표시" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rb7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C5040"/><stop offset="1" stop-color="#1E3A2A"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#rb7)"/><circle cx="660" cy="70" r="110" fill="#C4993C" opacity=".18"/><circle cx="660" cy="70" r="64" fill="#C4993C" opacity=".22"/><rect x="0" y="196" width="800" height="34" fill="#16301F"/><rect x="0" y="196" width="800" height="3" fill="#C4993C" opacity=".5"/><g fill="#3B6352" opacity=".4"><rect x="560" y="110" width="50" height="86"/><rect x="616" y="80" width="64" height="116"/><rect x="686" y="120" width="40" height="76"/><rect x="730" y="96" width="56" height="100"/></g><g transform="translate(80 196) scale(1.0)"><ellipse cx="0" cy="2" rx="46" ry="5" fill="#0F2216" opacity=".35"/><rect x="-36" y="-52" width="72" height="54" fill="#F2F3EE"/><path d="M-46 -50L0 -88L46 -50z" fill="#C4993C"/><rect x="-10" y="-28" width="20" height="30" fill="#2C5040"/><rect x="-28" y="-42" width="14" height="14" fill="#9AB6C9"/><rect x="14" y="-42" width="14" height="14" fill="#9AB6C9"/></g><rect x="236" y="110" width="170" height="92" fill="#0F2216" opacity=".3"/><path d="M218 104L315.0 60L412 104z" fill="#C4993C"/><rect x="224" y="104" width="182" height="16" fill="#D9C08A"/><rect x="230" y="120" width="170" height="76" fill="#F2F3EE"/><rect x="248.0" y="130" width="14" height="52" fill="#E3E8E1"/><rect x="281.5" y="130" width="14" height="52" fill="#E3E8E1"/><rect x="315.0" y="130" width="14" height="52" fill="#E3E8E1"/><rect x="348.5" y="130" width="14" height="52" fill="#E3E8E1"/><rect x="382.0" y="130" width="14" height="52" fill="#E3E8E1"/><rect x="220" y="186" width="190" height="12" fill="#C9CFC6"/><rect x="253.0" y="144" width="124" height="26" rx="4" fill="#1E3A2A"/><text x="315.0" y="162" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="13" fill="#E8C46A">복지관</text><g transform="rotate(-4 525.0 117.0)"><rect x="456" y="58" width="150" height="130" rx="6" fill="#0F2216" opacity=".35"/><rect x="450" y="52" width="150" height="130" rx="6" fill="#fff"/><rect x="450" y="52" width="150" height="30" rx="6" fill="#F5EDD4"/><text x="462" y="73" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="14" fill="#1E3A2A">취득세</text><rect x="464" y="94" width="122" height="6" rx="3" fill="#D5DBD3"/><rect x="464" y="110" width="92" height="6" rx="3" fill="#D5DBD3"/><rect x="464" y="126" width="122" height="6" rx="3" fill="#D5DBD3"/><rect x="464" y="142" width="92" height="6" rx="3" fill="#D5DBD3"/><rect x="464" y="158" width="122" height="6" rx="3" fill="#D5DBD3"/></g><rect x="620" y="90" width="100" height="31" rx="15.5" fill="#E8C46A"/><text x="670.0" y="110" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">감면</text><rect x="600" y="140" width="140" height="31" rx="15.5" fill="#E8C46A"/><text x="670.0" y="160" text-anchor="middle" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">추징 주의</text></svg></figure><ol class="dl"><li><a href="#s68">1. 감면에서 말하는 수익사업</a></li><li><a href="#s69">2. 법인 종류별 감면</a></li><li><a href="#s70">3. 감면받아도 15%는 내는 경우</a></li><li><a href="#s71">4. 추징</a></li></ol></section><section class="ch" id="c7"><h2 id="s67">7장 지방세 감면과 추징</h2>
+<p>비영리법인이 고유목적사업에 쓰려고 부동산을 사면 취득세와 재산세를 감면받을 수 있습니다. 감면은 법인의 종류와 쓰는 용도에 따라 정해지고, 사후에 요건을 어기면 감면받은 세금을 다시 냅니다. 이 장은 지방세특례제한법에서 비영리법인이 자주 쓰는 조문을 정리합니다.</p>
+<h3 id="s68">1. 감면에서 말하는 수익사업</h3>
+<p>지방세특례제한법의 수익사업은 법인세법 제4조제3항의 수익사업을 말합니다(지방세특례제한법 제2조제1항제2호). 2장에서 본 법인세 수익사업 판단이 지방세 감면에도 그대로 쓰입니다. 수익사업에 쓰는 부분과 유료로 쓰게 하는 부분은 재산세 감면에서 빠집니다.</p>
+<h3 id="s69">2. 법인 종류별 감면</h3>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+<col />
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>구분</th>
+<th class="nw">취득세</th>
+<th class="nw">재산세</th>
+<th class="nw">그 밖</th>
+<th class="nw">근거</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">종교단체·향교</td>
+<td>종교행위·제사에 직접 쓰려고 취득한 부동산 면제</td>
+<td>과세기준일 현재 직접 쓰는 부동산 면제(남의 부동산을 무상으로 쓰는 경우 포함), 지역자원시설세도 면제</td>
+<td>등록면허세, 주민세 사업소분·종업원분 면제(수익사업 관련 제외). 예배·법회 장소는 주민세 사업소분 면제</td>
+<td class="nw">제50조</td>
+</tr>
+<tr class="even">
+<td class="nw">사회복지법인</td>
+<td>사회복지사업에 직접 쓰려고 취득한 부동산 면제</td>
+<td>직접 쓰는 부동산 면제, 지역자원시설세도 면제</td>
+<td>등록면허세, 주민세 사업소분·종업원분 면제(수익사업 관련 제외)</td>
+<td class="nw">제22조</td>
+</tr>
+<tr class="odd">
+<td>사회복지시설을 설치·운영하는 법인·단체</td>
+<td>25% 경감(무료 시설은 면제)</td>
+<td>25% 경감(무료 시설은 50%)</td>
+<td class="nw"></td>
+<td class="nw">제22조</td>
+</tr>
+<tr class="even">
+<td>학교(초중등·고등교육법 학교, 외국교육기관)</td>
+<td>직접 쓰려고 취득한 부동산 면제(시행령이 정하는 기숙사 제외)</td>
+<td>직접 쓰는 부동산 면제, 지역자원시설세도 면제</td>
+<td>등록면허세, 주민세 사업소분·종업원분 면제</td>
+<td class="nw">제41조</td>
+</tr>
+</tbody>
+</table></div>
+<p>(근거는 모두 지방세특례제한법)</p>
+<p>사회복지법인 감면은 2028년 12월 31일까지, 학교 감면은 2027년 12월 31일까지입니다. 지방자치단체는 조례로 사회복지법인등의 재산세를 50% 범위에서 더 깎아 줄 수 있습니다(제22조제4항).</p>
+<p>사회복지법인이 운영하는 의료기관은 취득세 30%(감염병전문병원 40%), 재산세 50%(60%)를 2027년 12월 31일까지 경감합니다(제22조제8항). 대학 부속병원은 취득세 30%, 재산세 50%를 경감합니다(제41조제7항).</p>
+<h3 id="s70">3. 감면받아도 15%는 내는 경우</h3>
+<p>취득세나 재산세를 100% 면제받는 경우에도 원칙적으로 85%만 감면하고 15%는 냅니다(지방세특례제한법 제177조의2). 다음은 예외입니다.</p>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>예외</th>
+<th class="nw">내용</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>금액이 작은 경우</td>
+<td>면제 전 취득세 산출세액이 200만 원 이하, 재산세가 50만 원 이하</td>
+</tr>
+<tr class="even">
+<td>조문이 열거된 경우</td>
+<td>학교(제41조제1항~제6항), 종교단체(제50조) 등 같은 조에 열거된 감면</td>
+</tr>
+</tbody>
+</table></div>
+<p>사회복지법인 감면(제22조)은 열거되어 있지 않습니다. 사회복지법인이 산출세액 200만 원을 넘는 부동산을 취득하면 취득세의 15%를, 재산세가 50만 원을 넘으면 재산세의 15%를 냅니다.</p>
+<p>예를 들어 사회복지법인이 사회복지사업에 쓸 건물을 사서 면제 전 취득세가 1,000만 원이면 15%인 150만 원을 냅니다. 같은 건물을 종교단체가 종교행위에 쓰려고 샀다면 낼 취득세는 없습니다.</p>
+<h3 id="s71">4. 추징</h3>
+<p>감면받은 뒤 다음 사유가 생기면 감면받은 취득세를 다시 냅니다.</p>
+<figure class="dia"><svg viewBox="0 0 800 320" role="img" aria-label="지방세 감면과 추징: 직접 쓰려고 취득하면 취득세·재산세 감면, 5년 안 수익사업이나 3년 안 미사용, 2년 미만 사용 후 매각 때 추징" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="20" width="230" height="110" rx="10" fill="#1E3A2A"/><text x="36" y="50" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#E8C46A">부동산 취득</text><text x="36" y="76" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#F2F3EE">고유목적에 직접 쓰려고</text><text x="36" y="98" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#F2F3EE">종교·복지·학교</text><path d="M258 74H267" stroke="#C4993C" stroke-width="3"/><path d="M265 67L273 74L265 81z" fill="#C4993C"/><rect x="284" y="20" width="230" height="110" rx="10" fill="#E8C46A"/><text x="300" y="50" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">취득세 감면</text><text x="300" y="76" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">면제 대상이라도</text><text x="300" y="98" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">200만 원 넘으면 15% 납부</text><text x="300" y="120" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">(종교·학교는 예외)</text><path d="M522 74H531" stroke="#C4993C" stroke-width="3"/><path d="M529 67L537 74L529 81z" fill="#C4993C"/><rect x="548" y="20" width="232" height="110" rx="10" fill="#E8EBE3"/><text x="564" y="50" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">재산세 감면</text><text x="564" y="76" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">과세기준일 직접 사용분</text><text x="564" y="98" font-family="'Noto Sans KR',sans-serif" font-size="12.5" fill="#545D56">수익사업·유료 부분 제외</text><text x="20" y="166" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15" fill="#1E3A2A">이런 일이 생기면 취득세 추징</text><rect x="20" y="180" width="244" height="70" rx="10" fill="#E8EBE3"/><text x="36" y="208" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="16" fill="#1E3A2A">5년 안</text><text x="36" y="234" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">수익사업에 사용</text><rect x="276" y="180" width="244" height="70" rx="10" fill="#E8EBE3"/><text x="292" y="208" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="16" fill="#1E3A2A">3년 안</text><text x="292" y="234" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">정당한 사유 없이 미사용</text><rect x="532" y="180" width="244" height="70" rx="10" fill="#E8EBE3"/><text x="548" y="208" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="16" fill="#1E3A2A">2년 미만</text><text x="548" y="234" font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="12.5" fill="#545D56">사용 후 매각·증여·다른 용도</text><rect x="20" y="264" width="760" height="40" rx="8" fill="#F2F3EE"/><text x="36" y="289" font-family="'Noto Sans KR',sans-serif" font-size="13" fill="#1E3A2A">사회복지법인은 3년 안 해산·허가취소, 시설 폐지·폐쇄도 추징 사유입니다.</text></svg><figcaption>7장 2~4절을 그림으로 본 것. 15% 납부 기준은 면제 전 취득세 200만 원, 재산세 50만 원입니다</figcaption></figure>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>추징 사유</th>
+<th class="nw">종교</th>
+<th class="nw">사회복지</th>
+<th class="nw">학교</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>취득일부터 5년 안에 수익사업에 씀</td>
+<td class="nw">○</td>
+<td class="nw">○</td>
+<td class="nw">○</td>
+</tr>
+<tr class="even">
+<td>정당한 사유 없이 3년 안에 직접 쓰지 않음</td>
+<td class="nw">○</td>
+<td class="nw">○</td>
+<td class="nw">○</td>
+</tr>
+<tr class="odd">
+<td>직접 쓴 기간이 2년 미만인 상태에서 팔거나 증여하거나 다른 용도로 씀</td>
+<td class="nw">○</td>
+<td class="nw">○</td>
+<td class="nw">○</td>
+</tr>
+<tr class="even">
+<td>3년 안에 해산하거나 허가가 취소됨</td>
+<td class="nw"></td>
+<td class="nw">○</td>
+<td class="nw"></td>
+</tr>
+<tr class="odd">
+<td>3년 안에 시설을 폐지하거나 폐쇄함</td>
+<td class="nw"></td>
+<td class="nw">○</td>
+<td class="nw"></td>
+</tr>
+</tbody>
+</table></div>
+<p>(지방세특례제한법 제22조제2항, 제41조제1항, 제50조제1항)</p>
+<p>부동산 일부에 카페나 임대 공간을 두면 그 부분은 수익사업에 쓰는 것입니다. 감면받은 건물의 용도를 바꾸기 전에 추징 기간이 지났는지부터 확인합니다.</p></section>
+<section class="div" id="vs72"><p class="dn">부록</p><h2 class="dt">자주 묻는 질문과 용어 풀이</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="펼친 책과 질문, 답 말풍선, 공익법인 건물" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="rb8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C5040"/><stop offset="1" stop-color="#1E3A2A"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#rb8)"/><circle cx="660" cy="70" r="110" fill="#C4993C" opacity=".18"/><circle cx="660" cy="70" r="64" fill="#C4993C" opacity=".22"/><rect x="0" y="196" width="800" height="34" fill="#16301F"/><rect x="0" y="196" width="800" height="3" fill="#C4993C" opacity=".5"/><g transform="translate(100 56)"><path d="M0 0h120v120H0z" fill="#E8C46A"/><path d="M120 0h120v120H120z" fill="#F2F3EE"/><path d="M120 0v120" stroke="#9C7426" stroke-width="3"/><rect x="14" y="22" width="92" height="5" rx="2" fill="#9C7426" opacity=".5"/><rect x="134" y="22" width="92" height="5" rx="2" fill="#C9CFC6"/><rect x="14" y="38" width="92" height="5" rx="2" fill="#9C7426" opacity=".5"/><rect x="134" y="38" width="92" height="5" rx="2" fill="#C9CFC6"/><rect x="14" y="54" width="92" height="5" rx="2" fill="#9C7426" opacity=".5"/><rect x="134" y="54" width="92" height="5" rx="2" fill="#C9CFC6"/><rect x="14" y="70" width="92" height="5" rx="2" fill="#9C7426" opacity=".5"/><rect x="134" y="70" width="92" height="5" rx="2" fill="#C9CFC6"/><rect x="14" y="86" width="92" height="5" rx="2" fill="#9C7426" opacity=".5"/><rect x="134" y="86" width="92" height="5" rx="2" fill="#C9CFC6"/><rect x="14" y="102" width="92" height="5" rx="2" fill="#9C7426" opacity=".5"/><rect x="134" y="102" width="92" height="5" rx="2" fill="#C9CFC6"/></g><g transform="translate(392 40)"><path d="M0 0h44a14 14 0 0 1 14 14v22a14 14 0 0 1-14 14H22l-14 12v-12H0a14 14 0 0 1-14-14V14A14 14 0 0 1 0 0z" fill="#fff"/><text x="22" y="33" text-anchor="middle" font-family="'Noto Serif KR',serif" font-weight="900" font-size="24" fill="#1E3A2A">Q</text></g><g transform="translate(474 84)"><path d="M0 0h44a14 14 0 0 1 14 14v22a14 14 0 0 1-14 14H22l-14 12v-12H0a14 14 0 0 1-14-14V14A14 14 0 0 1 0 0z" fill="#E8C46A"/><text x="22" y="33" text-anchor="middle" font-family="'Noto Serif KR',serif" font-weight="900" font-size="24" fill="#1E3A2A">A</text></g><g transform="translate(556 34)"><path d="M0 0h44a14 14 0 0 1 14 14v22a14 14 0 0 1-14 14H22l-14 12v-12H0a14 14 0 0 1-14-14V14A14 14 0 0 1 0 0z" fill="#BFE5CC"/><text x="22" y="33" text-anchor="middle" font-family="'Noto Serif KR',serif" font-weight="900" font-size="24" fill="#1E3A2A">?</text></g><rect x="656" y="136" width="110" height="66" fill="#0F2216" opacity=".3"/><path d="M638 130L705.0 86L772 130z" fill="#C4993C"/><rect x="644" y="130" width="122" height="16" fill="#D9C08A"/><rect x="650" y="146" width="110" height="50" fill="#F2F3EE"/><rect x="668.0" y="156" width="14" height="26" fill="#E3E8E1"/><rect x="686.5" y="156" width="14" height="26" fill="#E3E8E1"/><rect x="705.0" y="156" width="14" height="26" fill="#E3E8E1"/><rect x="723.5" y="156" width="14" height="26" fill="#E3E8E1"/><rect x="742.0" y="156" width="14" height="26" fill="#E3E8E1"/><rect x="640" y="186" width="130" height="12" fill="#C9CFC6"/></svg></figure><ol class="dl"><li><a href="#s73">자주 묻는 질문</a></li><li><a href="#s81">용어 풀이</a></li></ol></section><section class="ch" id="c8"><h2 id="s72">부록 자주 묻는 질문과 용어 풀이</h2>
+<h3 id="s73">자주 묻는 질문</h3>
+<h4 id="s74">수익사업이 예금 이자뿐인데 법인세 신고를 해야 하나요?</h4>
+<p>은행이 이자를 줄 때 14%를 원천징수했다면 그 이자는 법인세 신고에 넣지 않고 원천징수로 끝낼 수 있습니다. 일부만 빼는 것도 되지만, 한 번 뺀 이자는 나중에 수정신고나 경정으로 다시 넣을 수 없습니다(2장 5절).</p>
+<h4 id="s75">고유번호만 받은 법인이 카페를 열면 무엇을 해야 하나요?</h4>
+<p>수익사업을 시작한 날부터 2개월 안에 수익사업 개시신고를 하고, 부가가치세 과세사업이니 20일 안에 사업자등록을 신청합니다(1장 3절). 카페 매출은 일시적이거나 실비로 받는 것이 아니어서 부가가치세가 과세됩니다(4장 2절).</p>
+<h4 id="s76">고유목적사업준비금을 쌓았는데 5년 안에 다 쓰지 못하면요?</h4>
+<p>쓰지 못한 금액을 다시 익금에 넣어 법인세를 내고, 그동안 덜 낸 세금에 하루 10만분의 22의 이자상당액을 더해 냅니다(3장 3절). 5년이 되기 전에 쓸 계획이 없는 금액은 스스로 일부를 환입할 수 있지만 이때도 이자상당액이 붙습니다.</p>
+<h4 id="s77">외부 강사료를 사업소득으로 할지 기타소득으로 할지 법인이 정하면 되나요?</h4>
+<p>아닙니다. 강사가 그 일을 계속·반복해서 하면 사업소득, 고용관계 없이 일시적으로 하면 기타소득입니다. 같은 100만 원이라도 원천징수가 사업소득은 33,000원, 기타소득은 88,000원으로 다릅니다(5장 3절).</p>
+<h4 id="s78">건물 일부를 임대하면 세금이 어떻게 되나요?</h4>
+<p>부동산 임대는 법인세 수익사업이어서 임대소득에 법인세가 붙습니다(2장 1절). 주택 임대는 부가가치세가 면제되지만 상가·사무실 임대는 과세되므로 사업자등록을 하고 세금계산서를 발급합니다(4장 2절). 지방세 감면을 받은 건물이면 임대 부분이 추징될 수 있습니다(7장 4절).</p>
+<h4 id="s79">종교단체도 결산서류를 공시해야 하나요?</h4>
+<p>종교 공익법인은 결산서류 공시, 전용계좌, 외부 회계감사 의무에서 빠집니다. 다만 회사 주식을 5% 넘게 출연받는 등 예외에 해당하면 의무가 생깁니다(6장 4절).</p>
+<h4 id="s80">기부금영수증을 종이로 발급해도 되나요?</h4>
+<p>직전 사업연도 발급액이 3억 원을 넘지 않으면 종이로 발급할 수 있습니다. 대신 기부자별 발급명세를 5년 동안 보관하고 발급합계표를 6개월 안에 제출합니다. 3억 원을 넘으면 다음 연도 1월 10일까지 전자기부금영수증으로 발급합니다(6장 2절).</p>
+<h3 id="s81">용어 풀이</h3>
+<div class="scroll"><table>
+<colgroup>
+<col />
+<col />
+</colgroup>
+<thead class="nw">
+<tr class="header">
+<th>용어</th>
+<th class="nw">뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">고유목적사업</td>
+<td>법령이나 정관에 적힌 설립목적을 직접 수행하는 사업으로 수익사업이 아닌 것</td>
+</tr>
+<tr class="even">
+<td class="nw">수익사업</td>
+<td>법인세법 제4조제3항에 열거된 사업과 소득. 비영리법인은 여기서 생긴 소득에만 법인세를 냄</td>
+</tr>
+<tr class="odd">
+<td>고유목적사업준비금</td>
+<td>수익사업 소득 중 앞으로 고유목적사업에 쓸 돈을 미리 비용으로 잡아 두는 것</td>
+</tr>
+<tr class="even">
+<td class="nw">구분경리</td>
+<td>수익사업과 고유목적사업의 자산·부채·손익을 나눠 장부에 적는 것</td>
+</tr>
+<tr class="odd">
+<td class="nw">공익법인등</td>
+<td>상속세 및 증여세법 시행령 제12조에 열거된 종교·학교·사회복지·의료법인 등</td>
+</tr>
+<tr class="even">
+<td class="nw">일반기부금단체</td>
+<td>기부자가 일반기부금으로 공제받을 수 있는 단체</td>
+</tr>
+<tr class="odd">
+<td class="nw">출연재산</td>
+<td>공익법인이 무상으로 받은 재산. 받은 뒤 3년 안에 공익목적사업에 써야 함</td>
+</tr>
+<tr class="even">
+<td class="nw">전용계좌</td>
+<td>공익법인이 기부금 수입과 공익목적 지출을 따로 관리하려고 세무서에 신고한 계좌</td>
+</tr>
+<tr class="odd">
+<td class="nw">간편공시</td>
+<td>작은 공익법인이 간단한 서식으로 결산서류를 공시하는 것</td>
+</tr>
+<tr class="even">
+<td class="nw">세무확인</td>
+<td>외부 전문가 2명 이상이 출연재산 운용과 공익사업 내용을 확인하는 것</td>
+</tr>
+<tr class="odd">
+<td class="nw">계산서</td>
+<td>부가가치세가 면제되는 재화·용역을 공급할 때 발급하는 증빙</td>
+</tr>
+<tr class="even">
+<td class="nw">간이지급명세서</td>
+<td>원천징수한 소득의 지급 내역을 매월 또는 반기마다 내는 서류</td>
+</tr>
+<tr class="odd">
+<td class="nw">최소납부</td>
+<td>지방세를 100% 면제받아도 15%는 내도록 한 제도</td>
+</tr>
+<tr class="even">
+<td class="nw">추징</td>
+<td>감면 요건을 어겨 감면받은 세금을 다시 내는 것</td>
+</tr>
+</tbody>
+</table></div></section>
+</main>
+<p class="end">이 책은 2026년 12월 현재 법령을 기준으로 비영리법인 세금을 쉽게 안내하려고 만든 자료입니다. 법인과 단체마다 사정이 다르니 실제 신고 전에는 전문가와 상담하세요. 하나 더 세무회계 사무소 · 평일 09:00 – 18:00 · 전화 02-430-3251 · 팩스 02-6455-3271 · semusatax.vercel.app</p>
+</div>
+</body>
+</html>

@@ -119,7 +119,7 @@ test("5단계: '다음 단계에서 채웁니다' 자리가 남지 않고, 서�
 });
 
 test("책자(public/booklet): 대표 이름 앞·뒤 「세무사」 없음 · 예전 사무소 이름 없음 · 바깥 글꼴·스크립트 없음", { skip: !has }, () => {
-  for (const name of ["pharmacy", "clinic", "academy", "restaurant", "youtuber", "vet", "rental", "retail"]) {
+  for (const name of ["pharmacy", "clinic", "academy", "restaurant", "youtuber", "vet", "rental", "retail", "nonprofit"]) {
     const h = readFileSync(join(DIST, "booklet", `${name}.html`), "utf8");
     assert.doesNotMatch(h, NAME_TITLE_RE, name);
     assert.ok(!h.includes("세무법인 성수"), name);
@@ -480,8 +480,17 @@ test("도소매 책자(2026-12-14): 칼럼 쪽 링크와 법령에 맞춘 문장
   assert.ok(readFileSync(join(DIST, "columns.html"), "utf8").includes('href="/booklet/retail"'));
 });
 
+test("비영리법인 책자(2026-12-14): 칼럼 쪽 링크와 법령에 맞춘 문장", { skip: !has }, () => {
+  const h = readFileSync(join(DIST, "booklet", "nonprofit.html"), "utf8");
+  assert.match(h, /2026년 2월 27일 삭제/);
+  assert.match(h, /2025년 1월 1일 이후 받는 기부금부터/);
+  assert.match(h, /1일 10만분의 22/);
+  assert.match(h, /원천징수한 달의 다음 달 10일/);
+  assert.ok(readFileSync(join(DIST, "columns.html"), "utf8").includes('href="/booklet/nonprofit"'));
+});
+
 test("책자 차례 쪽 번호(2026-12-14): 차례의 모든 줄에 쪽 번호가 있고 앞으로만 간다", { skip: !has }, () => {
-  for (const name of ["vet", "rental", "retail"]) {
+  for (const name of ["vet", "rental", "retail", "nonprofit"]) {
     const h = readFileSync(join(DIST, "booklet", `${name}.html`), "utf8");
     const toc = h.slice(h.indexOf('<nav class="toc"'), h.indexOf("</nav>", h.indexOf('<nav class="toc"')));
     const links = toc.match(/<a [^>]*href="#v?s\d+"[^>]*>.*?<\/a>/g) || [];
@@ -498,7 +507,7 @@ test("책자 차례 쪽 번호(2026-12-14): 차례의 모든 줄에 쪽 번호�
 });
 
 test("책자 저자 줄(2026-12-14): 그 업종 책 이름 + 저자, 공저자·다른 업종 책 이름 없음", { skip: !has }, () => {
-  const want = { pharmacy: "알면 돈 버는 약국 세금의 정석", clinic: "병·의원 세무 관리", academy: "학원 세무 관리", restaurant: "알면 돈 버는 음식점 세금의 정석", youtuber: "크리에이터를 위한 유튜버 세무 관리", vet: "동물병원 세무 관리", rental: "알면 돈 버는 임대사업자 세금의 정석", retail: "알면 돈 버는 도소매업 세금의 정석" };
+  const want = { pharmacy: "알면 돈 버는 약국 세금의 정석", clinic: "병·의원 세무 관리", academy: "학원 세무 관리", restaurant: "알면 돈 버는 음식점 세금의 정석", youtuber: "크리에이터를 위한 유튜버 세무 관리", vet: "동물병원 세무 관리", rental: "알면 돈 버는 임대사업자 세금의 정석", retail: "알면 돈 버는 도소매업 세금의 정석", nonprofit: "비영리법인 세금의 정석" };
   for (const [n, book] of Object.entries(want)) {
     const h = readFileSync(join(DIST, "booklet", `${n}.html`), "utf8");
     assert.doesNotMatch(h, /공저자/, n);
