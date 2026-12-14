@@ -447,3 +447,20 @@ test("책자 정정(2026-12-14): 소기업 매출 기준이 중소기업기본�
   assert.match(read("academy"), /소기업\(교육서비스업은 연 매출 15억 원 이하\)/);
   assert.match(read("restaurant"), /상시 근로자 100명 미만\(2026년 12월 31일까지는 50명 미만\)/);
 });
+
+test("책자 저자 줄(2026-12-14): 그 업종 책 이름 + 저자, 공저자·다른 업종 책 이름 없음", { skip: !has }, () => {
+  const want = { pharmacy: "알면 돈 버는 약국 세금의 정석", clinic: "병·의원 세무 관리", academy: "학원 세무 관리", restaurant: "알면 돈 버는 음식점 세금의 정석" };
+  for (const [n, book] of Object.entries(want)) {
+    const h = readFileSync(join(DIST, "booklet", `${n}.html`), "utf8");
+    assert.doesNotMatch(h, /공저자/, n);
+    assert.match(h, new RegExp(`「${book.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}」 저자 · 이코노미조선 칼럼니스트`), n);
+    for (const [m, other] of Object.entries(want)) if (m !== n) assert.ok(!h.includes(`「${other}」 저자`), `${n}에 ${m} 책`);
+  }
+});
+
+test("홈 책 목록(2026-12-14): 학원 세무 관리 표지가 있다", () => {
+  const home = JSON.parse(readFileSync(new URL("../src/data/home.json", import.meta.url), "utf8"));
+  const b = home.books.find((x) => x.title === "학원 세무 관리");
+  assert.ok(b, "학원 책");
+  assert.ok(existsSync(new URL(`../public${b.cover}`, import.meta.url)), b.cover);
+});
