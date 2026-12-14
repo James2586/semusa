@@ -41,7 +41,7 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
   <PageHead tag="칼럼·책" photo={{ name: "own-face", w: [600, 900], ratio: "6 / 5" }} title="칼럼·책" crumbs={[{ name: "칼럼·책" }]} lead={`상속·증여, 법인, 부동산 세금을 다룬 책 ${home.booksTotal}권을 직접 썼고, 이코노미조선에 칼럼을 연재합니다.`} />
 
   <!-- 나눠 드리는 책자(public/booklet — 2026-12-13 운영자 「링크 넣기」, 병의원 책자는 같은 날 「올리기」): 사이트 쪽이 아닌 책자 한 권 문서로 잇기만 -->
-  <section class="gut booklet-sec" aria-labelledby="h-booklet h-booklet-clinic h-booklet-academy h-booklet-restaurant h-booklet-youtuber">
+  <section class="gut booklet-sec" aria-labelledby="h-booklet h-booklet-clinic h-booklet-academy h-booklet-restaurant h-booklet-youtuber h-booklet-vet">
     <div class="wrap booklet-in">
       <div>
         <span class="tag">나눠 드리는 책자</span>
@@ -77,6 +77,13 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
         <p class="booklet-x">사업자등록과 업종 선택, 광고·후원 수입과 부가가치세, 장비와 경비, 종합소득세, 세금 감면, 직원 편집자와 4대보험, 세무조사와 법인전환까지 크리에이터께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
       </div>
       <a class="btn btn-moss" href="/booklet/youtuber">책자 읽기</a>
+    </div>
+    <div class="wrap booklet-in">
+      <div>
+        <h2 class="sec-h" id="h-booklet-vet">수의사를 위한 동물병원 세무 길잡이</h2>
+        <p class="booklet-x">개원 준비와 개설신고, 면세 진료와 과세 진료를 함께 하는 부가가치세, 직원과 페이 수의사, 경비와 종합소득세, 세금 감면과 공제, 양도·폐업과 세무조사, 원장 가족의 재산과 법인까지 동물병원 원장님께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
+      </div>
+      <a class="btn btn-moss" href="/booklet/vet">책자 읽기</a>
     </div>
   </section>
 
