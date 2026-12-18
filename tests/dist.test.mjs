@@ -119,7 +119,7 @@ test("5단계: '다음 단계에서 채웁니다' 자리가 남지 않고, 서�
 });
 
 test("책자(public/booklet): 대표 이름 앞·뒤 「세무사」 없음 · 예전 사무소 이름 없음 · 바깥 글꼴·스크립트 없음", { skip: !has }, () => {
-  for (const name of ["pharmacy", "clinic", "academy", "restaurant", "youtuber", "vet", "rental", "retail", "nonprofit", "pro", "insurance", "ecommerce", "usedcar", "cafe"]) {
+  for (const name of ["pharmacy", "clinic", "academy", "restaurant", "youtuber", "vet", "rental", "retail", "nonprofit", "pro", "insurance", "ecommerce", "usedcar", "cafe", "kmed"]) {
     const h = readFileSync(join(DIST, "booklet", `${name}.html`), "utf8");
     assert.doesNotMatch(h, NAME_TITLE_RE, name);
     assert.ok(!h.includes("세무법인 성수"), name);
@@ -524,8 +524,20 @@ test("카페 책자(2026-12-16 「카페업종 책도 쓸 수 있니?」·「응
   assert.ok(col.includes('href="/booklet/cafe"'));
 });
 
+test("한의원 책자(2026-12-18 「그렇게 만들어」·「넣기」): 칼럼 쪽 링크와 현행 법령에 맞춘 문장", { skip: !has }, () => {
+  const km = readFileSync(join(DIST, "booklet", "kmed.html"), "utf8");
+  assert.match(km, /<link rel="canonical" href="https:\/\/semusatax\.vercel\.app\/booklet\/kmed">/);
+  assert.match(km, /851212/);
+  assert.match(km, /단순경비율\(한의사 사용 불가\)/);
+  assert.match(km, /요양급여비용이 80% 이상이고, 원장의 그해 종합소득금액이 1억 원 이하/);
+  assert.match(km, /중소기업 취업자 감면은 한의원 직원에게 안 됩니다/);
+  assert.ok(km.includes("rotasun@naver.com") && !km.includes("sungtax@kakao.com"));
+  const col = readFileSync(join(DIST, "columns.html"), "utf8");
+  assert.ok(col.includes('href="/booklet/kmed"'));
+});
+
 test("책자 차례 쪽 번호(2026-12-14): 차례의 모든 줄에 쪽 번호가 있고 앞으로만 간다", { skip: !has }, () => {
-  for (const name of ["vet", "rental", "retail", "nonprofit", "pro", "insurance", "ecommerce", "usedcar", "cafe"]) {
+  for (const name of ["vet", "rental", "retail", "nonprofit", "pro", "insurance", "ecommerce", "usedcar", "cafe", "kmed"]) {
     const h = readFileSync(join(DIST, "booklet", `${name}.html`), "utf8");
     const toc = h.slice(h.indexOf('<nav class="toc"'), h.indexOf("</nav>", h.indexOf('<nav class="toc"')));
     const links = toc.match(/<a [^>]*href="#v?s\d+"[^>]*>.*?<\/a>/g) || [];
@@ -542,7 +554,7 @@ test("책자 차례 쪽 번호(2026-12-14): 차례의 모든 줄에 쪽 번호�
 });
 
 test("책자 저자 줄(2026-12-14): 그 업종 책 이름 + 저자, 공저자·다른 업종 책 이름 없음", { skip: !has }, () => {
-  const want = { pharmacy: "알면 돈 버는 약국 세금의 정석", clinic: "병·의원 세무 관리", academy: "학원 세무 관리", restaurant: "알면 돈 버는 음식점 세금의 정석", youtuber: "크리에이터를 위한 유튜버 세무 관리", vet: "동물병원 세무 관리", rental: "알면 돈 버는 임대사업자 세금의 정석", retail: "알면 돈 버는 도소매업 세금의 정석", nonprofit: "비영리법인 세금의 정석", pro: "전문직 사업자 세무 관리", insurance: "알면 돈 버는 보험설계사 세금의 정석", ecommerce: "알면 돈 버는 도소매업 세금의 정석", usedcar: "알면 돈 버는 도소매업 세금의 정석", cafe: "알면 돈 버는 음식점 세금의 정석" };
+  const want = { pharmacy: "알면 돈 버는 약국 세금의 정석", clinic: "병·의원 세무 관리", academy: "학원 세무 관리", restaurant: "알면 돈 버는 음식점 세금의 정석", youtuber: "크리에이터를 위한 유튜버 세무 관리", vet: "동물병원 세무 관리", rental: "알면 돈 버는 임대사업자 세금의 정석", retail: "알면 돈 버는 도소매업 세금의 정석", nonprofit: "비영리법인 세금의 정석", pro: "전문직 사업자 세무 관리", insurance: "알면 돈 버는 보험설계사 세금의 정석", ecommerce: "알면 돈 버는 도소매업 세금의 정석", usedcar: "알면 돈 버는 도소매업 세금의 정석", cafe: "알면 돈 버는 음식점 세금의 정석", kmed: "병·의원 세무 관리" };
   for (const [n, book] of Object.entries(want)) {
     const h = readFileSync(join(DIST, "booklet", `${n}.html`), "utf8");
     assert.doesNotMatch(h, /공저자/, n);
