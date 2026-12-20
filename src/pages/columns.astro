@@ -41,7 +41,7 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
   <PageHead tag="칼럼·책" photo={{ name: "own-face", w: [600, 900], ratio: "6 / 5" }} title="칼럼·책" crumbs={[{ name: "칼럼·책" }]} lead={`상속·증여, 법인, 부동산 세금을 다룬 책 ${home.booksTotal}권을 직접 썼고, 이코노미조선에 칼럼을 연재합니다.`} />
 
   <!-- 나눠 드리는 책자(public/booklet — 2026-12-13 운영자 「링크 넣기」, 병의원 책자는 같은 날 「올리기」): 사이트 쪽이 아닌 책자 한 권 문서로 잇기만 -->
-  <section class="gut booklet-sec" aria-labelledby="h-booklet h-booklet-clinic h-booklet-academy h-booklet-restaurant h-booklet-youtuber h-booklet-vet h-booklet-rental h-booklet-retail h-booklet-nonprofit h-booklet-pro h-booklet-insurance h-booklet-ecommerce h-booklet-usedcar h-booklet-cafe h-booklet-kmed h-booklet-dental h-booklet-forwarding h-booklet-broker h-booklet-rebuild h-booklet-school h-booklet-freelancer h-booklet-corp h-booklet-stock">
+  <section class="gut booklet-sec" aria-labelledby="h-booklet h-booklet-clinic h-booklet-academy h-booklet-restaurant h-booklet-youtuber h-booklet-vet h-booklet-rental h-booklet-retail h-booklet-nonprofit h-booklet-pro h-booklet-insurance h-booklet-ecommerce h-booklet-usedcar h-booklet-cafe h-booklet-kmed h-booklet-dental h-booklet-forwarding h-booklet-broker h-booklet-rebuild h-booklet-school h-booklet-freelancer h-booklet-corp h-booklet-stock h-booklet-travel">
     <div class="wrap booklet-in">
       <div>
         <span class="tag">나눠 드리는 책자</span>
@@ -203,6 +203,13 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
         <p class="booklet-x">주식을 평가해야 하는 거래, 시가와 매매사례, 순손익가치·순자산가치로 하는 보충적 평가, 영업권, 최대주주 할증과 증여세·양도소득세, 평가 시점과 가업승계를 2026년 12월 현재 법령 기준으로 정리한 책자입니다.</p>
       </div>
       <a class="btn btn-moss" href="/booklet/stock">책자 읽기</a>
+    </div>
+    <div class="wrap booklet-in">
+      <div>
+        <h2 class="sec-h" id="h-booklet-travel">여행사 대표님을 위한 여행업 세무 길잡이</h2>
+        <p class="booklet-x">여행업 등록과 업종코드, 알선수수료와 부가가치세 과세표준, 외국인 관광객 영세율, 세금계산서·첨부서류·외화, 장부와 관광사업 감면을 2026년 12월 현재 법령 기준으로 정리한 책자입니다.</p>
+      </div>
+      <a class="btn btn-moss" href="/booklet/travel">책자 읽기</a>
     </div>
   </section>
 
