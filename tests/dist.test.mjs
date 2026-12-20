@@ -661,7 +661,7 @@ test("홈 책 목록(2026-12-14): 학원 세무 관리 표지가 있다", () => 
 });
 
 test("전문직 책자 제목(2026-12-16 「제목의 세무사 대신에 법무사」): 변호사·법무사·건축사", { skip: !has }, () => {
-  const t = "변호사·법무사·건축사 등을 위한 전문직 사업자 세무 길잡이";
+  const t = "변호사·법무사·건축사·감정평가사 등을 위한 전문직 사업자 세무 길잡이";
   const pro = readFileSync(join(DIST, "booklet", "pro.html"), "utf8");
   assert.ok(pro.includes(`<title>${t} |`) && pro.includes(`og:title" content="${t}"`), "title·og:title");
   assert.ok(pro.includes(`@top-right{content:"${t}"`), "인쇄 머리글");
