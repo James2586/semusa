@@ -41,7 +41,7 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
   <PageHead tag="칼럼·책" photo={{ name: "own-face", w: [600, 900], ratio: "6 / 5" }} title="칼럼·책" crumbs={[{ name: "칼럼·책" }]} lead={`상속·증여, 법인, 부동산 세금을 다룬 책 ${home.booksTotal}권을 직접 썼고, 이코노미조선에 칼럼을 연재합니다.`} />
 
   <!-- 나눠 드리는 책자(public/booklet — 2026-12-13 운영자 「링크 넣기」, 병의원 책자는 같은 날 「올리기」): 사이트 쪽이 아닌 책자 한 권 문서로 잇기만 -->
-  <section class="gut booklet-sec" aria-labelledby="h-booklet h-booklet-clinic h-booklet-academy h-booklet-restaurant h-booklet-youtuber h-booklet-vet h-booklet-rental h-booklet-retail h-booklet-nonprofit h-booklet-pro h-booklet-insurance h-booklet-ecommerce h-booklet-usedcar h-booklet-cafe h-booklet-kmed h-booklet-dental h-booklet-forwarding h-booklet-broker h-booklet-rebuild h-booklet-school h-booklet-freelancer">
+  <section class="gut booklet-sec" aria-labelledby="h-booklet h-booklet-clinic h-booklet-academy h-booklet-restaurant h-booklet-youtuber h-booklet-vet h-booklet-rental h-booklet-retail h-booklet-nonprofit h-booklet-pro h-booklet-insurance h-booklet-ecommerce h-booklet-usedcar h-booklet-cafe h-booklet-kmed h-booklet-dental h-booklet-forwarding h-booklet-broker h-booklet-rebuild h-booklet-school h-booklet-freelancer h-booklet-corp">
     <div class="wrap booklet-in">
       <div>
         <span class="tag">나눠 드리는 책자</span>
@@ -189,6 +189,13 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
         <p class="booklet-x">같은 일이라도 사업소득·기타소득·근로소득으로 갈리는 기준과 대법원의 근로자 판단부터 부가가치세 면세 인적용역 조건과 사업자등록, 3.3% 원천징수와 5월 종합소득세, 업종별 경비율과 경비 증빙, 연금계좌·노란우산공제, 건강보험·국민연금·고용보험, 직장인 부업까지 프리랜서께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
       </div>
       <a class="btn btn-moss" href="/booklet/freelancer">책자 읽기</a>
+    </div>
+    <div class="wrap booklet-in">
+      <div>
+        <h2 class="sec-h" id="h-booklet-corp">대표님을 위한 법인 세무 길잡이</h2>
+        <p class="booklet-x">개인사업자와 법인의 세율 차이, 법인 설립과 법인전환, 대표의 급여·상여·퇴직금·배당, 가지급금 정리, 법인세 신고와 공제·감면, 가족 주주와 비상장주식 평가, 세무조사 대비와 가업승계까지 법인 대표께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
+      </div>
+      <a class="btn btn-moss" href="/booklet/corp">책자 읽기</a>
     </div>
   </section>
 
