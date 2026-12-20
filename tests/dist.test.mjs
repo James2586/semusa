@@ -125,7 +125,8 @@ test("책자(public/booklet): 대표 이름 앞·뒤 「세무사」 없음 · �
     assert.ok(!h.includes("세무법인 성수"), name);
     assert.match(h, /<html lang="ko"/);
     assert.ok(h.includes(`<link rel="canonical" href="https://semusatax.vercel.app/booklet/${name}">`), name);
-    assert.doesNotMatch(h, /<script|fonts\.googleapis/, name);
+    // 스크립트는 인쇄 막기(같은 사이트 /booklet/print-guard.js — 2026-12-20 운영자) 하나뿐, 바깥 글꼴·스크립트 없음
+    assert.doesNotMatch(h.replace('<script src="/booklet/print-guard.js" defer></script>', ""), /<script|fonts\.googleapis/, name);
   }
 });
 
@@ -686,7 +687,7 @@ test("비상장주식 평가 책자(2026-12-21 「비상장주식평가 책자�
   assert.ok(c.includes("「비상장주식과 영업권 평가실무」 저자 · 이코노미조선 칼럼니스트"));
   assert.ok(c.includes("rotasun@naver.com") && !c.includes("sungtax@kakao.com"));
   assert.ok(c.includes("<span>세무회계</span>"));
-  assert.ok(!/<script|fonts\.googleapis/.test(c));
+  assert.ok(!/<script|fonts\.googleapis/.test(c.replace('<script src="/booklet/print-guard.js" defer></script>', "")));
   const col = readFileSync(join(DIST, "columns.html"), "utf8");
   assert.ok(col.includes('href="/booklet/stock"'));
 });
