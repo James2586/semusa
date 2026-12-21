@@ -800,6 +800,10 @@ test("부동산 매매업 책자(2026-12-22 「부동산 매매업 책자 만들
   assert.ok(c.includes("<span>세무회계</span>"));
   assert.ok(!/fonts\.googleapis/.test(c));
   assert.deepEqual(c.match(/<script[^>]*>/g), ['<script src="/booklet/print-guard.js" defer>']);
+  // 조정대상지역 표와 지도(운영자 「목록 넣어」·「지도도 추가해」, 2026-12-22): 지도 출처 표시(SGIS 공공누리 제1유형, vuski/admdongkor CC BY 4.0)를 지우지 말 것
+  assert.ok(c.includes("경기 화성 동탄구, 용인 기흥구, 구리"));
+  assert.ok(c.includes('aria-label="2026년 12월 기준 조정대상지역 지도'));
+  assert.ok(c.includes("vuski/admdongkor(github.com/vuski/admdongkor, CC BY 4.0)"));
   const col = readFileSync(join(DIST, "columns.html"), "utf8");
   assert.ok(col.includes('href="/booklet/dealer"'));
 });
