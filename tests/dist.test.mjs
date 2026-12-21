@@ -638,7 +638,7 @@ test("법인 책자(2026-12-21 「법인컨설팅 책자는 어떠니」·「만
 });
 
 test("책자 차례 쪽 번호(2026-12-14): 차례의 모든 줄에 쪽 번호가 있고 앞으로만 간다", { skip: !has }, () => {
-  for (const name of ["vet", "rental", "retail", "nonprofit", "pro", "insurance", "ecommerce", "usedcar", "cafe", "kmed", "dental", "forwarding", "broker", "rebuild", "school", "freelancer", "corp", "stock", "travel", "publish", "liquor", "pharmwholesale", "lodging", "newhouse"]) {
+  for (const name of ["vet", "rental", "retail", "nonprofit", "pro", "insurance", "ecommerce", "usedcar", "cafe", "kmed", "dental", "forwarding", "broker", "rebuild", "school", "freelancer", "corp", "stock", "travel", "publish", "liquor", "pharmwholesale", "lodging", "newhouse", "family"]) {
     const h = readFileSync(join(DIST, "booklet", `${name}.html`), "utf8");
     const toc = h.slice(h.indexOf('<nav class="toc"'), h.indexOf("</nav>", h.indexOf('<nav class="toc"')));
     const links = toc.match(/<a [^>]*href="#v?s\d+"[^>]*>.*?<\/a>/g) || [];
