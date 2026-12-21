@@ -119,7 +119,7 @@ test("5단계: '다음 단계에서 채웁니다' 자리가 남지 않고, 서�
 });
 
 test("책자(public/booklet): 대표 이름 앞·뒤 「세무사」 없음 · 예전 사무소 이름 없음 · 바깥 글꼴·스크립트 없음", { skip: !has }, () => {
-  for (const name of ["pharmacy", "clinic", "academy", "restaurant", "youtuber", "vet", "rental", "retail", "nonprofit", "pro", "insurance", "ecommerce", "usedcar", "cafe", "kmed", "dental", "forwarding", "broker", "rebuild", "school", "freelancer", "corp", "stock", "travel", "publish", "liquor", "pharmwholesale", "lodging", "newhouse", "family", "stocktrust"]) {
+  for (const name of ["pharmacy", "clinic", "academy", "restaurant", "youtuber", "vet", "rental", "retail", "nonprofit", "pro", "insurance", "ecommerce", "usedcar", "cafe", "kmed", "dental", "forwarding", "broker", "rebuild", "school", "freelancer", "corp", "stock", "travel", "publish", "liquor", "pharmwholesale", "lodging", "newhouse", "family", "stocktrust", "advance"]) {
     const h = readFileSync(join(DIST, "booklet", `${name}.html`), "utf8");
     assert.doesNotMatch(h, NAME_TITLE_RE, name);
     assert.ok(!h.includes("세무법인 성수"), name);
@@ -638,7 +638,7 @@ test("법인 책자(2026-12-21 「법인컨설팅 책자는 어떠니」·「만
 });
 
 test("책자 차례 쪽 번호(2026-12-14): 차례의 모든 줄에 쪽 번호가 있고 앞으로만 간다", { skip: !has }, () => {
-  for (const name of ["vet", "rental", "retail", "nonprofit", "pro", "insurance", "ecommerce", "usedcar", "cafe", "kmed", "dental", "forwarding", "broker", "rebuild", "school", "freelancer", "corp", "stock", "travel", "publish", "liquor", "pharmwholesale", "lodging", "newhouse", "family", "stocktrust"]) {
+  for (const name of ["vet", "rental", "retail", "nonprofit", "pro", "insurance", "ecommerce", "usedcar", "cafe", "kmed", "dental", "forwarding", "broker", "rebuild", "school", "freelancer", "corp", "stock", "travel", "publish", "liquor", "pharmwholesale", "lodging", "newhouse", "family", "stocktrust", "advance"]) {
     const h = readFileSync(join(DIST, "booklet", `${name}.html`), "utf8");
     const toc = h.slice(h.indexOf('<nav class="toc"'), h.indexOf("</nav>", h.indexOf('<nav class="toc"')));
     const links = toc.match(/<a [^>]*href="#v?s\d+"[^>]*>.*?<\/a>/g) || [];
@@ -655,7 +655,7 @@ test("책자 차례 쪽 번호(2026-12-14): 차례의 모든 줄에 쪽 번호�
 });
 
 test("책자 저자 줄(2026-12-14): 그 업종 책 이름 + 저자, 공저자·다른 업종 책 이름 없음", { skip: !has }, () => {
-  const want = { pharmacy: "알면 돈 버는 약국 세금의 정석", clinic: "병·의원 세무 관리", academy: "학원 세무 관리", restaurant: "알면 돈 버는 음식점 세금의 정석", youtuber: "크리에이터를 위한 유튜버 세무 관리", vet: "동물병원 세무 관리", rental: "알면 돈 버는 임대사업자 세금의 정석", retail: "알면 돈 버는 도소매업 세금의 정석", nonprofit: "비영리법인 세금의 정석", pro: "전문직 사업자 세무 관리", insurance: "알면 돈 버는 보험설계사 세금의 정석", ecommerce: "알면 돈 버는 도소매업 세금의 정석", usedcar: "알면 돈 버는 도소매업 세금의 정석", cafe: "알면 돈 버는 음식점 세금의 정석", kmed: "병·의원 세무 관리", dental: "병·의원 세무 관리", forwarding: "알면 돈 버는 부가가치세 오늘부터 시작", broker: "알아두면 돈이 되는 부동산 절세전략", rebuild: "알면 돈 버는 양도소득세 절세전략", school: "비영리법인 세금의 정석", freelancer: "알면 돈 버는 보험설계사 세금의 정석", corp: "알면 돈 버는 법인컨설팅", stock: "비상장주식과 영업권 평가실무", travel: "알면 돈 버는 부가가치세 오늘부터 시작", publish: "알면 돈 버는 부가가치세 오늘부터 시작", liquor: "알면 돈 버는 도소매업 세금의 정석", pharmwholesale: "알면 돈 버는 도소매업 세금의 정석", lodging: "알면 돈 버는 부가가치세 오늘부터 시작", newhouse: "알아두면 돈이 되는 부동산 절세전략", family: "알면 돈이 되는 특정법인 증여플랜", stocktrust: "알면 돈이 되는 주식명의신탁 정리실무" };
+  const want = { pharmacy: "알면 돈 버는 약국 세금의 정석", clinic: "병·의원 세무 관리", academy: "학원 세무 관리", restaurant: "알면 돈 버는 음식점 세금의 정석", youtuber: "크리에이터를 위한 유튜버 세무 관리", vet: "동물병원 세무 관리", rental: "알면 돈 버는 임대사업자 세금의 정석", retail: "알면 돈 버는 도소매업 세금의 정석", nonprofit: "비영리법인 세금의 정석", pro: "전문직 사업자 세무 관리", insurance: "알면 돈 버는 보험설계사 세금의 정석", ecommerce: "알면 돈 버는 도소매업 세금의 정석", usedcar: "알면 돈 버는 도소매업 세금의 정석", cafe: "알면 돈 버는 음식점 세금의 정석", kmed: "병·의원 세무 관리", dental: "병·의원 세무 관리", forwarding: "알면 돈 버는 부가가치세 오늘부터 시작", broker: "알아두면 돈이 되는 부동산 절세전략", rebuild: "알면 돈 버는 양도소득세 절세전략", school: "비영리법인 세금의 정석", freelancer: "알면 돈 버는 보험설계사 세금의 정석", corp: "알면 돈 버는 법인컨설팅", stock: "비상장주식과 영업권 평가실무", travel: "알면 돈 버는 부가가치세 오늘부터 시작", publish: "알면 돈 버는 부가가치세 오늘부터 시작", liquor: "알면 돈 버는 도소매업 세금의 정석", pharmwholesale: "알면 돈 버는 도소매업 세금의 정석", lodging: "알면 돈 버는 부가가치세 오늘부터 시작", newhouse: "알아두면 돈이 되는 부동산 절세전략", family: "알면 돈이 되는 특정법인 증여플랜", stocktrust: "알면 돈이 되는 주식명의신탁 정리실무", advance: "알아두면 돈이 되는 가지급금 정리실무" };
   for (const [n, book] of Object.entries(want)) {
     const h = readFileSync(join(DIST, "booklet", `${n}.html`), "utf8");
     assert.doesNotMatch(h, /공저자/, n);
@@ -770,4 +770,14 @@ test("주식 명의신탁 책자(2026-12-21 Tasks 「주식명의신탁 책자�
   assert.ok(!/주택신축|숙박|의약품|주류|가족법인/.test(c));
   const col = readFileSync(join(DIST, "columns.html"), "utf8");
   assert.ok(col.includes('href="/booklet/stocktrust"'));
+});
+
+test("가지급금 정리 책자(2026-12-21 운영자 「가지급금정리 책자는 어떠니」): 칼럼 쪽 링크와 저자 줄", { skip: !has }, () => {
+  const c = readFileSync(join(DIST, "booklet", "advance.html"), "utf8");
+  assert.match(c, /<link rel="canonical" href="https:\/\/semusatax\.vercel\.app\/booklet\/advance">/);
+  assert.ok(c.includes("「알아두면 돈이 되는 가지급금 정리실무」 저자 · 이코노미조선 칼럼니스트"));
+  assert.ok(c.includes("rotasun@naver.com") && !c.includes("sungtax@kakao.com"));
+  assert.ok(!/주택신축|숙박|의약품|주류|명의신탁/.test(c));
+  const col = readFileSync(join(DIST, "columns.html"), "utf8");
+  assert.ok(col.includes('href="/booklet/advance"'));
 });
