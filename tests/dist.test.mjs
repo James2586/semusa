@@ -589,7 +589,7 @@ test("재건축·재개발 책자(2026-12-20 「재건축 책자는 어떠니」
   assert.match(rb, /지방세특례제한법 제74조제5항제3호/);
   assert.match(rb, /8천만 원 이하/);
   assert.match(rb, /조세특례제한법 제104조의7제3항/);
-  assert.match(rb, /국회 통과·공포 전/);
+  assert.match(rb, /2026년 12월 22일 공포/); assert.doesNotMatch(rb, /국회 통과·공포 전/);
   assert.ok(rb.includes("「알면 돈 버는 양도소득세 절세전략」 저자 · 이코노미조선 칼럼니스트"));
   assert.doesNotMatch(rb.replace(/<svg[\s\S]*?<\/svg>/g, ""), /개업공인중개사|포워딩|원장님/);
   assert.ok(rb.includes("rotasun@naver.com") && !rb.includes("sungtax@kakao.com"));
@@ -619,7 +619,7 @@ test("프리랜서 책자(2026-12-20 「프리랜서 책자는 어떠니」·「
   assert.match(fl, /근로기준법 제2조제1항제1호/);
   assert.match(fl, /부가가치세법 제26조제1항제15호/);
   assert.match(fl, /940926/);
-  assert.match(fl, /국회 통과·공포 전/);
+  assert.match(fl, /2026년 12월 22일 공포/); assert.doesNotMatch(fl, /국회 통과·공포 전/);
   assert.ok(fl.includes("「알면 돈 버는 보험설계사 세금의 정석」 저자 · 이코노미조선 칼럼니스트"));
   assert.doesNotMatch(fl.replace(/<svg[\s\S]*?<\/svg>/g, ""), /조합원|개업공인중개사|포워딩|원장님|학교법인/);
   assert.ok(fl.includes("rotasun@naver.com") && !fl.includes("sungtax@kakao.com"));
