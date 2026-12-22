@@ -773,7 +773,15 @@ test("특정법인 증여 계산 사례 책자(2026-12-22 「계산 사례 책�
   assert.ok(c.includes('id="pg-style"') && c.includes("https://semusatax.vercel.app/booklet/corpcase</p>"));
   assert.doesNotMatch(c.replace('<script src="/booklet/print-guard.js" defer></script>', ""), /<script|fonts\.googleapis/);
   const toc = c.slice(c.indexOf('<nav class="toc"'), c.indexOf("</nav>", c.indexOf('<nav class="toc"')));
-  assert.ok((toc.match(/href="#v?s\d+"/g) || []).length >= 40);
+  const links = toc.match(/<a [^>]*href="#v?s\d+"[^>]*>.*?<\/a>/g) || [];
+  assert.ok(links.length >= 40);
+  let last = 0;
+  for (const a of links) {
+    const m = a.match(/<b>(\d+)<\/b><\/a>$/); // 2026-12-23 미리보기에서 잰 A4 26쪽 기준
+    assert.ok(m, a.slice(0, 80));
+    assert.ok(+m[1] >= last, a.slice(0, 80));
+    last = +m[1];
+  }
   assert.ok(!toc.includes("data-ref"));
   for (const href of ["/calculators/corp-gift", "/calculators/corp-loan", "/calculators/corp-dividend"]) assert.ok(c.includes(href), href);
   const col = readFileSync(join(DIST, "columns.html"), "utf8");
