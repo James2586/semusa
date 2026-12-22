@@ -907,6 +907,8 @@ test("상속주택 책자(2026-12-22 「따로 한 권으로 만들기」): 칼�
   assert.ok(c.includes("파는 기한은 없습니다"));
   assert.ok(c.includes("70% 이상(시행령 미정)"));
   assert.ok(c.includes("새 집을 산 날부터 2년") && !c.includes("새 집을 산 날부터 3년 안에 내 집을 팔면")); // 소득령 §155①1(2026.10.1 시행)
+  assert.ok(c.includes("한 사람이라도 외국에 주소를 두면 9개월") && !c.includes("상속인 전원이 외국")); // 상증법 기본통칙 67-0…1(2024.3.15 개정)
+  assert.ok(c.includes("6월 1일부터 15일 안에 시·군·구에 신고해야") && c.includes("정비구역에 있는 집은 이 예외를 쓸 수 없습니다")); // 지방세법 §120①2, 지방세령 §28의4⑥1
   assert.ok(!/부동산 매매업|매매사업자를 위한/.test(c));
   const col = readFileSync(join(DIST, "columns.html"), "utf8");
   assert.ok(col.indexOf('href="/booklet/succession"') < col.indexOf('href="/booklet/heirhome"') && col.includes('href="/booklet/heirhome"'));
