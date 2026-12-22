@@ -762,6 +762,25 @@ test("가족법인 책자(2026-12-21 「가족법인 책자는?」): 칼럼 쪽 
   assert.ok(col.includes('href="/booklet/family"'));
 });
 
+test("특정법인 증여 계산 사례 책자(2026-12-22 「계산 사례 책자로 만들어」): 칼럼 쪽 링크(가족법인 다음)·저자 줄·인쇄 막기·차례", { skip: !has }, () => {
+  const c = readFileSync(join(DIST, "booklet", "corpcase.html"), "utf8");
+  assert.match(c, /<link rel="canonical" href="https:\/\/semusatax\.vercel\.app\/booklet\/corpcase">/);
+  assert.ok(c.includes("<title>자녀의 법인으로 재산을 옮기려는 부모님을 위한 특정법인 증여 계산 사례 길잡이 |"));
+  assert.ok(c.includes("「알면 돈이 되는 특정법인 증여플랜」 저자 · 이코노미조선 칼럼니스트"));
+  assert.ok(c.includes("rotasun@naver.com") && !c.includes("sungtax@kakao.com"));
+  assert.doesNotMatch(c, NAME_TITLE_RE);
+  assert.ok(!c.includes("세무법인 성수") && !/공저자/.test(c));
+  assert.ok(c.includes('id="pg-style"') && c.includes("https://semusatax.vercel.app/booklet/corpcase</p>"));
+  assert.doesNotMatch(c.replace('<script src="/booklet/print-guard.js" defer></script>', ""), /<script|fonts\.googleapis/);
+  const toc = c.slice(c.indexOf('<nav class="toc"'), c.indexOf("</nav>", c.indexOf('<nav class="toc"')));
+  assert.ok((toc.match(/href="#v?s\d+"/g) || []).length >= 40);
+  assert.ok(!toc.includes("data-ref"));
+  for (const href of ["/calculators/corp-gift", "/calculators/corp-loan", "/calculators/corp-dividend"]) assert.ok(c.includes(href), href);
+  const col = readFileSync(join(DIST, "columns.html"), "utf8");
+  assert.ok(col.includes('href="/booklet/corpcase"'));
+  assert.ok(col.indexOf('href="/booklet/family"') < col.indexOf('href="/booklet/corpcase"') && col.indexOf('href="/booklet/corpcase"') < col.indexOf('href="/booklet/stocktrust"'));
+});
+
 test("주식 명의신탁 책자(2026-12-21 Tasks 「주식명의신탁 책자」): 칼럼 쪽 링크와 저자 줄", { skip: !has }, () => {
   const c = readFileSync(join(DIST, "booklet", "stocktrust.html"), "utf8");
   assert.match(c, /<link rel="canonical" href="https:\/\/semusatax\.vercel\.app\/booklet\/stocktrust">/);
