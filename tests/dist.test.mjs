@@ -960,6 +960,7 @@ test("취득세 책자(2026-12-22 「취득세 책자 지금 만들기」): 칼�
   assert.deepEqual(c.match(/<script[^>]*>/g), ['<script src="/booklet/print-guard.js" defer>']);
   assert.ok(c.includes("6. 아직 정해지지 않은 것"));
   assert.ok(c.includes("이 책을 만드는 지금은 법이 아닙니다"));
+  assert.ok(c.includes("부동산세제과-1670") && c.includes("이하인 집은 5년이 지나도 넣지 않습니다") && c.includes("이하는 계속 빠짐"));
   assert.ok(!/매매사업자를 위한|부동산 매매업 세무 길잡이/.test(c));
   const col = readFileSync(join(DIST, "columns.html"), "utf8");
   assert.ok(col.includes('href="/booklet/acq"'));
