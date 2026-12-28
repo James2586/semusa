@@ -520,6 +520,11 @@ test("카페 책자(2026-12-16 「카페업종 책도 쓸 수 있니?」·「응
   assert.match(cf, /서면상속증여2017-204/);
   assert.match(cf, /조세특례제한법 제127조 제4항/);
   assert.match(cf, /1,238,532원/);
+  assert.match(cf, /개인, 제조업 가운데 과자점업/); // 2026-12-28 「세 가지 넣기」: 빵 업종 공제율·이중 공제 주의·온라인 판매
+  assert.match(cf, /849,056원/);
+  assert.match(cf, /계산서와 카드전표가 둘 다 남지만, 공제는 한 번뿐입니다/);
+  assert.match(cf, /원두와 구움과자를 온라인으로 팔 때/);
+  assert.doesNotMatch(cf, /109분의 9는 2026년 12월 31일까지입니다/);
   assert.doesNotMatch(cf, /식당/);
   const col = readFileSync(join(DIST, "columns.html"), "utf8");
   assert.ok(col.includes('href="/booklet/cafe"'));
