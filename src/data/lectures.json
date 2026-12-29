@@ -99,7 +99,7 @@
       ]
     },
     {
-      "slug": "privacy",
+      "slug": "claude-personal-info",
       "title": "클로드와 개인정보 보호",
       "tag": "개인정보 보호",
       "lead": "「모델 개선」 끄기, 보낸 자료가 남는 기간, 올리기 전에 자동으로 가리는 도구와 스킬까지 따라 해 봅니다.",
@@ -140,12 +140,12 @@
       "downloads": [
         {
           "label": "PPT 내려받기",
-          "file": "/lecture/privacy/privacy.pptx",
+          "file": "/lecture/claude-personal-info/claude-personal-info.pptx",
           "name": "클로드와_개인정보_보호.pptx"
         },
         {
           "label": "실습 파일 내려받기 (가리기 도구·스킬·가짜 자료)",
-          "file": "/lecture/privacy/privacy-practice.zip",
+          "file": "/lecture/claude-personal-info/masking-practice.zip",
           "name": "개인정보_가리기_실습파일.zip"
         }
       ]
