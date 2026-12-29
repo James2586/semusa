@@ -1,0 +1,43 @@
+---
+// 강의 자료(2026-12-29 운영자 「홈페이지에 이 ppt올릴 수 있니」·「이것도」): 강의 슬라이드를 그림으로 넘겨 보고 PPT를 내려받는 모음.
+// 글은 src/data/lectures.json 그대로, 슬라이드 그림은 public/lecture/<slug>/NN-800·1280.webp(PPT를 그림으로 바꾼 것).
+import Base from "../../layouts/Base.astro";
+import PageHead from "../../components/PageHead.astro";
+import data from "../../data/lectures.json";
+---
+<Base title="강의 자료" description={data.intro}>
+  <PageHead tag="강의 자료" title="강의 자료" crumbs={[{ name: "강의 자료" }]} lead={data.intro} />
+  <section class="gut lc-sec">
+    <ul class="wrap lc-list">
+      {data.lectures.map((l, i) => (
+        <li class="lc-card">
+          <a class="lc-thumb" href={`/lectures/${l.slug}`} aria-hidden="true" tabindex="-1">
+            <img src={`/lecture/${l.slug}/01-800.webp`} width="800" height="450" alt="" loading={i < 2 ? "eager" : "lazy"} decoding="async" />
+          </a>
+          <div class="lc-text">
+            <p class="lc-tag">{l.tag} · 슬라이드 {l.slides.length}장</p>
+            <h2 class="lc-h"><a href={`/lectures/${l.slug}`}>{l.title}</a></h2>
+            <p class="lc-lead">{l.lead}</p>
+            <a class="btn btn-moss" href={`/lectures/${l.slug}`}>슬라이드 보기</a>
+          </div>
+        </li>
+      ))}
+    </ul>
+    <p class="wrap lc-note">{data.note}</p>
+  </section>
+</Base>
+<style>
+  .lc-sec { padding-block: 24px 64px; }
+  .lc-list { list-style: none; margin: 0 auto; padding: 0; display: grid; gap: 24px; }
+  .lc-card { display: grid; gap: 16px; padding: 20px 0; border-top: 1px solid var(--line); }
+  .lc-thumb img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+  .lc-text { display: grid; gap: 8px; align-content: start; }
+  .lc-tag { margin: 0; font-size: 14px; color: var(--ink2); }
+  .lc-h { margin: 0; font-size: 21px; line-height: 1.4; }
+  .lc-h a { color: var(--ink); text-decoration: none; }
+  .lc-h a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .lc-lead { margin: 0; }
+  .lc-text .btn { justify-self: start; margin-top: 4px; }
+  .lc-note { font-size: 15px; color: var(--ink2); margin-top: 8px; }
+  @media (min-width: 900px) { .lc-card { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 28px; align-items: center; } }
+</style>
