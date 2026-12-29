@@ -494,6 +494,14 @@ test("전문직·보험설계사 책자(2026-12-14 「왜 이 두개는 안 만�
   const pro = readFileSync(join(DIST, "booklet", "pro.html"), "utf8");
   assert.match(pro, /부가가치세법 시행령 제109조제2항제7호/);
   assert.match(pro, /10만 원 이상/);
+  assert.match(pro, /2028년부터는 현행 법률상 공제율 1%/); // 2026-12-29 「여섯 가지 모두 반영」
+  assert.doesNotMatch(pro, /2027년부터는 현행 법률상 공제율 1%|2026년 귀속까지/);
+  assert.match(pro, /2027년 1월 1일 이후 지급하는 금액은 2%/);
+  assert.match(pro, /2027년부터 낸 월세 1,400만 원/);
+  assert.match(pro, /현금매출명세서를 함께 냅니다/);
+  assert.match(pro, /직원을 늘리면 통합고용세액공제/);
+  assert.match(pro, /기장세액공제는 받을 수 없습니다/);
+  assert.match(pro, /의뢰인 대신 낸 세금과 수수료/);
   const ins = readFileSync(join(DIST, "booklet", "insurance.html"), "utf8");
   assert.match(ins, /656,800원/);
   assert.match(ins, /시행규칙 제64조제2호/);
