@@ -3,6 +3,7 @@
 // 글은 src/data/tools.json(운영자 영상 글 줄 그대로 — validate-data checkTools)·calculators.json·site.json에서만. 비상장주식 가치평가는 2026-10-28 운영자.
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
+import lectures from "../data/lectures.json";
 import VideoCard from "../components/VideoCard.astro";
 import site from "../data/site.json";
 import tools from "../data/tools.json";
@@ -72,6 +73,16 @@ const calcCount = calcData.calculators.length;
         <p class="more"><a class="more-link" href={site.stockVal.url} target="_blank" rel="noopener">{site.stockVal.name} 열기 <span aria-hidden="true">↗</span><span class="sr-only">(새 창 · {site.stockVal.note})</span></a></p>
       </div>
       <VideoCard id={tools.stockVal.video} />
+    </div>
+  </section>
+
+  <!-- 강의 자료(2026-12-29): 글은 lectures.json 그대로 -->
+  <section class="sec gut ruled" aria-labelledby="h-tl-lec">
+    <div class="wrap">
+      <span class="tag">따라 하는 강의</span>
+      <h2 class="sec-h" id="h-tl-lec">강의 자료</h2>
+      <p class="sec-sub">{lectures.intro}</p>
+      <p class="more"><a class="more-link" href="/lectures">강의 자료 {lectures.lectures.length}편 보기 ›</a></p>
     </div>
   </section>
 

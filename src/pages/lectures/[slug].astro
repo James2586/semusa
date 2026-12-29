@@ -1,0 +1,52 @@
+---
+// 강의 한 편(2026-12-29): 슬라이드 그림을 위에서 아래로 — 자동 넘김·재생 없음, 자바스크립트 없음. 그림 설명(alt)은 슬라이드 첫 두 줄 글(lectures.json slides).
+import Base from "../../layouts/Base.astro";
+import PageHead from "../../components/PageHead.astro";
+import data from "../../data/lectures.json";
+
+export function getStaticPaths() {
+  return data.lectures.map((l) => ({ params: { slug: l.slug }, props: { lec: l } }));
+}
+const { lec } = Astro.props as { lec: (typeof data.lectures)[number] };
+const nn = (i: number) => String(i + 1).padStart(2, "0");
+const others = data.lectures.filter((l) => l.slug !== lec.slug);
+---
+<Base title={lec.title} description={lec.lead}>
+  <PageHead tag={`강의 자료 · ${lec.tag}`} title={lec.title} crumbs={[{ name: "강의 자료", href: "/lectures" }, { name: lec.title }]} lead={lec.lead} />
+  <section class="gut ld-sec">
+    <div class="wrap ld-in">
+      <div class="ld-bar">
+        <p class="ld-meta">슬라이드 {lec.slides.length}장 · {lec.asOf} 기준</p>
+        <div class="ld-dl">
+          {lec.downloads.map((d) => <a class="btn btn-moss" href={d.file} download={d.name}>{d.label}</a>)}
+        </div>
+      </div>
+      <ol class="ld-slides">
+        {lec.slides.map((alt, i) => (
+          <li id={`s${i + 1}`}>
+            <img src={`/lecture/${lec.slug}/${nn(i)}-1280.webp`} srcset={`/lecture/${lec.slug}/${nn(i)}-800.webp 800w, /lecture/${lec.slug}/${nn(i)}-1280.webp 1280w`} sizes="(min-width: 1100px) 1040px, 100vw" width="1280" height="721" alt={`${i + 1}쪽: ${alt}`} loading={i < 1 ? "eager" : "lazy"} decoding="async" />
+          </li>
+        ))}
+      </ol>
+      <p class="ld-note">{data.note}</p>
+      <nav class="ld-more" aria-label="다른 강의 자료">
+        <h2 class="sec-h">다른 강의 자료</h2>
+        <ul>{others.map((l) => <li><a href={`/lectures/${l.slug}`}>{l.title}</a></li>)}</ul>
+        <p class="more"><a class="more-link" href="/lectures">강의 자료 모두 보기 ›</a></p>
+      </nav>
+    </div>
+  </section>
+</Base>
+<style>
+  .ld-sec { padding-block: 16px 64px; }
+  .ld-in { display: grid; gap: 24px; }
+  .ld-bar { display: grid; gap: 12px; }
+  .ld-meta { margin: 0; font-size: 15px; color: var(--ink2); }
+  .ld-dl { display: flex; flex-wrap: wrap; gap: 10px; }
+  .ld-slides { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; max-width: 1040px; }
+  .ld-slides img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+  .ld-note { font-size: 15px; color: var(--ink2); max-width: 46em; }
+  .ld-more { display: grid; gap: 10px; padding-top: 20px; border-top: 1px solid var(--line); }
+  .ld-more ul { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
+  .ld-more a { color: var(--ink); text-underline-offset: 3px; }
+</style>
