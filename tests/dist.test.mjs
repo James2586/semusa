@@ -17,8 +17,8 @@ function htmlFiles(dir) {
   });
 }
 
-test("페이지 45개(색인 41 + 공지·개인정보·오프라인 + 404)", { skip: !has }, () => {
-  assert.equal(htmlFiles(DIST).length, 45);
+test("페이지 53개(색인 49 + 공지·개인정보·오프라인 + 404) — 강의 자료 목록 1 + 강의 7편(2026-12-30 클로드 웹과 앱·상담일지 프로그램)", { skip: !has }, () => {
+  assert.equal(htmlFiles(DIST).length, 53);
 });
 
 test("모든 페이지: lang=ko, 제목, 설명, canonical, h1 하나, 본문 건너뛰기", { skip: !has }, () => {
@@ -46,8 +46,14 @@ test("공지·개인정보·404는 noindex이고 sitemap에 없다", { skip: !ha
     assert.match(readFileSync(join(DIST, p), "utf8"), /<meta name="robots" content="noindex"/, p);
   }
   const sm = readFileSync(join(DIST, "sitemap-0.xml"), "utf8");
-  assert.equal((sm.match(/<loc>/g) || []).length, 41);
+  assert.equal((sm.match(/<loc>/g) || []).length, 49);
   assert.ok(!/notice|privacy|404/.test(sm));
+});
+
+test("머리 메뉴에 강의 자료(큰 화면 「강의」, 휴대폰 메뉴 「강의 자료」) — 2026-12-30 운영자 「메뉴에 넣기」", { skip: !has }, () => {
+  const h = readFileSync(join(DIST, "index.html"), "utf8");
+  assert.match(h, /<a class="gnb-a" href="\/lectures"[^>]*>강의<\/a>/);
+  assert.match(h, /<a href="\/lectures"[^>]*>강의 자료<\/a>/);
 });
 
 test("바깥 새 창 링크에는 rel=noopener", { skip: !has }, () => {
