@@ -1,0 +1,39 @@
+---
+// 책 실습 파일(2026-12-30 운영자 「홈페이지에서 해당 실습자료를 직접 다운로드 받아가라고 하면서 링크 qr을 추가해」):
+// 책에 QR로 찍힌 주소라 /book/sangdam은 바꾸지 않는다. 글은 src/data/bookFiles.json, 파일은 public/book/sangdam/.
+// zip을 바꿀 땐 지어낸 자료만 들어 있는지(실제 고객·개인정보·열쇠·내부 주소 없음) 먼저 본다.
+import Base from "../../layouts/Base.astro";
+import PageHead from "../../components/PageHead.astro";
+import data from "../../data/bookFiles.json";
+const b = data.sangdam;
+---
+<Base title={b.title} description={b.lead}>
+  <PageHead tag={`책 실습 파일 · ${b.asOf} 기준`} title={b.title} crumbs={[{ name: b.title }]} lead={b.lead} />
+  <section class="gut bf-sec">
+    <div class="wrap bf-in">
+      <p class="bf-book">「{b.book}」</p>
+      <p><a class="btn btn-moss" href={b.file} download={b.name}>실습 파일 내려받기 (zip)</a></p>
+      <h2 class="sec-h">들어 있는 파일</h2>
+      <div class="bf-wrap">
+        <table class="bf-table">
+          <thead><tr><th scope="col">폴더</th><th scope="col">파일</th><th scope="col">쓰는 곳</th></tr></thead>
+          <tbody>
+            {b.files.map(([f, n, u]) => <tr><td>{f}</td><td>{n}</td><td>{u}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+      <ul class="bf-notes">{b.notes.map((n) => <li>{n}</li>)}</ul>
+    </div>
+  </section>
+</Base>
+<style>
+  .bf-sec { padding-block: 16px 64px; }
+  .bf-in { display: grid; gap: 16px; max-width: 900px; }
+  .bf-book { margin: 0; font-weight: 700; }
+  .bf-in .btn { justify-self: start; }
+  .bf-wrap { overflow-x: auto; }
+  .bf-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .bf-table th, .bf-table td { border-top: 1px solid var(--line); padding: 10px 8px; text-align: left; vertical-align: top; }
+  .bf-table td:nth-child(2) { word-break: break-all; }
+  .bf-notes { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; font-size: 15px; color: var(--ink2); }
+</style>
