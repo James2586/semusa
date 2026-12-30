@@ -50,6 +50,12 @@ test("공지·개인정보·404는 noindex이고 sitemap에 없다", { skip: !ha
   assert.ok(!/notice|privacy|404/.test(sm));
 });
 
+test("머리 메뉴에 강의 자료(큰 화면 「강의」, 휴대폰 메뉴 「강의 자료」) — 2026-12-30 운영자 「메뉴에 넣기」", { skip: !has }, () => {
+  const h = readFileSync(join(DIST, "index.html"), "utf8");
+  assert.match(h, /<a class="gnb-a" href="\/lectures"[^>]*>강의<\/a>/);
+  assert.match(h, /<a href="\/lectures"[^>]*>강의 자료<\/a>/);
+});
+
 test("바깥 새 창 링크에는 rel=noopener", { skip: !has }, () => {
   for (const f of htmlFiles(DIST)) {
     for (const a of readFileSync(f, "utf8").match(/<a [^>]*target="_blank"[^>]*>/g) || []) {
