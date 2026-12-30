@@ -17,8 +17,8 @@ function htmlFiles(dir) {
   });
 }
 
-test("페이지 52개(색인 48 + 공지·개인정보·오프라인 + 404) — 강의 자료 목록 1 + 강의 6편(2026-12-30 클로드 웹과 앱)", { skip: !has }, () => {
-  assert.equal(htmlFiles(DIST).length, 52);
+test("페이지 53개(색인 49 + 공지·개인정보·오프라인 + 404) — 강의 자료 목록 1 + 강의 7편(2026-12-30 클로드 웹과 앱·상담일지 프로그램)", { skip: !has }, () => {
+  assert.equal(htmlFiles(DIST).length, 53);
 });
 
 test("모든 페이지: lang=ko, 제목, 설명, canonical, h1 하나, 본문 건너뛰기", { skip: !has }, () => {
@@ -46,7 +46,7 @@ test("공지·개인정보·404는 noindex이고 sitemap에 없다", { skip: !ha
     assert.match(readFileSync(join(DIST, p), "utf8"), /<meta name="robots" content="noindex"/, p);
   }
   const sm = readFileSync(join(DIST, "sitemap-0.xml"), "utf8");
-  assert.equal((sm.match(/<loc>/g) || []).length, 48);
+  assert.equal((sm.match(/<loc>/g) || []).length, 49);
   assert.ok(!/notice|privacy|404/.test(sm));
 });
 
