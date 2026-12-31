@@ -72,3 +72,12 @@ test("책자마다 차례 안내 글이 그림과 겹치지 않는다(휴대폰�
     assert.ok(i > h.indexOf("@media(max-width:600px){") && i < h.indexOf("@media print{"), f);
   }
 });
+
+// 2026-12-31 운영자 「포워딩업 책자 표지도 고치고」: 제목 낱말이 긴 책은 900~1100px 창에서 표지가 가로로 넘쳤다 — 그 폭에서 제목 글자를 줄인다.
+test("제목 낱말이 긴 책자 4권은 좁은 PC 창에서 표지 제목을 줄인다", () => {
+  for (const k of ["forwarding", "broker", "welfare", "newhouse"]) {
+    const h = src(k);
+    const i = h.indexOf(".cv h1{font-size:clamp(34px,4vw,52px)}}");
+    assert.ok(i > h.indexOf("@media (min-width:900px){") && i < h.indexOf("@media print{"), k);
+  }
+});
