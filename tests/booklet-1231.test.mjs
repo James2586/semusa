@@ -2,7 +2,7 @@
 // 다른 책자 PR과 dist.test.mjs의 긴 목록 줄을 함께 고치지 않으려고 따로 둔다.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { NAME_TITLE_RE } from "../scripts/validate-data.mjs";
 
 const DIST = new URL("../dist/", import.meta.url);
@@ -60,4 +60,15 @@ test("고친 책자 차례: 줄마다 쪽 번호가 있고 앞으로만 가며, 
 test("통합투자세액공제 2027년 권역별 비율이 책자 11권에 있다(조특법 §24①·부칙 §44)", () => {
   for (const k of ["academy", "cafe", "clinic", "corp", "dental", "kmed", "pharmacy", "restaurant", "retail", "vet", "youtuber"]) assert.ok(src(k).includes("1권역 10%, 2권역 11%, 3권역 13%, 4권역 15%"), k);
   assert.ok(!src("restaurant").includes("109분의 9는 2026년 12월 31일까지입니다"));
+});
+
+// 2026-12-31 운영자 「50권 모두 고치고 qa병합해」: 휴대폰 차례에서 그림(.tart)이 안내 글과 겹쳤다. 새 책자도 이 줄이 있어야 한다(인쇄 규칙보다 앞).
+test("책자마다 차례 안내 글이 그림과 겹치지 않는다(휴대폰은 그림 아래로, 넓은 화면은 그림 왼쪽까지)", () => {
+  const files = readdirSync(new URL("../public/booklet/", import.meta.url)).filter((f) => f.endsWith(".html"));
+  assert.ok(files.length >= 50);
+  for (const f of files) {
+    const h = src(f.replace(/\.html$/, ""));
+    const i = h.indexOf(".toc .th p{margin-top:18px}}@media screen and (min-width:601px){.toc .th p{padding-right:166px}}");
+    assert.ok(i > h.indexOf("@media(max-width:600px){") && i < h.indexOf("@media print{"), f);
+  }
 });
