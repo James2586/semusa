@@ -41,7 +41,7 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
   <PageHead tag="칼럼·책" photo={{ name: "own-face", w: [600, 900], ratio: "6 / 5" }} title="칼럼·책" crumbs={[{ name: "칼럼·책" }]} lead={`상속·증여, 법인, 부동산 세금을 다룬 책 ${home.booksTotal}권을 직접 썼고, 이코노미조선에 칼럼을 연재합니다.`} />
 
   <!-- 나눠 드리는 책자(public/booklet — 2026-12-13 운영자 「링크 넣기」, 병의원 책자는 같은 날 「올리기」): 사이트 쪽이 아닌 책자 한 권 문서로 잇기만 -->
-  <section class="gut booklet-sec" aria-labelledby="h-booklet h-booklet-clinic h-booklet-academy h-booklet-restaurant h-booklet-youtuber h-booklet-vet h-booklet-rental h-booklet-retail h-booklet-unmanned h-booklet-nonprofit h-booklet-pro h-booklet-insurance h-booklet-ecommerce h-booklet-usedcar h-booklet-cafe h-booklet-kmed h-booklet-dental h-booklet-aesthetic h-booklet-forwarding h-booklet-broker h-booklet-rebuild h-booklet-school h-booklet-freelancer h-booklet-platform h-booklet-corp h-booklet-itstartup h-booklet-stock h-booklet-travel h-booklet-publish h-booklet-liquor h-booklet-pharmwholesale h-booklet-lodging h-booklet-newhouse h-booklet-family h-booklet-stocktrust h-booklet-advance h-booklet-welfare h-booklet-dealer h-booklet-succession h-booklet-gift h-booklet-inherit h-booklet-heirhome h-booklet-mfg h-booklet-cgt h-booklet-acq h-booklet-resident h-booklet-beauty h-booklet-lawlookup">
+  <section class="gut booklet-sec" aria-labelledby="h-booklet h-booklet-clinic h-booklet-academy h-booklet-restaurant h-booklet-youtuber h-booklet-vet h-booklet-rental h-booklet-retail h-booklet-unmanned h-booklet-flower h-booklet-butcher h-booklet-petshop h-booklet-kidscafe h-booklet-nonprofit h-booklet-pro h-booklet-insurance h-booklet-ecommerce h-booklet-usedcar h-booklet-cafe h-booklet-kmed h-booklet-dental h-booklet-aesthetic h-booklet-forwarding h-booklet-broker h-booklet-rebuild h-booklet-school h-booklet-freelancer h-booklet-platform h-booklet-corp h-booklet-itstartup h-booklet-stock h-booklet-travel h-booklet-publish h-booklet-liquor h-booklet-pharmwholesale h-booklet-lodging h-booklet-newhouse h-booklet-family h-booklet-stocktrust h-booklet-advance h-booklet-welfare h-booklet-dealer h-booklet-succession h-booklet-gift h-booklet-inherit h-booklet-heirhome h-booklet-mfg h-booklet-cgt h-booklet-acq h-booklet-resident h-booklet-beauty h-booklet-lawlookup">
     <div class="wrap booklet-in">
       <div>
         <span class="tag">나눠 드리는 책자</span>
@@ -105,6 +105,34 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
         <p class="booklet-x">업종코드와 사업자등록, 시설투자 부가가치세 환급, 담배·복권·교통카드의 매출 계산, 키오스크 매출 대조와 현금영수증, 본부 정산과 폐기·도난, 아르바이트 신고, 업종별로 받을 수 있는 감면과 폐업까지 무인매장·편의점 사장님께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
       </div>
       <a class="btn btn-moss" href="/booklet/unmanned">책자 읽기</a>
+    </div>
+    <div class="wrap booklet-in">
+      <div>
+        <h2 class="sec-h" id="h-booklet-flower">꽃집·화원 사장님을 위한 꽃집 세무 길잡이</h2>
+        <p class="booklet-x">업종과 사업자등록, 면세 꽃과 과세 꽃 가르기, 화환·배달·장식 매출, 계산서와 현금영수증, 부가가치세 신고, 시든 꽃의 경비와 장부, 직원 신고, 감면과 폐업까지 꽃집·화원 사장님께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
+      </div>
+      <a class="btn btn-moss" href="/booklet/flower">책자 읽기</a>
+    </div>
+    <div class="wrap booklet-in">
+      <div>
+        <h2 class="sec-h" id="h-booklet-butcher">정육점·반찬가게 사장님을 위한 정육점·반찬가게 세무 길잡이</h2>
+        <p class="booklet-x">영업신고와 업종, 생고기와 양념육·반찬의 면세와 과세 구분, 의제매입세액공제, 현금영수증과 과세유형, 수율과 폐기 기록, 직원 신고, 소매업과 제조업의 감면 차이, 폐업까지 정육점·반찬가게 사장님께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
+      </div>
+      <a class="btn btn-moss" href="/booklet/butcher">책자 읽기</a>
+    </div>
+    <div class="wrap booklet-in">
+      <div>
+        <h2 class="sec-h" id="h-booklet-petshop">용품점·애견미용 사장님을 위한 반려동물 가게 세무 길잡이</h2>
+        <p class="booklet-x">동물 관련 영업의 허가와 등록, 간식과 분양의 과세 구분, 간이과세와 일반과세 비교, 현금영수증 의무발행과 회원권, 재고와 장부, 미용사 신고, 업종별 감면과 폐업까지 반려동물 용품점·애견미용 사장님께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
+      </div>
+      <a class="btn btn-moss" href="/booklet/petshop">책자 읽기</a>
+    </div>
+    <div class="wrap booklet-in">
+      <div>
+        <h2 class="sec-h" id="h-booklet-kidscafe">키즈카페 사장님을 위한 키즈카페 세무 길잡이</h2>
+        <p class="booklet-x">인허가와 업종코드, 입장료·음식·파티룸 매출, 시설투자 부가가치세 환급과 간이과세 비교, 현금영수증과 매출 대조, 안전 의무와 시설 경비, 아르바이트 신고, 신고 형태에 따른 감면과 폐업까지 키즈카페 사장님께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
+      </div>
+      <a class="btn btn-moss" href="/booklet/kidscafe">책자 읽기</a>
     </div>
     <div class="wrap booklet-in">
       <div>
