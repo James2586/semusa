@@ -116,3 +116,21 @@ test("정독 4차: 기한 후 신고 1주일 75%·이월과세 5년 경과·증�
   for (const x of ["2022년 12월 31일까지 받은 것은 5년", "빠뜨린 부분은 15년"]) assert.ok(g.includes(x), x);
   for (const x of ["대도시에 지점을 두거나", "2절의 중과가 적용되어 6.5%", "아버지와 어머니는 한 사람으로", "법인의 세율이 3.5%로 오르고"]) assert.ok(f.includes(x), x);
 });
+
+test("정독 4차: 신축판매업자 7년·지방소득세 중과 완화·매매업자 종부세 2027년", () => {
+  const d = html("dealer"), n = html("newhouse"), c = html("cgt");
+  for (const x of ["7년 안 판매(2021년 4월 27일 이후", "2027년 12월 31일까지 최초 유상취득", "주택분 종합부동산세(2026년분)", "4,887만 원", "비사업용 토지도 2028년 양도분부터"]) assert.ok(d.includes(x), x);
+  assert.ok(!d.includes("5년 안 판매") && !n.includes("5년 안 판매") && !n.includes("산 날부터 5년 안"));
+  for (const x of ["7년 안 판매를 지켜야", "직전 연도 수입금액으로 봅니다", "7년까지 빠집니다"]) assert.ok(n.includes(x), x);
+  for (const x of ["두 채 0.5%포인트와 세 채 이상 1%포인트", "1주일 안에 신고하면 75%", "등록이 말소되는 날부터 1년까지"]) assert.ok(c.includes(x), x);
+});
+
+test("정독 4차: 취득세 2026-12-31 공포 개정·중개업·임대·재건축", () => {
+  const a = html("acq"), b = html("broker"), r = html("rental"), e = html("rebuild");
+  for (const x of ["국회 행정안전위원회", "아직 정해지지 않은 것", "연장이 정해지지 않았습니다", "지금은 대상이 아닙니다", "연장 미정"]) assert.ok(!a.includes(x), x);
+  for (const x of ["2027년부터 바뀐 것", "12억 원을 넘으면서", "368제곱미터 초과", "40세 미만인 사람이 사는 집도 300만 원까지", "6개월 안에 처분", "2029년 말", "2027년 12월 31일까지 잔금을 치르거나"]) assert.ok(a.includes(x), x);
+  for (const x of ["제2항제10호", "절반만 인정하므로", "4,800만 원 이상인 간편장부대상자"]) assert.ok(b.includes(x), x);
+  for (const x of ["200만 원, 400만 원 공제를 받지 못합니다", "2018년 3월 31일까지", "권리와 의무를 통째로", "공제는 4억 원입니다"]) assert.ok(r.includes(x), x);
+  for (const x of ["지방세법 제7조제16항", "부칙 제14조제2항", "9월 16일부터 9월 30일까지"]) assert.ok(e.includes(x), x);
+  assert.ok(!e.includes("지방세법 제7조제8항"));
+});
