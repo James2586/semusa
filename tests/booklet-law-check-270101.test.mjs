@@ -46,3 +46,15 @@ test("정독 2차 8권: 자기주식 의제배당·현금영수증 의무발행�
   assert.ok(!html("liquor").includes("사업자등록보다 면허가 먼저"));
   assert.ok(html("usedcar").includes("수입금액과 관계없이 사업을 시작한 날부터 60일"));
 });
+
+test("정독 3차: 대전·세종은 2권역(행안부고시 2026-66)·보험모집 연말정산·비영리 경비 예외", () => {
+  const it = html("itstartup");
+  assert.ok(!it.includes("대전은 1권역"));
+  assert.ok(!it.includes("전체가 1권역"));
+  assert.ok(it.includes("대전과 세종은 전체가 2권역"));
+  assert.ok(it.includes("대전은 2권역이라 청년 100%, 그 밖은 50%"));
+  assert.ok(html("mfg").includes("줄어든 그해 공제부터"));
+  assert.ok(!html("insurance").includes("종료일까지 관할 세무서에 신청해서"));
+  assert.ok(html("platform").includes("제33조제1항제15호"));
+  assert.ok(html("nonprofit").includes("시행령 제80조제10항"));
+});
