@@ -41,7 +41,7 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
   <PageHead tag="칼럼·책" photo={{ name: "own-face", w: [600, 900], ratio: "6 / 5" }} title="칼럼·책" crumbs={[{ name: "칼럼·책" }]} lead={`상속·증여, 법인, 부동산 세금을 다룬 책 ${home.booksTotal}권을 직접 썼고, 이코노미조선에 칼럼을 연재합니다.`} />
 
   <!-- 나눠 드리는 책자(public/booklet — 2026-12-13 운영자 「링크 넣기」, 병의원 책자는 같은 날 「올리기」): 사이트 쪽이 아닌 책자 한 권 문서로 잇기만 -->
-  <section class="gut booklet-sec" aria-labelledby="h-booklet h-booklet-clinic h-booklet-academy h-booklet-restaurant h-booklet-youtuber h-booklet-vet h-booklet-rental h-booklet-retail h-booklet-unmanned h-booklet-flower h-booklet-butcher h-booklet-petshop h-booklet-kidscafe h-booklet-nonprofit h-booklet-pro h-booklet-insurance h-booklet-ecommerce h-booklet-usedcar h-booklet-cafe h-booklet-kmed h-booklet-dental h-booklet-aesthetic h-booklet-forwarding h-booklet-broker h-booklet-rebuild h-booklet-school h-booklet-freelancer h-booklet-platform h-booklet-corp h-booklet-itstartup h-booklet-stock h-booklet-travel h-booklet-publish h-booklet-liquor h-booklet-pharmwholesale h-booklet-lodging h-booklet-newhouse h-booklet-family h-booklet-stocktrust h-booklet-advance h-booklet-welfare h-booklet-dealer h-booklet-succession h-booklet-gift h-booklet-inherit h-booklet-heirhome h-booklet-mfg h-booklet-cgt h-booklet-acq h-booklet-resident h-booklet-beauty h-booklet-lawlookup">
+  <section class="gut booklet-sec" aria-labelledby="h-booklet h-booklet-clinic h-booklet-academy h-booklet-restaurant h-booklet-youtuber h-booklet-vet h-booklet-rental h-booklet-retail h-booklet-unmanned h-booklet-flower h-booklet-butcher h-booklet-petshop h-booklet-kidscafe h-booklet-nonprofit h-booklet-pro h-booklet-permit h-booklet-insurance h-booklet-ecommerce h-booklet-usedcar h-booklet-cafe h-booklet-dessert h-booklet-kmed h-booklet-dental h-booklet-aesthetic h-booklet-forwarding h-booklet-broker h-booklet-rebuild h-booklet-school h-booklet-freelancer h-booklet-platform h-booklet-corp h-booklet-itstartup h-booklet-stock h-booklet-travel h-booklet-publish h-booklet-liquor h-booklet-pharmwholesale h-booklet-lodging h-booklet-newhouse h-booklet-family h-booklet-stocktrust h-booklet-advance h-booklet-welfare h-booklet-dealer h-booklet-succession h-booklet-gift h-booklet-inherit h-booklet-heirhome h-booklet-mfg h-booklet-furniture h-booklet-cgt h-booklet-acq h-booklet-resident h-booklet-beauty h-booklet-lawlookup">
     <div class="wrap booklet-in">
       <div>
         <span class="tag">나눠 드리는 책자</span>
@@ -150,6 +150,13 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
     </div>
     <div class="wrap booklet-in">
       <div>
+        <h2 class="sec-h" id="h-booklet-permit">행정사·컨설팅 대표님을 위한 인허가 업무 세무 길잡이</h2>
+        <p class="booklet-x">행정사업과 경영컨설팅업의 차이, 업무신고와 사업자등록, 착수금과 성공보수의 매출 날짜, 대신 낸 수수료 청구법, 세금계산서와 현금영수증, 외주와 소개료, 창업감면, 수임 계약서 점검까지 행정사와 인허가 컨설팅 대표님께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
+      </div>
+      <a class="btn btn-moss" href="/booklet/permit">책자 읽기</a>
+    </div>
+    <div class="wrap booklet-in">
+      <div>
         <h2 class="sec-h" id="h-booklet-insurance">3.3% 원천징수부터 IRP·ISA까지 보험설계사 세금 길잡이</h2>
         <p class="booklet-x">3.3% 원천징수와 사업소득 연말정산, 5월 종합소득세 신고가 필요한 경우, 장부와 경비, 연금계좌와 IRP, ISA, 노란우산과 해촉까지 위촉 보험설계사께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
       </div>
@@ -175,6 +182,13 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
         <p class="booklet-x">휴게음식점 신고와 사업자등록, 우유·생과일 의제매입세액공제, 커피머신·인테리어 감가상각, 경비율과 종합소득세, 커피전문점이 받지 못하는 창업감면, 직원과 아르바이트, 양도와 법인전환까지 카페 사장님께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
       </div>
       <a class="btn btn-moss" href="/booklet/cafe">책자 읽기</a>
+    </div>
+    <div class="wrap booklet-in">
+      <div>
+        <h2 class="sec-h" id="h-booklet-dessert">디저트카페 사장님을 위한 디저트카페 세무 길잡이</h2>
+        <p class="booklet-x">제과점업과 커피전문점 고르기, 직접 만드는 빵과 케이크의 창업감면, 밀가루와 버터의 부가가치세, 오븐·인테리어 환급과 간이과세 비교, 예약 케이크와 세트 메뉴, 택배와 단체 주문, 주말 아르바이트, 폐업과 세무조사까지 디저트카페와 베이커리 사장님께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
+      </div>
+      <a class="btn btn-moss" href="/booklet/dessert">책자 읽기</a>
     </div>
     <div class="wrap booklet-in">
       <div>
@@ -385,6 +399,13 @@ const pressDate = (iso: string) => iso.split("-").map(Number).join(". ") + ".";
         <p class="booklet-x">제조업으로 인정받는 기준과 공장 위치, 설비투자 공제와 감가상각, 창업감면과 특별세액감면, 연구개발과 고용 공제, 재고와 원가, 공장 취득세와 재산세, 법인전환을 2026년 12월 현재 법령과 2027년부터 바뀌는 개정법 기준으로 정리한 책자입니다. 우리 공장이 어느 권역인지 보는 전국 지도를 담았습니다.</p>
       </div>
       <a class="btn btn-moss" href="/booklet/mfg">책자 읽기</a>
+    </div>
+    <div class="wrap booklet-in">
+      <div>
+        <h2 class="sec-h" id="h-booklet-furniture">가구공장·목공방 대표님을 위한 가구제조업 세무 길잡이</h2>
+        <p class="booklet-x">제조업과 소매업 나누기, 목재가구 간이과세, 주문 계약금과 설치비, 붙박이장 시공, 외주와 설치기사, 재고와 원가, 고급가구 개별소비세, 기계 투자와 감면, 폐업까지 가구를 만드는 대표님께 필요한 세금을 쉽게 정리했습니다. 2026년 12월 현재 법령을 기준으로 했습니다.</p>
+      </div>
+      <a class="btn btn-moss" href="/booklet/furniture">책자 읽기</a>
     </div>
     <div class="wrap booklet-in">
       <div>

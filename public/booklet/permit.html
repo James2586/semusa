@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>행정사·컨설팅 대표님을 위한 인허가 업무 세무 길잡이 | 하나 더 세무회계 사무소</title>
+<meta name="description" content="행정사와 인허가 컨설팅 대표님께 나눠 드리는 세무 안내 책자. 행정사업과 경영컨설팅업의 차이, 착수금과 성공보수의 매출 날짜, 대신 낸 수수료 청구법, 세금계산서와 현금영수증, 외주와 소개료, 창업감면, 수임 계약서 점검까지.">
+<link rel="canonical" href="https://semusatax.vercel.app/booklet/permit">
+<meta property="og:type" content="article">
+<meta property="og:title" content="행정사·컨설팅 대표님을 위한 인허가 업무 세무 길잡이">
+<meta property="og:description" content="행정사와 인허가 컨설팅 대표님께 나눠 드리는 세무 안내 책자. 행정사업과 경영컨설팅업의 차이, 착수금과 성공보수의 매출 날짜, 대신 낸 수수료 청구법, 세금계산서와 현금영수증, 외주와 소개료, 창업감면, 수임 계약서 점검까지.">
+<meta property="og:url" content="https://semusatax.vercel.app/booklet/permit">
+<meta property="og:image" content="https://semusatax.vercel.app/og.png">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="/favicon-32.png" type="image/png">
+
+<style>
+:root{color-scheme:light dark;--moss:#1E3A2A;--moss2:#2C5040;--gold:#C4993C;--goldhi:#E8C46A;--gs:light-dark(#F5EDD4,#2a2617);--bg:light-dark(#ffffff,#0f1712);--ink:light-dark(#151915,#E9ECE6);--muted:light-dark(#545D56,#A9B2AB);--line:light-dark(rgba(21,25,21,.14),rgba(233,236,230,.16));--zebra:light-dark(#F2F3EE,#17211b);--hd:light-dark(#1E3A2A,#9FD0B2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+img,svg{max-width:100%}
+.scroll{overflow-x:auto;margin:14px 0}
+/* cover */
+.cover{background:var(--moss);color:#F2F3EE}
+.cover .art{display:block;width:100%;height:auto}
+.cv{padding:28px max(5vw,16px) 36px;max-width:1240px;margin:0 auto}
+.cv .yr{color:var(--goldhi);font-weight:700;font-size:15px;margin:0}
+.cv h1{font-family:"Noto Serif KR",serif;font-weight:900;font-size:clamp(34px,6.4vw,52px);line-height:1.12;margin:10px 0 12px;letter-spacing:-.02em}
+.cv .sub{font-size:18px;margin:0 0 22px;color:#DCE3DC}
+.cv ol{list-style:none;padding:0;margin:0 0 26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px 18px;border-top:1px solid rgba(232,196,106,.45);padding-top:14px}
+.cv ol li{font-size:14.5px;color:#DCE3DC}.cv ol b{color:var(--goldhi);font-weight:700;margin-right:6px}
+.who{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:flex-end;border-top:1px solid rgba(242,243,238,.25);padding-top:16px}
+.who .au{font-family:"Noto Serif KR",serif;font-weight:700;font-size:22px}
+.who .au small{display:block;font-family:"Noto Sans KR",sans-serif;font-weight:400;font-size:13.5px;color:#C8D1C9;margin-top:2px}
+.logo{font-family:"Noto Serif KR",serif;font-weight:900;font-size:22px;white-space:nowrap}
+.logo i{font-style:normal;color:var(--goldhi);font-weight:400}
+.logo span{font-family:"Noto Sans KR",sans-serif;font-weight:500;font-size:14px;color:#C8D1C9;border-left:1px solid rgba(242,243,238,.35);padding-left:9px;margin-left:8px}
+.ofc{font-size:13.5px;color:#C8D1C9;line-height:1.6;margin-top:6px}
+.note{font-size:13px;color:#AEBBB1;margin:18px 0 0}
+/* toc and body */
+.wrap{max-width:820px;margin:0 auto;padding:0 max(5vw,16px) 64px}
+.toc{background:#E8EBE3;border-radius:16px;padding:26px clamp(14px,3vw,30px) 30px;margin:40px 0}.toc .th h2{font-family:'Noto Serif KR',serif;font-weight:900;color:#1E3A2A;font-size:34px;margin:0}.toc .th p{margin:2px 0 18px;color:#545D56;font-size:15px}.card{background:#fff;border-radius:14px;padding:20px clamp(14px,3vw,26px);columns:2 300px;column-gap:34px;color:#151915}.blk{break-inside:avoid;margin:0 0 16px}.bh{display:flex;align-items:center;gap:10px;text-decoration:none;color:#1E3A2A;border-bottom:2px solid #1E3A2A;padding-bottom:5px;margin-bottom:5px}.bd{flex:none;min-width:30px;height:30px;padding:0 6px;border-radius:8px;background:#1E3A2A;color:#E8C46A;font:700 15px/30px 'Noto Serif KR',serif;text-align:center}.bd.sm{background:#C4993C;color:#fff}.bt{flex:1;font-weight:700;font-size:17px}.bh b{color:#C4993C;font-weight:700;min-width:1.4em;text-align:right}.th{position:relative}.tart{position:absolute;right:0;top:-6px;width:150px;height:auto}.blk ul{list-style:none;margin:0;padding:0}.blk li a{display:flex;align-items:flex-end;gap:6px;text-decoration:none;color:#151915;font-size:14.5px;padding:2px 0}.blk li a i{flex:1;height:0;border-bottom:1px dotted #9aa39c;margin-bottom:.5em}.blk li a b{font-weight:500;color:#545D56;min-width:1.4em;text-align:right}
+.ch h2{font-family:"Noto Serif KR",serif;font-weight:900;color:var(--hd);font-size:clamp(28px,4.5vw,38px);line-height:1.2;margin:64px 0 18px;padding-bottom:12px;border-bottom:3px solid var(--gold)}
+.ch h3{color:var(--hd);font-size:21px;margin:34px 0 10px;line-height:1.4}
+.ch h4{font-size:17px;margin:24px 0 6px;line-height:1.45}
+.ch p{margin:0 0 12px}
+.ch ul,.ch ol{padding-left:1.3em;margin:0 0 12px}
+.ch li{margin:3px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.55}
+th{background:var(--moss);color:#F2F3EE;font-weight:700;text-align:left;padding:7px 10px;vertical-align:bottom}
+td{padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even) td{background:var(--zebra)}
+blockquote{margin:14px 0;padding:10px 16px;background:var(--gs);border-left:4px solid var(--gold)}
+figure{margin:0}.banner{margin:0 0 20px}.banner svg{display:block;width:100%;height:auto;border-radius:14px}.dia{margin:18px 0 20px;background:#F7F8F4;border-radius:12px;padding:12px 12px 10px}.dia svg{display:block;width:100%;height:auto}.dia figcaption{font-size:13.5px;color:#545D56;margin-top:6px;line-height:1.5}
+.div{background:#1E3A2A;color:#F2F3EE;border-radius:16px;padding:28px clamp(18px,4vw,40px) 24px;margin:72px 0 28px}.div .dn{font-family:'Noto Serif KR',serif;font-weight:900;color:#E8C46A;font-size:clamp(40px,8vw,64px);line-height:1;margin:0}.div .dt{font-family:'Noto Serif KR',serif;font-weight:900;font-size:clamp(28px,5vw,42px);line-height:1.15;margin:6px 0 20px;color:#F2F3EE;border:0;padding:0}.div .banner{margin:0 0 18px}.dl{list-style:none;padding:0;margin:0;columns:2 220px;column-gap:28px}.dl li{break-inside:avoid;padding:6px 0;border-bottom:1px solid rgba(232,196,106,.3)}.dl a{color:#F2F3EE;text-decoration:none;font-size:15.5px}
+.end{border-top:1px solid var(--line);margin-top:56px;padding-top:18px;color:var(--muted);font-size:14px}
+@media (min-width:900px){.cover{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:stretch}.cover .art{height:100%;object-fit:cover}.cv{padding:48px 48px 40px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 7px}.toc .th p{margin-top:18px}}@media screen and (min-width:601px){.toc .th p{padding-right:166px}}
+@page{size:A4;margin:15mm 15mm 16mm;@bottom-center{content:counter(page);font:9pt "Noto Sans KR";color:#545D56}@top-right{content:"행정사·컨설팅 대표님을 위한 인허가 업무 세무 길잡이";font:8pt "Noto Sans KR";color:#8A938C}}
+@page tocp{margin:0;@bottom-center{content:none}@top-right{content:none}}
+@page divider{margin:0;@bottom-center{content:none}@top-right{content:none}}
+@page:first{margin:0;@bottom-center{content:none}@top-right{content:none}}
+@media print{
+  :root{color-scheme:light}
+  body{font-size:9.8pt;line-height:1.62;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cover{display:block;position:relative;height:297mm;break-after:page;overflow:hidden}
+  .cover .art{flex:none;height:136.5mm;width:210mm}
+  .cv{display:block;padding:11mm 16mm 0;max-width:none;margin:0}.who{position:absolute;left:16mm;right:16mm;bottom:11mm}
+  .cv h1{font-size:38pt}.cv .sub{font-size:13pt}.cv ol{display:block;column-count:2;column-gap:10mm;margin-bottom:0}.cv ol li{margin:0 0 1.2mm}.cv ol li{font-size:10pt}
+  .wrap{max-width:none;padding:0}
+  .toc{page:tocp;break-after:page;height:297mm;margin:0;border-radius:0;padding:16mm 15mm 12mm}.toc .th h2{font-size:28pt}.tart{width:52mm;top:-4mm}.toc .th p{font-size:10pt;margin:1mm 0 6mm}.card{padding:7mm 7mm 3mm;column-gap:9mm;columns:2}.blk{margin:0 0 4.2mm}.bh{padding-bottom:1.2mm;margin-bottom:1.2mm}.bd{min-width:7mm;height:7mm;font-size:10pt;line-height:7mm;border-radius:2mm}.bt{font-size:11pt}.bh b{font-size:10pt}.blk li a{font-size:8.6pt;padding:.35mm 0}
+  .toc .t2 a{font-size:11pt;margin-top:5px}.toc .t3 a{font-size:9.6pt;padding:1px 0 1px 1.4em}.toc a b{font-size:9.6pt}
+  .ch h2{margin:0 0 7mm;font-size:24pt}
+  #c0 h2#s2{break-before:avoid;margin-top:9mm}
+  .ch h3{font-size:13.5pt;margin:7mm 0 2.5mm;break-after:avoid}
+  .ch h4{font-size:11pt;margin:4.5mm 0 1.5mm;break-after:avoid}
+  .scroll{overflow:visible}
+  table{font-size:8.8pt}th{padding:4px 7px}td{padding:3.5px 7px}tr,blockquote{break-inside:avoid}
+  p{orphans:2;widows:2}
+  .end{font-size:9pt}
+  .div{page:divider;height:297mm;margin:0;border-radius:0;padding:34mm 18mm 20mm;break-before:page;break-after:page}.div .dn{font-size:66pt}.div .dt{font-size:34pt;margin:3mm 0 12mm}.div .banner svg{width:174mm;height:auto;border-radius:6mm}.div .banner{margin:0 0 12mm}.dl{columns:1}.dl li{padding:2.6mm 0}.dl a{font-size:12pt}
+  .ch h2{break-before:avoid}.dia{break-inside:avoid;margin:4mm 0;padding:3mm}.dia figcaption{font-size:8.4pt}
+}
+
+.gift{border:1px solid var(--line);border-radius:16px;margin:40px 0 0;padding:36px clamp(18px,5vw,56px) 40px;text-align:center;background:var(--bg)}
+.gift svg{display:block;width:150px;height:auto;margin:0 auto 18px}
+.gift .gt{font-family:"Noto Serif KR",serif;font-weight:700;font-size:clamp(22px,3.6vw,30px);color:var(--hd);margin:0 0 6px;line-height:1.6}
+.gift .gt u{display:inline-block;min-width:7em;text-decoration:none;border-bottom:1.5px solid var(--gold);margin:0 .3em}
+.gift .gm{color:var(--muted);font-size:15.5px;max-width:30em;margin:14px auto 30px;line-height:1.8}
+.gift dl{display:grid;grid-template-columns:auto minmax(9em,15em);gap:14px 14px;justify-content:center;align-items:end;margin:0;font-size:15px;color:var(--muted)}
+.gift dt{text-align:right}.gift dd{margin:0;border-bottom:1px solid var(--line);height:1.6em}
+.gift .gfrom{margin:34px 0 0;font-size:13.5px;color:var(--muted)}
+@page giftp{margin:0;@bottom-center{content:none}@top-right{content:none}}
+@media print{.gift{page:giftp;break-after:page;height:297mm;margin:0;border:0;border-radius:0;padding:62mm 26mm 20mm;background:#fff}.gift svg{width:46mm;margin-bottom:12mm}.gift .gt{font-size:22pt}.gift .gm{font-size:11pt;margin:9mm auto 22mm}.gift dl{font-size:11pt;gap:9mm 6mm;grid-template-columns:auto 70mm}.gift .gfrom{position:absolute;left:0;right:0;bottom:18mm;font-size:9pt}}
+@media print{.toc{padding:13mm 14mm 8mm}.toc .th p{margin:1mm 0 4mm}.card{padding:5mm 6mm 1mm;column-gap:8mm}.blk{margin:0 0 2.6mm}.bh{padding-bottom:.8mm;margin-bottom:.8mm}.bt{font-size:10.4pt}.bd{min-width:6.2mm;height:6.2mm;line-height:6.2mm;font-size:9pt}.blk li a{font-size:8.3pt;padding:0;line-height:1.5}.blk li a b{font-size:8.3pt}}
+</style>
+<style id="pg-style">.pg-note,.pg-toast{display:none}.pg-toast{display:block;position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:99;max-width:calc(100% - 32px);background:#1E3A2A;color:#fff;padding:12px 18px;border-radius:10px;font-size:15px;line-height:1.5;box-shadow:0 4px 16px rgba(0,0,0,.25)}@media print{html:not(.pg-ok) body>*{display:none!important}html:not(.pg-ok) body>.pg-note{display:block!important;padding:90mm 16mm 0;text-align:center;color:#1E3A2A;background:#fff}.pg-note .pg-t{font-size:24pt;font-weight:700;margin:0 0 8mm}.pg-note p{font-size:12pt;margin:0 0 4mm}.pg-toast{display:none!important}}</style><script src="/booklet/print-guard.js" defer></script>
+</head>
+<body>
+<div class="pg-note" aria-hidden="true"><p class="pg-t">인쇄할 수 없는 자료입니다</p><p>이 책자는 홈페이지 화면에서만 읽을 수 있습니다.</p><p>https://semusatax.vercel.app/booklet/permit</p><p>하나 더 세무회계</p></div>
+<header class="cover"><svg class="art" viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="관청 건물과 서류, 도장이 있는 그림"><defs><linearGradient id="lgpermitsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA6C9"/><stop offset="1" stop-color="#F6EBDD"/></linearGradient></defs><rect width="800" height="520" fill="url(#lgpermitsky)"/><circle cx="655" cy="95" r="46" fill="#F7C548" opacity=".9"/><g fill="#fff" opacity=".5"><ellipse cx="180" cy="80" rx="62" ry="15"/><ellipse cx="215" cy="66" rx="36" ry="15"/><ellipse cx="470" cy="116" rx="52" ry="12"/></g><rect y="430" width="800" height="90" fill="#2B3F57"/><rect y="430" width="800" height="8" fill="#5C7BA0"/><g transform="translate(165 430) scale(2.5)"><path d="M-44-54l44-26 44 26z" fill="#E9E2D6"/><rect x="-40" y="-54" width="80" height="7" fill="#CFC6B4"/><path d="M-34-47h11v37h-11zM-13-47h10v37h-10zM3-47h10v37h-10zM23-47h11v37h-11z" fill="#F7F2E8"/><rect x="-44" y="-10" width="88" height="8" rx="2" fill="#CFC6B4"/><circle cx="0" cy="-64" r="5" fill="#C4993C"/></g><g transform="translate(400 430) scale(3)"><rect x="-28" y="-86" width="56" height="84" rx="4" fill="#fff"/><rect x="-18" y="-76" width="36" height="6" rx="2" fill="#2C5040"/><path d="M-18-62h36M-18-53h36M-18-44h28M-18-35h36" stroke="#B9C2BB" stroke-width="3"/><circle cx="12" cy="-18" r="11" fill="none" stroke="#D9364A" stroke-width="3"/><path d="M6.500-18l4 4 7-8" stroke="#D9364A" stroke-width="2.5" fill="none"/></g><g transform="translate(632 430) scale(2.4)"><rect x="-32" y="-12" width="64" height="10" rx="3" fill="#7A3B2A"/><rect x="-26" y="-26" width="52" height="15" rx="4" fill="#A9533A"/><path d="M-9-26q3-16-3-26h24q-6 10-3 26z" fill="#C97B3A"/><circle cx="0" cy="-60" r="15" fill="#C97B3A"/><circle cx="-5" cy="-65" r="4" fill="#E6A866"/></g></svg><div class="cv">
+<p class="yr">2026년 귀속 · 2027년 신고 기준</p>
+<h1>행정사·컨설팅 대표님을 위한<br>인허가 업무 세무 길잡이</h1>
+<p class="sub">행정사업과 경영컨설팅업의 차이, 착수금과 성공보수의 매출 날짜, 대신 낸 수수료 청구법, 세금계산서와 현금영수증, 외주와 소개료, 업종에 따라 갈리는 창업감면까지</p>
+<ol><li><b>1장</b>행정사업인가 컨설팅업인가</li><li><b>2장</b>문 열기: 업무신고와 사업자등록</li><li><b>3장</b>착수금과 성공보수: 언제 매출인가</li><li><b>4장</b>의뢰인 대신 낸 돈</li><li><b>5장</b>세금계산서, 현금영수증, 부가가치세</li><li><b>6장</b>경비, 외주, 직원</li><li><b>7장</b>종합소득세와 감면</li><li><b>8장</b>계약서 점검, 폐업, 세무조사</li><li><b>부록</b>자주 묻는 질문과 용어 풀이</li></ol>
+<div class="who"><div class="au">성광호 세무전문가<small>「전문직 사업자 세무 관리」 저자 · 이코노미조선 칼럼니스트</small></div>
+<div><div class="logo">하나 더<i>+</i><span>세무회계</span></div>
+<div class="ofc">서울시 송파구 법원로 128, 3층 에이동 319호<br>전화 02-430-3251 · rotasun@naver.com</div></div></div>
+</div></header>
+<div class="wrap">
+<section class="gift" aria-label="선물하는 쪽"><svg viewBox="0 0 200 170" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="100" cy="160" rx="78" ry="7" fill="#1E3A2A" opacity=".12"/><rect x="36" y="70" width="128" height="88" rx="8" fill="#1E3A2A"/><rect x="28" y="52" width="144" height="28" rx="7" fill="#2C5040"/><rect x="90" y="52" width="20" height="106" fill="#C4993C"/><path d="M100 52c-10-26-42-34-46-14-3 15 24 16 46 14z" fill="#E8C46A" stroke="#9C7426" stroke-width="2"/><path d="M100 52c10-26 42-34 46-14 3 15-24 16-46 14z" fill="#E8C46A" stroke="#9C7426" stroke-width="2"/><circle cx="100" cy="50" r="8" fill="#C4993C" stroke="#9C7426" stroke-width="2"/><g transform="translate(64 150) scale(0.42)"><rect x="-28" y="-86" width="56" height="84" rx="4" fill="#fff"/><rect x="-18" y="-76" width="36" height="6" rx="2" fill="#2C5040"/><path d="M-18-62h36M-18-53h36M-18-44h28M-18-35h36" stroke="#B9C2BB" stroke-width="3"/><circle cx="12" cy="-18" r="11" fill="none" stroke="#D9364A" stroke-width="3"/><path d="M6.500-18l4 4 7-8" stroke="#D9364A" stroke-width="2.5" fill="none"/></g></svg>
+<p class="gt">소중한<u>&nbsp;</u>대표님께<br>이 책을 드립니다</p>
+<p class="gm">복잡한 서류와 긴 기다림 끝에 허가증 한 장이 나오기까지, 의뢰인 곁에는 늘 대표님이 있습니다. 그 일에만 집중하실 수 있도록, 세금 서류는 이 책과 저희가 대표님 곁에서 함께하겠습니다.</p>
+<dl><dt>드리는 사람</dt><dd></dd><dt>드린 날</dt><dd></dd></dl>
+<p class="gfrom">하나 더 세무회계 · 성광호 세무전문가</p>
+</section>
+<nav class="toc" aria-label="차례"><div class="th"><svg class="tart" viewBox="0 0 220 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="110" cy="112" rx="96" ry="6" fill="#1E3A2A" opacity=".15"/><g transform="translate(62 108) scale(0.95)"><path d="M-44-54l44-26 44 26z" fill="#E9E2D6"/><rect x="-40" y="-54" width="80" height="7" fill="#CFC6B4"/><path d="M-34-47h11v37h-11zM-13-47h10v37h-10zM3-47h10v37h-10zM23-47h11v37h-11z" fill="#F7F2E8"/><rect x="-44" y="-10" width="88" height="8" rx="2" fill="#CFC6B4"/><circle cx="0" cy="-64" r="5" fill="#C4993C"/></g><g transform="translate(156 108) scale(0.95)"><rect x="-28" y="-86" width="56" height="84" rx="4" fill="#fff"/><rect x="-18" y="-76" width="36" height="6" rx="2" fill="#2C5040"/><path d="M-18-62h36M-18-53h36M-18-44h28M-18-35h36" stroke="#B9C2BB" stroke-width="3"/><circle cx="12" cy="-18" r="11" fill="none" stroke="#D9364A" stroke-width="3"/><path d="M6.500-18l4 4 7-8" stroke="#D9364A" stroke-width="2.5" fill="none"/></g></svg><h2>차례</h2><p>수임 계약서를 쓰기 전에, 필요한 장을 바로 찾아보세요</p></div><div class="card">
+<div class="blk"><a class="bh" href="#s1"><span class="bd sm">·</span><span class="bt">머리말</span><b>4</b></a></div>
+<div class="blk"><a class="bh" href="#s2"><span class="bd sm">·</span><span class="bt">한 해 세금 달력</span><b>4</b></a></div>
+<div class="blk"><a class="bh" href="#vs3"><span class="bd">1</span><span class="bt">행정사업인가 컨설팅업인가</span><b>5</b></a><ul><li><a href="#s4"><span>1. 행정사만 할 수 있는 일</span><i></i><b>6</b></a></li><li><a href="#s5"><span>2. 세금으로 본 두 업종</span><i></i><b>6</b></a></li><li><a href="#s6"><span>3. 둘 다 한다면</span><i></i><b>6</b></a></li><li><a href="#s7"><span>4. 사업자등록 없이 한 번만 해도</span><i></i><b>7</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs8"><span class="bd">2</span><span class="bt">문 열기: 업무신고와 사업자등록</span><b>8</b></a><ul><li><a href="#s9"><span>1. 순서</span><i></i><b>9</b></a></li><li><a href="#s10"><span>2. 일반과세자로 시작합니다</span><i></i><b>9</b></a></li><li><a href="#s11"><span>3. 첫 달에 할 일</span><i></i><b>9</b></a></li><li><a href="#s12"><span>4. 둘이 함께 시작할 때</span><i></i><b>9</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs13"><span class="bd">3</span><span class="bt">착수금과 성공보수: 언제 매출인가</span><b>10</b></a><ul><li><a href="#s14"><span>1. 부가가치세의 날짜</span><i></i><b>11</b></a></li><li><a href="#s15"><span>2. 소득세의 날짜</span><i></i><b>11</b></a></li><li><a href="#s16"><span>3. 계산해 보기</span><i></i><b>11</b></a></li><li><a href="#s17"><span>4. 일이 잘못되었을 때</span><i></i><b>11</b></a></li><li><a href="#s18"><span>5. 건별 진행표 한 장</span><i></i><b>12</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs19"><span class="bd">4</span><span class="bt">의뢰인 대신 낸 돈</span><b>13</b></a><ul><li><a href="#s20"><span>1. 매출이 되는 돈, 안 되는 돈</span><i></i><b>14</b></a></li><li><a href="#s21"><span>2. 청구서를 나누면 얼마가 달라지나</span><i></i><b>14</b></a></li><li><a href="#s22"><span>3. 청구서에 적을 것</span><i></i><b>14</b></a></li><li><a href="#s23"><span>4. 맡아 둔 돈은 따로 둡니다</span><i></i><b>14</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs24"><span class="bd">5</span><span class="bt">세금계산서, 현금영수증, 부가가치세</span><b>15</b></a><ul><li><a href="#s25"><span>1. 누구에게 무엇을 발급하나</span><i></i><b>16</b></a></li><li><a href="#s26"><span>2. 행정사의 현금영수증</span><i></i><b>16</b></a></li><li><a href="#s27"><span>3. 공제받는 매입</span><i></i><b>16</b></a></li><li><a href="#s28"><span>4. 신고 일정</span><i></i><b>16</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs29"><span class="bd">6</span><span class="bt">경비, 외주, 직원</span><b>17</b></a><ul><li><a href="#s30"><span>1. 챙길 경비</span><i></i><b>18</b></a></li><li><a href="#s31"><span>2. 외주와 소개료</span><i></i><b>18</b></a></li><li><a href="#s32"><span>3. 직원을 쓸 때</span><i></i><b>18</b></a></li><li><a href="#s33"><span>4. 정부지원금을 받았을 때</span><i></i><b>19</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs34"><span class="bd">7</span><span class="bt">종합소득세와 감면</span><b>20</b></a><ul><li><a href="#s35"><span>1. 장부 기준</span><i></i><b>21</b></a></li><li><a href="#s36"><span>2. 창업감면은 컨설팅업만</span><i></i><b>21</b></a></li><li><a href="#s37"><span>3. 계산해 보기</span><i></i><b>21</b></a></li><li><a href="#s38"><span>4. 감면을 믿기 전에 볼 것</span><i></i><b>21</b></a></li><li><a href="#s39"><span>5. 다른 공제와 신고 일정</span><i></i><b>22</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs40"><span class="bd">8</span><span class="bt">계약서 점검, 폐업, 세무조사</span><b>23</b></a><ul><li><a href="#s41"><span>1. 수임 계약서에 넣을 열 가지</span><i></i><b>24</b></a></li><li><a href="#s42"><span>2. 사무소를 접을 때</span><i></i><b>24</b></a></li><li><a href="#s43"><span>3. 세무서가 보는 것</span><i></i><b>24</b></a></li><li><a href="#s44"><span>4. 이름을 빌려주거나 빌리지 않습니다</span><i></i><b>24</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs45"><span class="bd">부록</span><span class="bt">자주 묻는 질문과 용어 풀이</span><b>25</b></a><ul><li><a href="#s46"><span>1. 자주 묻는 질문</span><i></i><b>26</b></a></li><li><a href="#s47"><span>2. 용어 풀이</span><i></i><b>26</b></a></li><li><a href="#s48"><span>3. 상담 전에 챙길 서류</span><i></i><b>26</b></a></li></ul></div>
+</div></nav>
+<main>
+<section class="ch" id="c0"><h2 id="s1">머리말</h2>
+<p>음식점 영업신고, 건설업 등록, 공장 설립, 각종 인증과 정부지원사업까지, 남의 인허가를 돕는 일을 하거나 준비하는 대표님을 위해 쓴 책입니다. 행정사사무소와 경영컨설팅 사업자를 함께 다룹니다. 2026년 12월 22일 공포되어 2027년 1월 1일부터 시행되는 세법 개정까지 반영했습니다.</p>
+<p>이 일의 세금은 두 곳에서 자주 어긋납니다. 첫째는 업종입니다. 행정사업으로 등록하느냐 경영컨설팅업으로 등록하느냐에 따라 현금영수증 의무와 창업감면이 반대로 갈립니다(1장, 7장). 그런데 업종은 세금이 유리한 쪽으로 고르는 것이 아니라 실제 하는 일에 맞추는 것입니다. 둘째는 날짜입니다. 일을 맡을 때 받은 착수금, 허가가 난 뒤 받는 성공보수, 의뢰인 대신 낸 수수료가 한 통장에 섞이면 무엇이 언제 매출인지 알 수 없게 됩니다(3장, 4장).</p>
+<p>변호사, 법무사, 건축사 같은 다른 전문직의 세금은 「전문직 사업자 세무 길잡이」에, 혼자 일하며 2.2%를 떼고 받는 분의 세금은 「프리랜서 세무 길잡이」에 더 자세히 있습니다. 세법은 해마다 바뀌니 신고 전에 그해 기준을 다시 보고, 개별 판단은 세무 전문가와 상의하세요.</p>
+<h2 id="s2">한 해 세금 달력</h2>
+<p>개인사업자 기준입니다. 기한이 주말·공휴일이면 다음 영업일까지입니다. 2027년 4월 25일과 7월 25일은 일요일이라 각각 26일이 기한입니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">언제</th><th class="nw">할 일</th><th class="nw">이 책에서</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">매달 10일</td><td>급여와 외주비에서 뗀 세금 신고·납부, 지난달 세금계산서 발급</td><td class="nw">5장, 6장</td>
+</tr>
+<tr class="even">
+<td class="nw">매달 말일</td><td>지난달 지급분 간이지급명세서</td><td class="nw">6장 3절</td>
+</tr>
+<tr class="odd">
+<td class="nw">1월 25일</td><td>부가가치세 2기 확정신고</td><td class="nw">5장 4절</td>
+</tr>
+<tr class="even">
+<td class="nw">3월 10일</td><td>직원 연말정산 지급명세서</td><td class="nw">6장 3절</td>
+</tr>
+<tr class="odd">
+<td class="nw">4월 25일</td><td>부가가치세 예정고지분 납부</td><td class="nw">5장 4절</td>
+</tr>
+<tr class="even">
+<td class="nw">5월 31일</td><td>종합소득세 신고(성실신고 대상은 6월 30일)</td><td class="nw">7장</td>
+</tr>
+<tr class="odd">
+<td class="nw">7월 25일</td><td>부가가치세 1기 확정신고</td><td class="nw">5장 4절</td>
+</tr>
+<tr class="even">
+<td class="nw">10월 25일</td><td>부가가치세 예정고지분 납부</td><td class="nw">5장 4절</td>
+</tr>
+<tr class="odd">
+<td class="nw">11월 30일</td><td>종합소득세 중간예납</td><td class="nw">7장 5절</td>
+</tr>
+</tbody>
+</table></div></section>
+<section class="div" id="vs3"><p class="dn">1장</p><h2 class="dt">행정사업인가 컨설팅업인가</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="관청과 서류, 가방" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgpermit1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA6C9"/><stop offset="1" stop-color="#F6EBDD"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgpermit1)"/><circle cx="640" cy="80" r="112" fill="#C4993C" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#C4993C" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#2B3F57"/><g transform="translate(170 196) scale(1.3)"><path d="M-44-54l44-26 44 26z" fill="#E9E2D6"/><rect x="-40" y="-54" width="80" height="7" fill="#CFC6B4"/><path d="M-34-47h11v37h-11zM-13-47h10v37h-10zM3-47h10v37h-10zM23-47h11v37h-11z" fill="#F7F2E8"/><rect x="-44" y="-10" width="88" height="8" rx="2" fill="#CFC6B4"/><circle cx="0" cy="-64" r="5" fill="#C4993C"/></g><g transform="translate(400 196) scale(1.3)"><rect x="-28" y="-86" width="56" height="84" rx="4" fill="#fff"/><rect x="-18" y="-76" width="36" height="6" rx="2" fill="#2C5040"/><path d="M-18-62h36M-18-53h36M-18-44h28M-18-35h36" stroke="#B9C2BB" stroke-width="3"/><circle cx="12" cy="-18" r="11" fill="none" stroke="#D9364A" stroke-width="3"/><path d="M6.500-18l4 4 7-8" stroke="#D9364A" stroke-width="2.5" fill="none"/></g><g transform="translate(630 196) scale(1.3)"><path d="M-14-58v-9q0-5 5-5h18q5 0 5 5v9" fill="none" stroke="#5A3A26" stroke-width="5"/><rect x="-38" y="-58" width="76" height="54" rx="6" fill="#8A5A3B"/><path d="M-38-34h76" stroke="#5A3A26" stroke-width="4"/><rect x="-7" y="-40" width="14" height="13" rx="2" fill="#E8C46A"/></g></svg></figure><ol class="dl"><li><a href="#s4">1. 행정사만 할 수 있는 일</a></li><li><a href="#s5">2. 세금으로 본 두 업종</a></li><li><a href="#s6">3. 둘 다 한다면</a></li><li><a href="#s7">4. 사업자등록 없이 한 번만 해도</a></li></ol></section><section class="ch" id="c1"><h2 id="s3">1장 행정사업인가 컨설팅업인가</h2>
+<p>"인허가 컨설팅"이라는 업종코드는 없습니다. 관청에 낼 서류를 쓰고 대신 내는 일인지, 사업 방향을 조언하는 일인지에 따라 업종이 나뉩니다.</p>
+<h3 id="s4">1. 행정사만 할 수 있는 일</h3>
+<p>행정사법 제2조는 행정사의 일을 정해 두고, 제3조는 행정사가 아니면 그 일을 업으로 하지 못하게 합니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">하는 일</th><th class="nw">행정사의 일인가</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>관청에 낼 신청서, 진정서, 이의신청서 작성</td><td class="nw">예</td>
+</tr>
+<tr class="even">
+<td>인가·허가·면허 신청이나 신고를 대리</td><td class="nw">예</td>
+</tr>
+<tr class="odd">
+<td>작성한 서류를 관청에 대신 제출</td><td class="nw">예</td>
+</tr>
+<tr class="even">
+<td>행정 법령과 행정에 대한 상담·자문</td><td class="nw">예</td>
+</tr>
+<tr class="odd">
+<td>시장 조사, 매장 운영, 조직과 재무 진단</td><td class="nw">아니요. 경영컨설팅</td>
+</tr>
+<tr class="even">
+<td>사업계획을 함께 세우고 실행을 점검</td><td class="nw">아니요. 경영컨설팅</td>
+</tr>
+</tbody>
+</table></div>
+<p>"서류는 의뢰인 이름으로 내고 우리는 자문만 한다"고 해도 안심할 수 없습니다. 행정 법령에 대한 자문도 행정사의 일로 적혀 있기 때문입니다. 자격 없이 이 일을 업으로 하면 3년 이하 징역 또는 3천만 원 이하 벌금입니다(행정사법 제36조제1항). 다른 법률이 변호사, 법무사, 세무사, 건축사 등에게 맡긴 일은 행정사도 할 수 없습니다.</p>
+<p>자격이 없다면 인허가 부분은 행정사와 따로 계약하게 하고, 나는 경영컨설팅 부분만 맡습니다. 계약서와 청구서도 둘로 나눕니다.</p>
+<h3 id="s5">2. 세금으로 본 두 업종</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">구분</th><th class="nw">행정사업</th><th class="nw">경영컨설팅업</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">업종코드</td><td class="nw">741109</td><td class="nw">741400</td>
+</tr>
+<tr class="even">
+<td class="nw">간이과세</td><td class="nw">안 됨</td><td class="nw">안 됨</td>
+</tr>
+<tr class="odd">
+<td class="nw">현금영수증</td><td class="nw">10만 원 이상 의무발행</td><td class="nw">요청하면 발급</td>
+</tr>
+<tr class="even">
+<td class="nw">간편장부</td><td class="nw">기준 아래면 가능</td><td class="nw">기준 아래면 가능</td>
+</tr>
+<tr class="odd">
+<td class="nw">창업중소기업 감면</td><td class="nw">없음</td><td class="nw">목록에 있음</td>
+</tr>
+<tr class="even">
+<td class="nw">중소기업 특별세액감면</td><td class="nw">목록에 없음</td><td class="nw">목록에 없음</td>
+</tr>
+<tr class="odd">
+<td class="nw">단순·기준경비율</td><td class="nw">66.1%·17.2%</td><td class="nw">77.3%·23.1%</td>
+</tr>
+</tbody>
+</table></div>
+<p>경비율은 2025년 귀속 고시입니다. 행정사업은 변호사업 같은 전문직 목록에는 없어서 간편장부를 쓸 수 있습니다(서면-2022-소득-5349, 2023.4.25.). 간이과세가 안 되는 것은 두 업종이 모두 전문·과학·기술 서비스업이기 때문입니다(부가가치세법 시행령 제109조제2항제14호). 이 묶음에서 간이과세를 할 수 있는 번역·통역업 등은 국세청 고시에 따로 올라 있습니다.</p>
+<h3 id="s6">3. 둘 다 한다면</h3>
+<p>행정사가 인허가 대리와 경영컨설팅을 함께 할 수 있습니다. 사업자등록에 두 업종을 올리고 계약, 청구서, 장부를 나눕니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">같은 의뢰인의 일</th><th class="nw">어느 매출인가</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>음식점 영업신고 대리 50만 원</td><td class="nw">행정사업</td>
+</tr>
+<tr class="even">
+<td>상권 조사와 메뉴 구성 자문 200만 원</td><td class="nw">경영컨설팅업</td>
+</tr>
+<tr class="odd">
+<td>"개업 일괄 대행 250만 원" 한 줄</td><td class="nw">나눌 근거가 없어 다툼이 생김</td>
+</tr>
+</tbody>
+</table></div>
+<p>허가 신청이 중심인 계약에 "컨설팅"이라는 이름만 붙이면, 세무서는 이름이 아니라 내용을 봅니다. 결과보고서, 회의록, 조사 자료처럼 컨설팅을 했다는 결과물을 남깁니다.</p>
+<h3 id="s7">4. 사업자등록 없이 한 번만 해도</h3>
+<p>어쩌다 한 번 도왔을 뿐이라고 생각해도 금액과 모습에 따라 사업으로 봅니다. 서울고등법원은 부동산 개발사업에서 인허가, 시공사 선정, 자금조달을 도운 사람이 매출의 1.8%를 받기로 한 일을 두고, 사업자등록이 없었지만 사업소득이며 부가가치세도 내야 한다고 본 판결을 유지했습니다(서울고등법원 2024누75026, 2025.12.19.). 대금을 다른 회사 이름의 세금계산서로 돌려 받은 사건이었습니다. 큰 계약을 맡았다면 먼저 등록합니다.</p></section>
+<section class="div" id="vs8"><p class="dn">2장</p><h2 class="dt">문 열기: 업무신고와 사업자등록</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="도장과 서류철, 관청" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgpermit2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA6C9"/><stop offset="1" stop-color="#F6EBDD"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgpermit2)"/><circle cx="640" cy="80" r="112" fill="#C4993C" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#C4993C" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#2B3F57"/><g transform="translate(170 196) scale(1.3)"><rect x="-32" y="-12" width="64" height="10" rx="3" fill="#7A3B2A"/><rect x="-26" y="-26" width="52" height="15" rx="4" fill="#A9533A"/><path d="M-9-26q3-16-3-26h24q-6 10-3 26z" fill="#C97B3A"/><circle cx="0" cy="-60" r="15" fill="#C97B3A"/><circle cx="-5" cy="-65" r="4" fill="#E6A866"/></g><g transform="translate(400 196) scale(1.3)"><path d="M-36-66h26l7 9h39v53h-72z" fill="#D9A441"/><rect x="-28" y="-60" width="54" height="40" fill="#fff"/><path d="M-20-50h36M-20-41h36M-20-32h24" stroke="#B9C2BB" stroke-width="3"/><path d="M-40-46h80l-6 42h-68z" fill="#F0C462"/></g><g transform="translate(630 196) scale(1.3)"><path d="M-44-54l44-26 44 26z" fill="#E9E2D6"/><rect x="-40" y="-54" width="80" height="7" fill="#CFC6B4"/><path d="M-34-47h11v37h-11zM-13-47h10v37h-10zM3-47h10v37h-10zM23-47h11v37h-11z" fill="#F7F2E8"/><rect x="-44" y="-10" width="88" height="8" rx="2" fill="#CFC6B4"/><circle cx="0" cy="-64" r="5" fill="#C4993C"/></g></svg></figure><ol class="dl"><li><a href="#s9">1. 순서</a></li><li><a href="#s10">2. 일반과세자로 시작합니다</a></li><li><a href="#s11">3. 첫 달에 할 일</a></li><li><a href="#s12">4. 둘이 함께 시작할 때</a></li></ol></section><section class="ch" id="c2"><h2 id="s8">2장 문 열기: 업무신고와 사업자등록</h2>
+<p>행정사는 사업자등록보다 업무신고가 먼저입니다. 컨설팅업은 바로 사업자등록을 합니다.</p>
+<h3 id="s9">1. 순서</h3>
+<figure class="dia"><svg viewBox="0 0 800 116" role="img" aria-label="행정사의 개업 순서입니다. 신고확인증이 있어야 사업자등록의 업종을 분명하게 올릴 수 있습니다" font-family="Pretendard,Noto Sans KR,sans-serif"><rect x="10.0" y="16" width="175.5" height="84" rx="12" fill="#fff" stroke="#1E3A2A" stroke-width="1.5"/><text x="97.8" y="52" text-anchor="middle" font-size="16" font-weight="700" fill="#1E3A2A">실무교육</text><text x="97.8" y="78" text-anchor="middle" font-size="13" fill="#545D56">업무 시작 전 이수</text><path d="M190.5 58h12m-5-5l5 5-5 5" stroke="#C4993C" stroke-width="2.5" fill="none"/><rect x="211.5" y="16" width="175.5" height="84" rx="12" fill="#fff" stroke="#1E3A2A" stroke-width="1.5"/><text x="299.3" y="52" text-anchor="middle" font-size="16" font-weight="700" fill="#1E3A2A">업무신고</text><text x="299.3" y="78" text-anchor="middle" font-size="13" fill="#545D56">시·군·구청</text><path d="M392.0 58h12m-5-5l5 5-5 5" stroke="#C4993C" stroke-width="2.5" fill="none"/><rect x="413.0" y="16" width="175.5" height="84" rx="12" fill="#fff" stroke="#1E3A2A" stroke-width="1.5"/><text x="500.8" y="52" text-anchor="middle" font-size="16" font-weight="700" fill="#1E3A2A">신고확인증</text><text x="500.8" y="78" text-anchor="middle" font-size="13" fill="#545D56">게시하고 보관</text><path d="M593.5 58h12m-5-5l5 5-5 5" stroke="#C4993C" stroke-width="2.5" fill="none"/><rect x="614.5" y="16" width="175.5" height="84" rx="12" fill="#1E3A2A" stroke="#1E3A2A" stroke-width="1.5"/><text x="702.3" y="52" text-anchor="middle" font-size="16" font-weight="700" fill="#E8C46A">사업자등록</text><text x="702.3" y="78" text-anchor="middle" font-size="13" fill="#F2F3EE">세무서, 20일 안</text></svg><figcaption>행정사의 개업 순서입니다. 신고확인증이 있어야 사업자등록의 업종을 분명하게 올릴 수 있습니다</figcaption></figure>
+<p>행정사는 사무소를 둘 곳의 시장·군수·구청장에게 업무신고를 합니다. 시장 등이 3개월 안에 확인증을 주지도 거부하지도 않으면 그다음 날 수리된 것으로 봅니다(행정사법 제11조제2항). 행정사 한 명은 하나의 사무소만 둘 수 있습니다(같은 법 제14조).</p>
+<p>사업자등록은 사업을 시작한 날부터 20일 안입니다. 늦으면 등록 전날까지 매출의 1%를 가산세로 냅니다.</p>
+<h3 id="s10">2. 일반과세자로 시작합니다</h3>
+<p>두 업종 모두 매출이 적어도 간이과세를 고를 수 없어, 처음부터 일반과세자입니다. 첫 계약서부터 금액을 "부가가치세 별도"인지 "포함"인지 적습니다. 아무 말 없이 330만 원을 받았다면 그 안에 부가가치세 30만 원이 들어 있는 것으로 계산하는 것이 보통입니다.</p>
+<h3 id="s11">3. 첫 달에 할 일</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">할 일</th><th class="nw">행정사업</th><th class="nw">경영컨설팅업</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">현금영수증가맹점 가입</td><td>의무발행 업종이 된 날부터 60일 안</td><td>소비자 상대 업종이 아니면 의무 없음</td>
+</tr>
+<tr class="even">
+<td class="nw">사업용 계좌</td><td>복식부기 대상이 된 해 6월 30일까지</td><td>같음</td>
+</tr>
+<tr class="odd">
+<td class="nw">전자세금계산서용 인증서</td><td>미리 준비</td><td>미리 준비</td>
+</tr>
+<tr class="even">
+<td class="nw">사업용 카드 홈택스 등록</td><td>바로</td><td>바로</td>
+</tr>
+</tbody>
+</table></div>
+<p>집을 사업장으로 등록할 수도 있습니다. 다만 행정사는 사무소 요건을 구청에 먼저 묻고, 월세와 관리비는 일에 쓰는 면적만큼만 경비로 넣습니다.</p>
+<h3 id="s12">4. 둘이 함께 시작할 때</h3>
+<p>두 사람이 이익을 나누기로 하면 공동사업입니다. 한 사람 이름으로 등록하고 다른 사람에게 몫을 보내면, 받은 쪽은 소득이 빠지고 보낸 쪽은 경비를 인정받지 못합니다. 동업계약서에 나누는 비율을 적고 공동사업자로 등록하면 비율대로 각자 종합소득세를 냅니다.</p>
+<p>행정사 자격이 있는 사람과 없는 사람이 자격을 빌려주는 모습으로 사무소를 열면 세금 이전에 행정사법 위반입니다. 확인증을 빌려준 사람도 빌린 사람도 처벌됩니다.</p></section>
+<section class="div" id="vs13"><p class="dn">3장</p><h2 class="dt">착수금과 성공보수: 언제 매출인가</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="청구서와 계약서, 도장" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgpermit3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA6C9"/><stop offset="1" stop-color="#F6EBDD"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgpermit3)"/><circle cx="640" cy="80" r="112" fill="#C4993C" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#C4993C" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#2B3F57"/><g transform="translate(170 196) scale(1.3)"><path d="M-24-84h48v82l-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5z" fill="#fff"/><path d="M-16-72h32M-16-60h22M-16-50h32M-16-40h18M-16-30h32" stroke="#AEB6B0" stroke-width="3" fill="none"/><path d="M2-18h14" stroke="#C4993C" stroke-width="5"/></g><g transform="translate(400 196) scale(1.3)"><rect x="-28" y="-86" width="56" height="84" rx="4" fill="#fff"/><rect x="-18" y="-76" width="36" height="6" rx="2" fill="#2C5040"/><path d="M-18-62h36M-18-53h36M-18-44h28M-18-35h36" stroke="#B9C2BB" stroke-width="3"/><circle cx="12" cy="-18" r="11" fill="none" stroke="#D9364A" stroke-width="3"/><path d="M6.500-18l4 4 7-8" stroke="#D9364A" stroke-width="2.5" fill="none"/></g><g transform="translate(630 196) scale(1.3)"><rect x="-32" y="-12" width="64" height="10" rx="3" fill="#7A3B2A"/><rect x="-26" y="-26" width="52" height="15" rx="4" fill="#A9533A"/><path d="M-9-26q3-16-3-26h24q-6 10-3 26z" fill="#C97B3A"/><circle cx="0" cy="-60" r="15" fill="#C97B3A"/><circle cx="-5" cy="-65" r="4" fill="#E6A866"/></g></svg></figure><ol class="dl"><li><a href="#s14">1. 부가가치세의 날짜</a></li><li><a href="#s15">2. 소득세의 날짜</a></li><li><a href="#s16">3. 계산해 보기</a></li><li><a href="#s17">4. 일이 잘못되었을 때</a></li><li><a href="#s18">5. 건별 진행표 한 장</a></li></ol></section><section class="ch" id="c3"><h2 id="s13">3장 착수금과 성공보수: 언제 매출인가</h2>
+<p>인허가는 몇 달씩 걸립니다. 12월에 계약하고 이듬해 봄에 허가가 나오면 돈은 두 해에 걸쳐 들어옵니다. 부가가치세의 날짜와 소득세의 날짜를 따로 봅니다.</p>
+<h3 id="s14">1. 부가가치세의 날짜</h3>
+<p>용역은 일을 마친 때가 기준입니다(부가가치세법 제16조). 나누어 받기로 한 계약에는 다음 예외가 있습니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">계약 모습</th><th class="nw">매출 날짜</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>허가가 나오면 한꺼번에 받음</td><td>허가가 나와 일을 마친 날</td>
+</tr>
+<tr class="even">
+<td>일을 마치기 전에 받고 세금계산서나 현금영수증을 발급</td><td>발급한 날, 그 금액만큼</td>
+</tr>
+<tr class="odd">
+<td>계약금과 중도금을 나누고 기간이 6개월 이상</td><td>각 대금을 받기로 한 날</td>
+</tr>
+<tr class="even">
+<td>진행 단계마다 받기로 함</td><td>각 단계의 대금을 받기로 한 날</td>
+</tr>
+<tr class="odd">
+<td>달마다 자문료를 받음</td><td>달마다 받기로 한 날</td>
+</tr>
+<tr class="even">
+<td>매출의 몇 %처럼 금액이 나중에 정해짐</td><td>일을 마치고 금액이 확정된 날</td>
+</tr>
+</tbody>
+</table></div>
+<p>마지막 줄은 1장에서 본 서울고등법원 판결이 그대로 보여 줍니다. 대가가 상대방의 매출에 따라 정해지는 계약이라, 일을 마친 때가 아니라 금액이 확정된 때를 공급시기로 보았습니다.</p>
+<h3 id="s15">2. 소득세의 날짜</h3>
+<p>사람이 일해 주고 받는 대가는 "대가를 받기로 한 날"과 "일을 마친 날" 가운데 빠른 날이 수입 날짜입니다(소득세법 시행령 제48조제8호). 계약서에 착수금 날짜를 적어 두었다면 그 날이 수입 날짜입니다.</p>
+<p>성공보수는 조건이 이루어져야 생깁니다. 법원은 승소해야 받는 변호사의 성공보수를, 승소가 확정되어 일이 끝난 때의 소득으로 봅니다(서울행정법원 2021구합78183, 2023.5.23.). 인허가의 성공보수도 허가가 나기 전에는 아직 소득이 아닙니다. 반대로 허가가 났다면 의뢰인이 돈을 미루고 있어도 그해의 소득으로 봅니다.</p>
+<h3 id="s16">3. 계산해 보기</h3>
+<p>예시. 2026년 11월 20일에 공장 등록 대행을 부가가치세 포함 550만 원에 맡았습니다. 착수금 220만 원은 계약한 날 받고 현금영수증을 발급했고, 나머지 330만 원은 등록이 끝난 2027년 2월 10일에 받기로 했습니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">구분</th><th class="nw">2026년</th><th class="nw">2027년</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">부가가치세를 뺀 매출</td><td class="nw">200만 원</td><td class="nw">300만 원</td>
+</tr>
+<tr class="even">
+<td class="nw">내는 부가가치세(매출분)</td><td class="nw">20만 원</td><td class="nw">30만 원</td>
+</tr>
+<tr class="odd">
+<td class="nw">부가가치세 신고</td><td class="nw">2027년 1월 25일</td><td class="nw">2027년 7월 26일</td>
+</tr>
+<tr class="even">
+<td class="nw">종합소득세 신고</td><td class="nw">2027년 5월</td><td class="nw">2028년 5월</td>
+</tr>
+</tbody>
+</table></div>
+<p>2월 10일에 등록증이 나왔는데 의뢰인이 8월에 돈을 보냈어도, 330만 원은 2027년 상반기 매출입니다.</p>
+<h3 id="s17">4. 일이 잘못되었을 때</h3>
+<p>불허가, 중도 해지, 감액은 이미 발급한 증빙을 어떻게 고치느냐의 문제입니다. 돈을 돌려준 날 증빙도 함께 고칩니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">일어난 일</th><th class="nw">처리</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>불허가가 나서 착수금을 돌려줌</td><td>발급한 세금계산서나 현금영수증을 취소하거나 마이너스로 다시 발급</td>
+</tr>
+<tr class="even">
+<td>불허가지만 착수금은 돌려주지 않음</td><td>착수금은 그대로 매출</td>
+</tr>
+<tr class="odd">
+<td>의뢰인이 중간에 그만두고 일한 만큼 받음</td><td>정산하기로 한 금액이 매출</td>
+</tr>
+<tr class="even">
+<td>성공보수를 깎아 주기로 합의</td><td>줄어든 금액만큼 수정세금계산서</td>
+</tr>
+<tr class="odd">
+<td>끝내 받지 못함</td><td>못 받은 까닭을 보이면 경비와 대손세액공제 검토</td>
+</tr>
+</tbody>
+</table></div>
+<p>계약서에 "불허가 때 착수금을 돌려주는지"를 꼭 적습니다. 이 한 줄이 없으면 돈을 돌려준 해에 매출을 줄일 근거가 약해집니다.</p>
+<h3 id="s18">5. 건별 진행표 한 장</h3>
+<p>맡은 일마다 한 줄씩 적어 두면 어느 해 매출인지 헷갈리지 않습니다. 앞의 예시를 넣으면 이렇습니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">적을 칸</th><th class="nw">예시</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">의뢰인과 업무</td><td>공장 등록 대행</td>
+</tr>
+<tr class="even">
+<td class="nw">계약한 날, 보수</td><td>2026년 11월 20일, 550만 원(부가가치세 포함)</td>
+</tr>
+<tr class="odd">
+<td class="nw">착수금 날짜와 발급한 증빙</td><td>2026년 11월 20일 220만 원, 현금영수증</td>
+</tr>
+<tr class="even">
+<td class="nw">일을 마친 날</td><td>2027년 2월 10일 등록증</td>
+</tr>
+<tr class="odd">
+<td class="nw">잔금 날짜와 발급한 증빙</td><td>2027년 2월 10일 330만 원, 현금영수증</td>
+</tr>
+<tr class="even">
+<td class="nw">매출로 잡은 금액</td><td>2026년 200만 원, 2027년 300만 원</td>
+</tr>
+</tbody>
+</table></div>
+<p>12월 31일에는 표에서 "일은 마쳤는데 돈을 못 받은 건"과 "돈은 받았는데 일이 남은 건"을 따로 뽑습니다. 앞의 것은 올해 매출에 넣고, 뒤의 것은 증빙 발급 여부를 봅니다.</p></section>
+<section class="div" id="vs19"><p class="dn">4장</p><h2 class="dt">의뢰인 대신 낸 돈</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="서류철과 영수증, 관청" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgpermit4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA6C9"/><stop offset="1" stop-color="#F6EBDD"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgpermit4)"/><circle cx="640" cy="80" r="112" fill="#C4993C" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#C4993C" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#2B3F57"/><g transform="translate(170 196) scale(1.3)"><path d="M-36-66h26l7 9h39v53h-72z" fill="#D9A441"/><rect x="-28" y="-60" width="54" height="40" fill="#fff"/><path d="M-20-50h36M-20-41h36M-20-32h24" stroke="#B9C2BB" stroke-width="3"/><path d="M-40-46h80l-6 42h-68z" fill="#F0C462"/></g><g transform="translate(400 196) scale(1.3)"><path d="M-24-84h48v82l-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5z" fill="#fff"/><path d="M-16-72h32M-16-60h22M-16-50h32M-16-40h18M-16-30h32" stroke="#AEB6B0" stroke-width="3" fill="none"/><path d="M2-18h14" stroke="#C4993C" stroke-width="5"/></g><g transform="translate(630 196) scale(1.3)"><path d="M-44-54l44-26 44 26z" fill="#E9E2D6"/><rect x="-40" y="-54" width="80" height="7" fill="#CFC6B4"/><path d="M-34-47h11v37h-11zM-13-47h10v37h-10zM3-47h10v37h-10zM23-47h11v37h-11z" fill="#F7F2E8"/><rect x="-44" y="-10" width="88" height="8" rx="2" fill="#CFC6B4"/><circle cx="0" cy="-64" r="5" fill="#C4993C"/></g></svg></figure><ol class="dl"><li><a href="#s20">1. 매출이 되는 돈, 안 되는 돈</a></li><li><a href="#s21">2. 청구서를 나누면 얼마가 달라지나</a></li><li><a href="#s22">3. 청구서에 적을 것</a></li><li><a href="#s23">4. 맡아 둔 돈은 따로 둡니다</a></li></ol></section><section class="ch" id="c4"><h2 id="s19">4장 의뢰인 대신 낸 돈</h2>
+<p>허가 수수료, 등록면허세, 인지, 측량비, 검사비를 먼저 내고 나중에 받는 일이 많습니다. 내 매출과 남의 돈을 가르는 기준은 누구 이름으로 냈고 어떻게 청구했는지입니다.</p>
+<h3 id="s20">1. 매출이 되는 돈, 안 되는 돈</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">대신 낸 돈</th><th class="nw">매출인가</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>의뢰인 이름의 영수증으로 낸 관청 수수료와 세금. 낸 금액 그대로 받음</td><td class="nw">아니요</td>
+</tr>
+<tr class="even">
+<td>의뢰인이 계약한 측량사에게 대신 보낸 측량비</td><td class="nw">아니요</td>
+</tr>
+<tr class="odd">
+<td>내가 계약하고 내 이름으로 세금계산서를 받은 도면비</td><td class="nw">예. 도면비는 내 경비</td>
+</tr>
+<tr class="even">
+<td>"수수료 포함 일괄 300만 원"</td><td class="nw">전부 매출</td>
+</tr>
+<tr class="odd">
+<td>낸 금액보다 더 받은 차액</td><td class="nw">차액은 매출</td>
+</tr>
+<tr class="even">
+<td>교통비, 복사비, 우편료 명목으로 받은 돈</td><td class="nw">예. 내가 쓴 것은 내 경비</td>
+</tr>
+</tbody>
+</table></div>
+<p>받아서 그대로 내 주기만 한 돈은 일의 대가가 아닙니다. 그러나 한 줄로 합쳐 청구하면 대가가 아니라는 것을 보이기 어렵습니다.</p>
+<h3 id="s21">2. 청구서를 나누면 얼마가 달라지나</h3>
+<p>예시. 보수 330만 원(부가가치세 포함)과 대신 낸 등록 수수료·면허세 55만 원, 모두 385만 원을 받았습니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">청구 방법</th><th class="nw">부가가치세</th><th class="nw">매출로 잡히는 금액</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>두 줄로 나누어 청구</td><td class="nw">30만 원</td><td class="nw">300만 원</td>
+</tr>
+<tr class="even">
+<td>385만 원 한 줄로 청구</td><td class="nw">35만 원</td><td class="nw">350만 원</td>
+</tr>
+</tbody>
+</table></div>
+<p>한 줄로 청구하면 의뢰인 대신 낸 돈에서 5만 원의 부가가치세를 더 내고, 경비로 넣으려 해도 영수증은 의뢰인 이름입니다. 한 해 100건이면 500만 원입니다.</p>
+<h3 id="s22">3. 청구서에 적을 것</h3>
+<ul>
+<li>보수: 업무 이름, 공급가액, 부가가치세</li>
+<li>대신 낸 돈: 낸 날, 낸 곳, 금액, 영수증 번호</li>
+<li>합계와 입금 계좌</li>
+<li>대신 낸 돈의 영수증 사본(원본은 의뢰인에게)</li>
+</ul>
+<p>세금계산서와 현금영수증은 보수 부분만 발급합니다. 의뢰인은 대신 낸 돈의 영수증을 자기 경비로 씁니다.</p>
+<h3 id="s23">4. 맡아 둔 돈은 따로 둡니다</h3>
+<p>수수료를 미리 받아 둔다면 통장을 하나 더 만들어 그 돈만 넣습니다. 매출 통장에 섞이면 세무서가 입금 전부를 매출로 물을 때 건마다 설명해야 합니다. 건별로 받은 날, 낸 날, 남은 금액을 적은 장부 한 장이면 됩니다. 일이 끝나면 남은 돈을 돌려주고 정산서에 확인을 받습니다.</p>
+<p>행정사는 보수 말고 다른 이름으로 의뢰인에게서 돈이나 이익을 받을 수 없습니다(행정사법 제19조제2항). 대신 낸 돈을 영수증과 함께 나누어 적는 것은 이 규정 때문에도 필요합니다.</p></section>
+<section class="div" id="vs24"><p class="dn">5장</p><h2 class="dt">세금계산서, 현금영수증, 부가가치세</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="영수증과 가방, 세금계산서" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgpermit5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA6C9"/><stop offset="1" stop-color="#F6EBDD"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgpermit5)"/><circle cx="640" cy="80" r="112" fill="#C4993C" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#C4993C" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#2B3F57"/><g transform="translate(170 196) scale(1.3)"><path d="M-24-84h48v82l-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5z" fill="#fff"/><path d="M-16-72h32M-16-60h22M-16-50h32M-16-40h18M-16-30h32" stroke="#AEB6B0" stroke-width="3" fill="none"/><path d="M2-18h14" stroke="#C4993C" stroke-width="5"/></g><g transform="translate(400 196) scale(1.3)"><path d="M-14-58v-9q0-5 5-5h18q5 0 5 5v9" fill="none" stroke="#5A3A26" stroke-width="5"/><rect x="-38" y="-58" width="76" height="54" rx="6" fill="#8A5A3B"/><path d="M-38-34h76" stroke="#5A3A26" stroke-width="4"/><rect x="-7" y="-40" width="14" height="13" rx="2" fill="#E8C46A"/></g><g transform="translate(630 196) scale(1.3)"><rect x="-28" y="-86" width="56" height="84" rx="4" fill="#fff"/><rect x="-18" y="-76" width="36" height="6" rx="2" fill="#2C5040"/><path d="M-18-62h36M-18-53h36M-18-44h28M-18-35h36" stroke="#B9C2BB" stroke-width="3"/><circle cx="12" cy="-18" r="11" fill="none" stroke="#D9364A" stroke-width="3"/><path d="M6.500-18l4 4 7-8" stroke="#D9364A" stroke-width="2.5" fill="none"/></g></svg></figure><ol class="dl"><li><a href="#s25">1. 누구에게 무엇을 발급하나</a></li><li><a href="#s26">2. 행정사의 현금영수증</a></li><li><a href="#s27">3. 공제받는 매입</a></li><li><a href="#s28">4. 신고 일정</a></li></ol></section><section class="ch" id="c5"><h2 id="s24">5장 세금계산서, 현금영수증, 부가가치세</h2>
+<p>의뢰인이 사업자인지 개인인지, 우리가 행정사인지 컨설팅 사업자인지에 따라 발급할 증빙이 달라집니다.</p>
+<h3 id="s25">1. 누구에게 무엇을 발급하나</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">의뢰인</th><th class="nw">행정사업</th><th class="nw">경영컨설팅업</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>사업자</td><td class="nw">세금계산서</td><td class="nw">세금계산서</td>
+</tr>
+<tr class="even">
+<td>개인, 현금·계좌이체 10만 원 이상</td><td class="nw">요청이 없어도 현금영수증</td><td class="nw">요청하면 현금영수증</td>
+</tr>
+<tr class="odd">
+<td>개인, 카드 결제</td><td class="nw">카드전표</td><td class="nw">카드전표</td>
+</tr>
+</tbody>
+</table></div>
+<p>행정사업은 개인에게 영수증을 발급하는 업종이지만, 의뢰인이 사업자라면 세금계산서를 발급합니다(부가가치세법 시행령 제73조제1항제7호). 아직 사업자등록을 하지 않은 예비 창업자에게는 주민등록번호로 발급해 두면, 나중에 그 사람이 등록한 뒤 공제를 검토할 수 있습니다.</p>
+<p>세금계산서는 매출 날짜가 속한 달의 다음 달 10일까지 발급합니다. 직전 연도 공급가액이 8,000만 원 이상인 개인은 7월 1일부터 전자로만 발급합니다.</p>
+<h3 id="s26">2. 행정사의 현금영수증</h3>
+<p>행정사업은 소득세법 시행령 별표 3의3의 의무발행 업종입니다. 경영컨설팅업은 이 표에 없지만, 같은 표에 경영지도사업과 기술지도사업은 있습니다. 경영지도사 자격으로 일한다면 의무가 있습니다.</p>
+<p>계좌이체도 현금입니다. 의뢰인의 전화번호를 모르면 받은 날부터 5일 안에 국세청 지정번호(010-000-1234)로 발급합니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">잘못</th><th class="nw">가산세</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">발급하지 않음</td><td>받은 금액의 20%</td>
+</tr>
+<tr class="even">
+<td class="nw">10일 안에 스스로 발급</td><td>받은 금액의 10%</td>
+</tr>
+</tbody>
+</table></div>
+<p>예시. 개인 의뢰인에게서 330만 원을 이체받고 잊어버렸다면 66만 원입니다. 세금을 제대로 신고했더라도 붙습니다. 세금계산서를 발급한 거래에는 이 의무가 없습니다.</p>
+<h3 id="s27">3. 공제받는 매입</h3>
+<p>사무실 임차료, 광고비, 프로그램 사용료, 외주비의 부가가치세는 세금계산서나 사업용 카드로 공제받습니다. 승용차 기름값과 접대비, 간이영수증은 공제되지 않습니다. 관청 수수료와 등록면허세에는 부가가치세가 없으니 공제할 것도 없습니다.</p>
+<p>카드와 현금영수증으로 받은 매출은 1.3%를 부가가치세에서 뺍니다. 영수증을 발급하는 업종에만 해당하므로 행정사업의 개인 의뢰인 매출이 여기에 들어갑니다. 한 해 1,000만 원, 낼 세금까지가 한도입니다.</p>
+<h3 id="s28">4. 신고 일정</h3>
+<p>1월 25일과 7월 25일에 반년치를 신고합니다. 4월과 10월에는 지난 반년 세금의 절반이 고지되고, 50만 원 미만이면 고지하지 않습니다. 매출이 없는 반기에도 신고는 합니다.</p></section>
+<section class="div" id="vs29"><p class="dn">6장</p><h2 class="dt">경비, 외주, 직원</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="가방과 서류철, 경비 영수증" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgpermit6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA6C9"/><stop offset="1" stop-color="#F6EBDD"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgpermit6)"/><circle cx="640" cy="80" r="112" fill="#C4993C" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#C4993C" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#2B3F57"/><g transform="translate(170 196) scale(1.3)"><path d="M-14-58v-9q0-5 5-5h18q5 0 5 5v9" fill="none" stroke="#5A3A26" stroke-width="5"/><rect x="-38" y="-58" width="76" height="54" rx="6" fill="#8A5A3B"/><path d="M-38-34h76" stroke="#5A3A26" stroke-width="4"/><rect x="-7" y="-40" width="14" height="13" rx="2" fill="#E8C46A"/></g><g transform="translate(400 196) scale(1.3)"><path d="M-36-66h26l7 9h39v53h-72z" fill="#D9A441"/><rect x="-28" y="-60" width="54" height="40" fill="#fff"/><path d="M-20-50h36M-20-41h36M-20-32h24" stroke="#B9C2BB" stroke-width="3"/><path d="M-40-46h80l-6 42h-68z" fill="#F0C462"/></g><g transform="translate(630 196) scale(1.3)"><path d="M-24-84h48v82l-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5z" fill="#fff"/><path d="M-16-72h32M-16-60h22M-16-50h32M-16-40h18M-16-30h32" stroke="#AEB6B0" stroke-width="3" fill="none"/><path d="M2-18h14" stroke="#C4993C" stroke-width="5"/></g></svg></figure><ol class="dl"><li><a href="#s30">1. 챙길 경비</a></li><li><a href="#s31">2. 외주와 소개료</a></li><li><a href="#s32">3. 직원을 쓸 때</a></li><li><a href="#s33">4. 정부지원금을 받았을 때</a></li></ol></section><section class="ch" id="c6"><h2 id="s29">6장 경비, 외주, 직원</h2>
+<p>인허가 일은 재고가 없고 사람과 발품이 전부입니다. 그래서 경비를 놓치면 소득이 그대로 커집니다.</p>
+<h3 id="s30">1. 챙길 경비</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">항목</th><th class="nw">남길 것</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>사무실 임차료와 관리비</td><td class="nw">세금계산서, 이체 내역</td>
+</tr>
+<tr class="even">
+<td>현장 방문 교통비, 주차비</td><td class="nw">카드전표, 방문 기록</td>
+</tr>
+<tr class="odd">
+<td>도면, 측량, 번역, 시험 의뢰비</td><td class="nw">세금계산서 또는 원천징수 신고</td>
+</tr>
+<tr class="even">
+<td>홈페이지, 검색 광고비</td><td class="nw">세금계산서</td>
+</tr>
+<tr class="odd">
+<td>협회비, 교육비, 책값</td><td class="nw">영수증, 수료증</td>
+</tr>
+<tr class="even">
+<td>전화, 인터넷, 문서 프로그램</td><td class="nw">사업용 카드</td>
+</tr>
+</tbody>
+</table></div>
+<p>해외 플랫폼에 낸 광고비나 구독료는 세금계산서가 아니라 청구서와 카드 내역으로 남깁니다. 승용차는 보험, 유지비, 감가상각비를 합쳐 한 해 1,500만 원을 넘으면 운행기록부가 있어야 더 인정받습니다.</p>
+<p>한 번에 3만 원을 넘는 지출은 세금계산서, 계산서, 카드전표, 현금영수증 가운데 하나를 받습니다. 못 받으면 금액의 2%를 가산세로 냅니다. 그해 새로 연 사업자와 직전 해 수입이 4,800만 원에 못 미치는 사업자에게는 이 가산세가 없습니다.</p>
+<h3 id="s31">2. 외주와 소개료</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">누구에게 주나</th><th class="nw">떼는 세금</th><th class="nw">증빙</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>사업자인 건축사, 측량업체</td><td>없음</td><td class="nw">세금계산서</td>
+</tr>
+<tr class="even">
+<td>사업자등록 없는 프리랜서</td><td>2026년 지급분 3.3%, 2027년 지급분부터 2.2%</td><td class="nw">간이지급명세서</td>
+</tr>
+<tr class="odd">
+<td>어쩌다 한 번 도와준 사람</td><td>8.8%</td><td class="nw">기타소득 지급명세서</td>
+</tr>
+</tbody>
+</table></div>
+<p>예시. 서류 정리를 맡긴 프리랜서에게 150만 원을 줍니다. 2026년 12월에 주면 4만 9,500원, 2027년 1월에 주면 3만 3천 원을 떼고 다음 달 10일까지 냅니다.</p>
+<p>8.8%는 경비 60%를 뺀 40%에 20%를 곱하고 지방소득세를 더한 비율입니다. 계속 일을 맡기는 사람에게는 쓸 수 없습니다.</p>
+<p>소개료는 더 조심합니다. 행정사가 사건을 알선하는 것을 업으로 하는 사람을 이용하는 것은 행정사법이 금지하고, 관계 공무원과의 연고를 내세우는 선전도 금지합니다(행정사법 제22조). 세금 신고를 했다고 해서 금지된 거래가 괜찮아지지는 않습니다.</p>
+<h3 id="s32">3. 직원을 쓸 때</h3>
+<p>출퇴근 시간을 정하고 지시를 받으며 일하는 사람은 직원입니다. 급여에서 소득세를 떼고 4대보험에 가입합니다. 2027년 최저임금은 시간당 10,700원입니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">할 일</th><th class="nw">기한</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">급여와 외주비에서 뗀 세금</td><td>다음 달 10일</td>
+</tr>
+<tr class="even">
+<td class="nw">직원 급여 간이지급명세서</td><td>2027년 지급분부터 다음 달 말일</td>
+</tr>
+<tr class="odd">
+<td class="nw">프리랜서 간이지급명세서</td><td>다음 달 말일</td>
+</tr>
+<tr class="even">
+<td class="nw">직원 연말정산 지급명세서</td><td>다음 해 3월 10일</td>
+</tr>
+<tr class="odd">
+<td class="nw">4대보험 취득 신고</td><td>건강보험은 14일 안, 나머지는 다음 달 15일</td>
+</tr>
+</tbody>
+</table></div>
+<p>직원이 10명 미만이면 두루누리 사업으로 새 직원의 고용보험료와 국민연금 일부를 지원받는지 봅니다. 가족이 실제로 일한다면 급여를 계좌로 보내고 맡은 일을 기록합니다.</p>
+<h3 id="s33">4. 정부지원금을 받았을 때</h3>
+<p>창업지원금이나 고용장려금은 대개 사업의 수입으로 넣습니다. 일의 대가로 받은 것이 아니라면 부가가치세는 붙지 않습니다. 반대로 의뢰인이 지원사업에 뽑히게 돕고 받은 수수료는 그대로 내 매출입니다. 지원금으로 산 장비는 산 금액에서 지원금을 어떻게 처리할지 협약서를 보고 정합니다.</p></section>
+<section class="div" id="vs34"><p class="dn">7장</p><h2 class="dt">종합소득세와 감면</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="신고 서류와 가방, 관청" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgpermit7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA6C9"/><stop offset="1" stop-color="#F6EBDD"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgpermit7)"/><circle cx="640" cy="80" r="112" fill="#C4993C" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#C4993C" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#2B3F57"/><g transform="translate(170 196) scale(1.3)"><rect x="-28" y="-86" width="56" height="84" rx="4" fill="#fff"/><rect x="-18" y="-76" width="36" height="6" rx="2" fill="#2C5040"/><path d="M-18-62h36M-18-53h36M-18-44h28M-18-35h36" stroke="#B9C2BB" stroke-width="3"/><circle cx="12" cy="-18" r="11" fill="none" stroke="#D9364A" stroke-width="3"/><path d="M6.500-18l4 4 7-8" stroke="#D9364A" stroke-width="2.5" fill="none"/></g><g transform="translate(400 196) scale(1.3)"><path d="M-14-58v-9q0-5 5-5h18q5 0 5 5v9" fill="none" stroke="#5A3A26" stroke-width="5"/><rect x="-38" y="-58" width="76" height="54" rx="6" fill="#8A5A3B"/><path d="M-38-34h76" stroke="#5A3A26" stroke-width="4"/><rect x="-7" y="-40" width="14" height="13" rx="2" fill="#E8C46A"/></g><g transform="translate(630 196) scale(1.3)"><path d="M-44-54l44-26 44 26z" fill="#E9E2D6"/><rect x="-40" y="-54" width="80" height="7" fill="#CFC6B4"/><path d="M-34-47h11v37h-11zM-13-47h10v37h-10zM3-47h10v37h-10zM23-47h11v37h-11z" fill="#F7F2E8"/><rect x="-44" y="-10" width="88" height="8" rx="2" fill="#CFC6B4"/><circle cx="0" cy="-64" r="5" fill="#C4993C"/></g></svg></figure><ol class="dl"><li><a href="#s35">1. 장부 기준</a></li><li><a href="#s36">2. 창업감면은 컨설팅업만</a></li><li><a href="#s37">3. 계산해 보기</a></li><li><a href="#s38">4. 감면을 믿기 전에 볼 것</a></li><li><a href="#s39">5. 다른 공제와 신고 일정</a></li></ol></section><section class="ch" id="c7"><h2 id="s34">7장 종합소득세와 감면</h2>
+<p>같은 사무실에서 같은 사람이 한 일이라도, 행정사업 소득과 컨설팅업 소득은 감면에서 다른 길을 갑니다.</p>
+<h3 id="s35">1. 장부 기준</h3>
+<p>두 업종 모두 서비스업 기준입니다. 직전 해 수입이 7,500만 원 이상이면 복식부기, 그해 수입이 5억 원 이상이면 성실신고확인 대상입니다. 새로 시작한 해에는 간편장부를 쓸 수 있습니다.</p>
+<p>장부 없이 신고하면 경비율로 계산합니다. 행정사업의 단순경비율은 66.1%, 기준경비율은 17.2%입니다(2025년 귀속). 직전 해 수입이 2,400만 원 이상이면 단순경비율을 쓸 수 없습니다.</p>
+<p>예시. 2026년에 개업한 행정사의 첫해 수입이 4,000만 원입니다. 단순경비율로 신고하면 소득은 4,000만 원 × (1 - 66.1%) = 1,356만 원입니다. 실제로 쓴 돈이 2,644만 원보다 많다면 장부를 쓰는 편이 낫습니다. 현금영수증가맹점에 가입하지 않은 해에는 단순경비율을 쓸 수 없습니다.</p>
+<h3 id="s36">2. 창업감면은 컨설팅업만</h3>
+<p>창업중소기업 세액감면 목록에는 전문, 과학 및 기술 서비스업이 있지만, 행정사법에 따른 사무소는 변호사업, 세무사업 등과 함께 빠져 있습니다(조세특례제한법 제6조제3항제10호). 경영컨설팅업은 빠지지 않았습니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">창업한 곳</th><th class="nw">2026년 창업(청년/그 밖)</th><th class="nw">2027년 창업(청년/그 밖)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">수도권 과밀억제권역</td><td class="nw">50% / 없음</td><td class="nw">50% / 없음</td>
+</tr>
+<tr class="even">
+<td class="nw">과밀억제권역 밖 수도권</td><td class="nw">75% / 25%</td><td class="nw">권역에 따름</td>
+</tr>
+<tr class="odd">
+<td class="nw">수도권 밖</td><td class="nw">100% / 50%</td><td class="nw">권역에 따름</td>
+</tr>
+</tbody>
+</table></div>
+<p>2027년 창업분은 1권역 75%·25%, 2권역 100%·50%, 3권역 100%·60%, 4권역 100%·70%입니다. 한 해 수입이 1억 400만 원 이하인 해에는 청년이 아니어도 청년과 같은 비율입니다(같은 조 제6항). 5년 동안 받습니다. 2027년 12월 31일까지 창업한 경우입니다. 세법에서 쓸 권역은 시행령이 나온 뒤 다시 봅니다.</p>
+<h3 id="s37">3. 계산해 보기</h3>
+<p>예시. 서울에서 2026년에 창업한 40대 대표입니다. 행정사업과 컨설팅업을 함께 하고 한 해 수입은 1억 원, 과세표준은 3,350만 원입니다. 산출세액 376만 5천 원 가운데 컨설팅업 소득이 60%라면, 수입이 1억 400만 원 이하이므로 50%를 적용해 376만 5천 원 × 60% × 50% = 112만 9,500원을 감면받습니다.</p>
+<p>행정사업 40%에는 감면이 없습니다. 이 계산을 하려면 매출뿐 아니라 경비도 업종별로 나누어야 합니다. 임차료처럼 함께 쓴 비용은 매출 비율 같은 일정한 기준으로 나눕니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">항목</th><th class="nw">컨설팅업</th><th class="nw">행정사업</th><th class="nw">합계</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>매출</td><td class="nw">6,000만 원</td><td class="nw">4,000만 원</td><td class="nw">1억 원</td>
+</tr>
+<tr class="even">
+<td>함께 쓴 임차료 1,200만 원(매출 비율)</td><td class="nw">720만 원</td><td class="nw">480만 원</td><td class="nw">1,200만 원</td>
+</tr>
+<tr class="odd">
+<td>따로 쓴 외주비</td><td class="nw">컨설팅 보고서 디자인</td><td class="nw">도면, 번역</td><td class="nw">각각 적음</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="s38">4. 감면을 믿기 전에 볼 것</h3>
+<ul>
+<li>컨설팅 계약서, 보고서, 조사 자료가 있는가</li>
+<li>실제로는 허가 서류를 쓰고 대신 낸 일이 아닌가</li>
+<li>다니던 회사의 일을 그대로 가져와 한 거래처에만 대 주는 모습이 아닌가</li>
+<li>신고할 때 세액감면신청서를 붙였는가</li>
+</ul>
+<p>국세청은 감면 업종인지를 등록증의 글자가 아니라 실제 한 일로 판단합니다. 또 사업자등록을 했더라도 혼자 일하는 면세 인적용역 사업자는 이 감면을 받을 수 없다고 답했습니다(사전-2025-법규소득-1185, 2026.1.21.).</p>
+<h3 id="s39">5. 다른 공제와 신고 일정</h3>
+<p>직원을 늘렸다면 업종과 상관없이 통합고용세액공제를 봅니다. 2026년부터 2028년까지 중소기업이 늘린 한 명당 첫해에 수도권 청년 등은 700만 원, 그 밖은 400만 원입니다. 2025년 이후 창업해 창업감면을 받는 해에는 함께 받을 수 없습니다. 노란우산공제는 사업소득금액에 따라 200만 원에서 600만 원까지 소득에서 뺍니다.</p>
+<p>5월 31일까지 종합소득세를 내고, 11월 30일까지 지난해 세금의 절반을 중간예납으로 냅니다. 성공보수가 몰린 해의 다음 해에는 중간예납이 커집니다. 올해 상반기 소득이 크게 줄었다면 11월에 실제로 계산해 신고할 수 있습니다.</p></section>
+<section class="div" id="vs40"><p class="dn">8장</p><h2 class="dt">계약서 점검, 폐업, 세무조사</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="도장과 계약서, 서류철" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgpermit8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA6C9"/><stop offset="1" stop-color="#F6EBDD"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgpermit8)"/><circle cx="640" cy="80" r="112" fill="#C4993C" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#C4993C" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#2B3F57"/><g transform="translate(170 196) scale(1.3)"><rect x="-32" y="-12" width="64" height="10" rx="3" fill="#7A3B2A"/><rect x="-26" y="-26" width="52" height="15" rx="4" fill="#A9533A"/><path d="M-9-26q3-16-3-26h24q-6 10-3 26z" fill="#C97B3A"/><circle cx="0" cy="-60" r="15" fill="#C97B3A"/><circle cx="-5" cy="-65" r="4" fill="#E6A866"/></g><g transform="translate(400 196) scale(1.3)"><path d="M-24-84h48v82l-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5z" fill="#fff"/><path d="M-16-72h32M-16-60h22M-16-50h32M-16-40h18M-16-30h32" stroke="#AEB6B0" stroke-width="3" fill="none"/><path d="M2-18h14" stroke="#C4993C" stroke-width="5"/></g><g transform="translate(630 196) scale(1.3)"><path d="M-36-66h26l7 9h39v53h-72z" fill="#D9A441"/><rect x="-28" y="-60" width="54" height="40" fill="#fff"/><path d="M-20-50h36M-20-41h36M-20-32h24" stroke="#B9C2BB" stroke-width="3"/><path d="M-40-46h80l-6 42h-68z" fill="#F0C462"/></g></svg></figure><ol class="dl"><li><a href="#s41">1. 수임 계약서에 넣을 열 가지</a></li><li><a href="#s42">2. 사무소를 접을 때</a></li><li><a href="#s43">3. 세무서가 보는 것</a></li><li><a href="#s44">4. 이름을 빌려주거나 빌리지 않습니다</a></li></ol></section><section class="ch" id="c8"><h2 id="s40">8장 계약서 점검, 폐업, 세무조사</h2>
+<p>세금 문제의 대부분은 수임 계약서 한 장에서 막을 수 있습니다.</p>
+<h3 id="s41">1. 수임 계약서에 넣을 열 가지</h3>
+<ul>
+<li>맡은 일의 범위. 인허가 대리와 컨설팅을 나누어 적기</li>
+<li>보수 금액과 부가가치세 별도·포함</li>
+<li>착수금, 중도금, 성공보수를 받는 날 또는 조건</li>
+<li>"성공"의 뜻. 접수인지, 허가인지, 등록증이 나온 날인지</li>
+<li>불허가나 중도 해지 때 돌려주는 금액</li>
+<li>대신 내는 수수료와 세금의 목록, 정산 방법</li>
+<li>외부 전문가에게 맡기는 일과 그 비용을 누가 내는지</li>
+<li>발급할 증빙. 세금계산서인지 현금영수증인지</li>
+<li>의뢰인이 줄 자료와 그 기한</li>
+<li>계약서와 자료를 보관하는 기간</li>
+</ul>
+<h3 id="s42">2. 사무소를 접을 때</h3>
+<p>폐업신고를 하고, 폐업한 달의 다음 달 25일까지 부가가치세를 신고합니다. 행정사는 업무 폐업신고도 시·군·구청에 합니다. 진행하던 일이 남아 있다면 폐업 전에 한 일의 대가는 폐업일을 매출 날짜로 봅니다(부가가치세법 시행령 제29조제3항). 폐업한 뒤 허가가 나와 받을 성공보수가 있으면 폐업 전에 처리 방법을 정합니다.</p>
+<p>공제받은 컴퓨터, 가구가 남아 있으면 스스로에게 판 것으로 보아 부가가치세를 냅니다. 산 지 2년이 지난 것은 0원입니다.</p>
+<h3 id="s43">3. 세무서가 보는 것</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">물음</th><th class="nw">준비할 답</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>통장 입금이 신고보다 많다</td><td>대신 낸 돈의 영수증, 맡은 돈 장부</td>
+</tr>
+<tr class="even">
+<td>개인 의뢰인 매출이 거의 없다</td><td>현금영수증 발급 내역, 사건 목록</td>
+</tr>
+<tr class="odd">
+<td>관청 접수 건수에 비해 매출이 적다</td><td>건별 계약서, 무료 상담 기록</td>
+</tr>
+<tr class="even">
+<td>컨설팅 매출의 실체가 있나</td><td>보고서, 회의록, 메일</td>
+</tr>
+<tr class="odd">
+<td>외주비가 진짜인가</td><td>결과물, 원천징수 신고서</td>
+</tr>
+</tbody>
+</table></div>
+<p>관청에 낸 신청서에는 대리인의 이름이 남습니다. 접수한 사건 목록과 매출 장부를 해마다 맞추어 두면 빠뜨린 건을 먼저 찾을 수 있습니다.</p>
+<h3 id="s44">4. 이름을 빌려주거나 빌리지 않습니다</h3>
+<p>다른 회사 이름으로 세금계산서를 발급해 대금을 나누어 받으면, 발급한 회사와 받은 회사가 모두 가산세를 내고 형사처벌까지 받을 수 있습니다. 1장의 판결에서도 대가를 다른 두 회사를 거쳐 받은 것이 드러나 부가가치세와 종합소득세가 함께 매겨졌습니다. 세금이 무겁게 느껴지면 경비와 공제를 먼저 점검합니다.</p></section>
+<section class="div" id="vs45"><p class="dn">부록</p><h2 class="dt">자주 묻는 질문과 용어 풀이</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="관청과 도장, 가방" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgpermit9" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA6C9"/><stop offset="1" stop-color="#F6EBDD"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgpermit9)"/><circle cx="640" cy="80" r="112" fill="#C4993C" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#C4993C" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#2B3F57"/><g transform="translate(170 196) scale(1.3)"><path d="M-44-54l44-26 44 26z" fill="#E9E2D6"/><rect x="-40" y="-54" width="80" height="7" fill="#CFC6B4"/><path d="M-34-47h11v37h-11zM-13-47h10v37h-10zM3-47h10v37h-10zM23-47h11v37h-11z" fill="#F7F2E8"/><rect x="-44" y="-10" width="88" height="8" rx="2" fill="#CFC6B4"/><circle cx="0" cy="-64" r="5" fill="#C4993C"/></g><g transform="translate(400 196) scale(1.3)"><rect x="-32" y="-12" width="64" height="10" rx="3" fill="#7A3B2A"/><rect x="-26" y="-26" width="52" height="15" rx="4" fill="#A9533A"/><path d="M-9-26q3-16-3-26h24q-6 10-3 26z" fill="#C97B3A"/><circle cx="0" cy="-60" r="15" fill="#C97B3A"/><circle cx="-5" cy="-65" r="4" fill="#E6A866"/></g><g transform="translate(630 196) scale(1.3)"><path d="M-14-58v-9q0-5 5-5h18q5 0 5 5v9" fill="none" stroke="#5A3A26" stroke-width="5"/><rect x="-38" y="-58" width="76" height="54" rx="6" fill="#8A5A3B"/><path d="M-38-34h76" stroke="#5A3A26" stroke-width="4"/><rect x="-7" y="-40" width="14" height="13" rx="2" fill="#E8C46A"/></g></svg></figure><ol class="dl"><li><a href="#s46">1. 자주 묻는 질문</a></li><li><a href="#s47">2. 용어 풀이</a></li><li><a href="#s48">3. 상담 전에 챙길 서류</a></li></ol></section><section class="ch" id="c9"><h2 id="s45">부록 자주 묻는 질문과 용어 풀이</h2>
+<h3 id="s46">1. 자주 묻는 질문</h3>
+<p><strong>행정사 자격이 없는데 인허가 컨설팅으로 사업자등록을 해도 되나요?</strong> 경영컨설팅업 등록은 할 수 있습니다. 그러나 등록이 되었다고 허가 신청 대리나 행정 법령 자문을 해도 된다는 뜻은 아닙니다(1장 1절).</p>
+<p><strong>행정사도 간이과세가 안 되나요?</strong> 안 됩니다. 경영컨설팅업도 마찬가지입니다. 매출이 적어도 일반과세자로 시작합니다(2장 2절).</p>
+<p><strong>착수금만 받고 연말을 넘겼습니다. 올해 매출인가요?</strong> 계약서에 적은 착수금 날짜가 올해라면 소득세는 올해 수입입니다. 부가가치세는 증빙을 발급한 날을 봅니다(3장 1절·2절).</p>
+<p><strong>허가가 안 나면 착수금에 붙은 세금을 돌려받나요?</strong> 착수금을 의뢰인에게 돌려주고 증빙을 취소했다면 매출에서 뺍니다. 돌려주지 않았다면 그대로 매출입니다(3장 4절).</p>
+<p><strong>면허세를 대신 내고 받은 돈에도 부가가치세를 붙이나요?</strong> 의뢰인 이름으로 낸 금액을 그대로 받고 청구서에 나누어 적었다면 붙이지 않습니다(4장 1절).</p>
+<p><strong>개인 의뢰인이 현금영수증은 필요 없다고 합니다.</strong> 행정사업은 10만 원 이상이면 그래도 발급합니다. 국세청 지정번호로 발급하면 됩니다(5장 2절).</p>
+<p><strong>행정사와 컨설팅을 함께 하는데 창업감면을 받을 수 있나요?</strong> 컨설팅업 소득만 따로 볼 수 있습니다. 매출과 경비를 나누고 결과물을 남깁니다(7장 2절·3절).</p>
+<p><strong>정부지원사업 신청을 돕고 지원금의 10%를 받기로 했습니다.</strong> 받는 금액은 매출입니다. 그 전에 지원사업 공고가 수수료 약정을 금지하는지, 서류 작성이 행정사의 일은 아닌지부터 봅니다(1장 1절, 6장 4절).</p>
+<h3 id="s47">2. 용어 풀이</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">용어</th><th class="nw">뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">업무신고</td><td>행정사가 사무소를 열기 전에 시·군·구청에 하는 신고</td>
+</tr>
+<tr class="even">
+<td class="nw">공급시기</td><td>부가가치세에서 매출로 잡는 날짜</td>
+</tr>
+<tr class="odd">
+<td class="nw">수입시기</td><td>소득세에서 수입으로 잡는 날짜</td>
+</tr>
+<tr class="even">
+<td class="nw">성공보수</td><td>허가 같은 결과가 이루어졌을 때 받는 보수</td>
+</tr>
+<tr class="odd">
+<td class="nw">의무발행 업종</td><td>10만 원 이상 현금을 받으면 요청이 없어도 현금영수증을 발급하는 업종</td>
+</tr>
+<tr class="even">
+<td class="nw">원천징수</td><td>돈을 줄 때 세금을 미리 떼어 대신 내는 것</td>
+</tr>
+<tr class="odd">
+<td class="nw">구분경리</td><td>업종별로 매출과 경비를 나누어 적는 것</td>
+</tr>
+<tr class="even">
+<td class="nw">공급가액</td><td>부가가치세를 뺀 판매금액</td>
+</tr>
+<tr class="odd">
+<td class="nw">성실신고확인</td><td>수입이 큰 사업자가 세무사 등에게 장부를 확인받아 신고하는 제도</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="s48">3. 상담 전에 챙길 서류</h3>
+<ul>
+<li>사업자등록증, 행정사업무신고확인증, 임대차계약서</li>
+<li>수임 계약서와 건별 진행 상황표</li>
+<li>대신 낸 수수료와 세금의 영수증, 정산서</li>
+<li>세금계산서와 현금영수증 발급 내역</li>
+<li>외주 계약서와 원천징수 신고서</li>
+<li>컨설팅 보고서, 회의록</li>
+<li>사업용 계좌와 카드 내역, 차량 운행기록</li>
+<li>지원금 협약서와 입금 내역</li>
+</ul></section>
+</main>
+<p class="end">이 책은 2026년 12월 현재 법령을 기준으로 행정사업과 인허가 컨설팅업 세금을 쉽게 안내하려고 만든 자료입니다. 사업장마다 사정이 다르니 실제 신고 전에는 전문가와 상담하세요. 하나 더 세무회계 · 평일 09:00 – 18:00 · 전화 02-430-3251 · 팩스 02-6455-3271 · semusatax.vercel.app</p>
+</div>
+</body>
+</html>
