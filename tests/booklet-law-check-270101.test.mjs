@@ -157,3 +157,11 @@ test("약국 보강·건강기능식품 판매업(2027-01-01 운영자 「응」
   for (const k of ["clinic", "pharmacy"]) assert.ok(!html(k).includes("국민연금보험료의 80%"), k);
   for (const k of ["ecommerce", "retail"]) for (const w of ["건강기능식품일반판매업", "건강기능식품유통전문판매업", "해마다 받습니다", "5년 이하 징역"]) assert.ok(html(k).includes(w), `${k} ${w}`);
 });
+
+test("미용실 책자: 지방우대 권역 고시(행안부고시 2026-66)는 확정, 세법 시행령만 기다림", () => {
+  const b = html("beauty").replace(/<[^>]+>/g, "");
+  assert.doesNotMatch(b, /행정예고|고시가 확정된 뒤|고시 확정 전/);
+  assert.match(b, /2026년 11월 3일 시행한 고시\(행정안전부고시 제2026-66호\)/);
+  assert.match(b, /1권역 25%, 2권역 50%, 3권역 60%, 4권역 70%/); // 조특법 §6①2호가목(법률 2026.12.22)
+  assert.match(b, /과밀억제권역은 1권역에 들어도 청년이 아니면 감면이 없습니다/);
+});
