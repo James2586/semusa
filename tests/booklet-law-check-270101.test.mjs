@@ -90,3 +90,29 @@ test("정독 4차: 보유세 — 재산세 특례세율 2029년 연장·납부�
   for (const w of ["2029년 12월 31일까지 성립한 재산세에 적용", "226만 8천 원", "총급여가 8천만 원 이하", "2% 이상 5% 미만", "국토교통부장관에게 이의신청합니다"]) assert.ok(h.includes(w), w);
   assert.ok(html("corpcase").includes("아버지와 어머니는 한 사람으로 봅니다"));
 });
+
+test("정독 4차: 학교법인 감면 연장·전자기부금영수증, 숙박업 사업양도·간이과세, 법령 찾기 현행 판", () => {
+  const s = html("school"), l = html("lodging"), w = html("lawlookup");
+  for (const x of ["법률 제22178호", "다음 연도 1월 10일까지 발급", "하루 10만분의 22", "돈을 받고 빌려주는 부분은 재산세"]) assert.ok(s.includes(x), x);
+  assert.ok(!s.includes("공포 전") && !s.includes("같은 항 제1호·제7호"));
+  for (const x of ["업종을 바꾸거나 더해도 사업양도", "제109조제2항제9호·제10호", "기준경비율도 절반만", "본점이 수도권에 있으면", "신고가 등록으로 바뀝니다"]) assert.ok(l.includes(x), x);
+  assert.ok(!l.includes("그대로 이어 하는지") && !w.includes("21065"));
+});
+
+test("정독 4차: 상속 취득세 9개월·회사가 산 주식은 배당·차명주식 신고 의무자·연부연납 신청 시기", () => {
+  const h = html("heirhome"), i = html("inherit"), a = html("advance"), t = html("stocktrust"), s = html("succession");
+  for (const x of ["본회의가 남아", "개정안이 국회에 있음", "취득세는 지금 법으로 6개월", "2027년분은 아직 미정"]) assert.ok(!h.includes(x), x);
+  for (const x of ["2029년분까지 이어집니다", "2026년 7월 이후 사망분부터 9개월"]) assert.ok(h.includes(x), x);
+  assert.ok(i.includes("2026년 7월 이후에 돌아가신 경우부터 9개월") && i.includes("기한이 지난 뒤에도 신고하지 않으면"));
+  for (const x of ["제17조제2항제1호의2", "제341조의4", "2021.01.15."]) assert.ok(a.includes(x), x);
+  assert.ok(!html("resident").includes("거주자가 상속받음"));
+  for (const x of ["과세될 가능성을 높이는 사정", "실제 주인이 신고하고 내지만", "같은 조 제3항제1호"]) assert.ok(t.includes(x), x);
+  for (const x of ["시행령 제67조제1항", "8월 2일까지입니다", "제17조제2항제1호의2"]) assert.ok(s.includes(x), x);
+});
+
+test("정독 4차: 기한 후 신고 1주일 75%·이월과세 5년 경과·증여 제척기간, 가족법인 지점·증여 취득세·종부세 2027년", () => {
+  for (const k of ["gift", "inherit", "retail"]) assert.match(html(k), /1주일 안[^.]{0,20}75%/, k);
+  const g = html("gift"), f = html("family");
+  for (const x of ["2022년 12월 31일까지 받은 것은 5년", "빠뜨린 부분은 15년"]) assert.ok(g.includes(x), x);
+  for (const x of ["대도시에 지점을 두거나", "2절의 중과가 적용되어 6.5%", "아버지와 어머니는 한 사람으로", "법인의 세율이 3.5%로 오르고"]) assert.ok(f.includes(x), x);
+});
