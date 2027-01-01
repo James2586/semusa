@@ -142,3 +142,18 @@ test("정독 마무리: 차입금 자기주식(2017두63337)·생활숙박 55109
   assert.ok(html("lodging").includes("서면-2023-법인-4197"));
   assert.ok(html("school").includes("같은 호 마목5)"));
 });
+
+test("약국 보강·건강기능식품 판매업(2027-01-01 운영자 「응」)", () => {
+  const p = html("pharmacy");
+  for (const w of ["8. 외국인 손님과 면세판매장", "1회 100만 원 미만, 입국 후 합계 500만 원 이하", "1만 5천 원이 안 되는", "3개월 안에 나라 밖으로", "알리페이", "사업계획서에 적을 것", "12월 조제분은 그해 매출"]) assert.ok(p.includes(w), w);
+  // 공단 원천징수 예: 1,000만 원 중 약값 750만 원 → 공단 700만 원의 25%에서만 3.3%(소득세법 시행규칙 제88조)
+  const base = 7_000_000 * (1 - 7_500_000 / 10_000_000);
+  const tax = base * 0.03 + base * 0.003;
+  assert.equal(Math.round(tax), 57_750);
+  for (const n of [Math.round(tax), 7_000_000 - Math.round(tax)]) assert.ok(p.includes(`${n.toLocaleString("en-US")}원`), String(n));
+  // 온라인 판매까지 영업신고가 면제된다고 쓰지 않는다(건강기능식품법 제6조제2항 단서는 「약국에서 판매하는 경우」)
+  assert.ok(!p.includes("약국은 건강기능식품판매업 영업신고를 따로 하지 않아도 됨"));
+  assert.ok(p.includes("영업신고 면제는 약국에서 직접 팔 때만"));
+  for (const k of ["clinic", "pharmacy"]) assert.ok(!html(k).includes("국민연금보험료의 80%"), k);
+  for (const k of ["ecommerce", "retail"]) for (const w of ["건강기능식품일반판매업", "건강기능식품유통전문판매업", "해마다 받습니다", "5년 이하 징역"]) assert.ok(html(k).includes(w), `${k} ${w}`);
+});
