@@ -30,3 +30,19 @@ test("피부과 면세 회신·간이과세 제외·정육점 기준경비율", 
   assert.ok(html("butcher").includes("절반인 1.9%만"));
   assert.ok(html("restaurant").includes("유흥주점업(단란주점 포함)은 의무발행업종"));
 });
+
+test("정독 2차 8권: 자기주식 의제배당·현금영수증 의무발행·포괄양수도·간이과세 배제", () => {
+  for (const k of ["corp", "ecommerce", "kidscafe", "liquor", "retail", "unmanned", "usedcar", "youtuber"]) {
+    const h = html(k);
+    assert.ok(!h.includes("1년 미만 계약인 사람"), k);
+    assert.ok(!h.includes("3년 이하 징역 또는 3천만 원"), k);
+  }
+  assert.ok(html("corp").includes("소각 목적이든 아니든"));
+  assert.ok(html("corp").includes("상법 제341조의4"));
+  assert.ok(!html("unmanned").includes("편의점과 셀프빨래방, 스터디카페는"));
+  assert.ok(!html("retail").includes("업종을 바꾸면 포괄양수도가 아니라"));
+  assert.ok(html("youtuber").includes("전자상거래 소매업은 의무발행업종"));
+  for (const k of ["kidscafe", "unmanned"]) assert.ok(html(k).includes("국세청 고시 제2026-19호 별표 3"), k);
+  assert.ok(!html("liquor").includes("사업자등록보다 면허가 먼저"));
+  assert.ok(html("usedcar").includes("수입금액과 관계없이 사업을 시작한 날부터 60일"));
+});
