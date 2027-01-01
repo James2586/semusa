@@ -53,6 +53,14 @@
         "scope": "/home/user/jongbuse_1/README.md \"2026년분 … 주택분 종합부동산세 + 농어촌특별세 … 주택별 재산세·공제할 재산세 … 1세대1주택자와 세율용 주택 수 자동 판정·부부 공동명의 1주택자 특례 비교·세부담 상한·분납\", \"공시가격 불러오기·저장·카톡 링크는 tax-search에만\"; shared/jongbuTaxCalc.js JONGBU_NOT_COVERED(토지분·다른 해·합산배제 판정·가산세·조례 세율). 숫자 확인: jong26 §8① \"1세대 1주택자 …: 12억원\" \"제1호 및 제2호에 해당하지 아니하는 자: 9억원\"; §9 \"연령별 공제율\". 과세기준일 6월 1일은 대조 파일에 원문이 없어 본문에서 뺐다. 계산 파일 cmp 동일."
       }
     },
+    "unlisted-stock": {
+      "confidence": "high",
+      "sources": {
+        "deadline": "tax-search tests/fixtures/gift-tax-law.json — §68① \"증여받은 날이 속하는 달의 말일부터 3개월 이내에\" · inherit-tax-law.json §70① \"각 신고기한까지 … 납부하여야 한다\"",
+        "scope": "tax-search docs/plans/2027-01-01-consult-stock-val.md(상증법 §60·§63, 상증령 §53·§54·§55·§56·§59, 상증칙 §17, 소득령 §158 원문 대조), shared/consultStockVal.js STOCK_NOTICE·stockWarnLines·STOCK_SPECIAL_TEXT. 계산은 tax-search src/lib/stockVal.js. 숫자 확인: 80%·20%·3년 — 상증령 §54①단서·상증법 §63③·상증령 §56①.",
+        "open": "택스 서치 쪽은 보안 헤더(X-Frame-Options SAMEORIGIN) 때문에 iframe으로 열 수 없어 새 창으로 연다(calculators.json open: window)."
+      }
+    },
     "corp-gift": {
       "confidence": "medium",
       "sources": {

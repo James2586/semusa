@@ -1,5 +1,5 @@
 {
-  "facts": ["저서 33권", "이코노미조선 칼럼", "모의 계산기 13종"],
+  "facts": ["저서 33권", "이코노미조선 칼럼", "모의 계산기 14종"],
   "situations": [
     { "text": "부모님께 재산을 물려받을 예정이에요", "service": "inheritance-gift" },
     { "text": "자녀에게 재산을 주고 싶어요", "service": "inheritance-gift" },

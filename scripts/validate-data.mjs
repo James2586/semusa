@@ -48,6 +48,7 @@ export function checkCalculators(text) {
     for (const k of ["covers", "notCovered", "prepare"]) {
       if (c[k] !== undefined && !(Array.isArray(c[k]) && c[k].every((t) => typeof t === "string" && t.trim()))) errors.push(`${at}: ${k}는 글 목록(["…", "…"])이어야 합니다.`);
     }
+    if (c.open !== undefined && c.open !== "window") errors.push(`${at}: open은 "window"(새 창으로만 열기)만 씁니다.`);
     if (c.deadline !== undefined && c.deadline !== null && !(c.deadline.text && c.deadline.law)) errors.push(`${at}: deadline에는 text와 law(근거 조문)가 둘 다 있어야 합니다.`);
   });
   if (!seen.size) errors.push("calculators.json: calculators가 비었습니다.");

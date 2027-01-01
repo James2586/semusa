@@ -17,8 +17,8 @@ function htmlFiles(dir) {
   });
 }
 
-test("페이지 54개(색인 50 + 공지·개인정보·오프라인 + 404) — 강의 자료 목록 1 + 강의 7편(2026-12-30 클로드 웹과 앱·상담일지 프로그램) + 책 실습 파일 1(2026-12-31)", { skip: !has }, () => {
-  assert.equal(htmlFiles(DIST).length, 54);
+test("페이지 55개(색인 51 + 공지·개인정보·오프라인 + 404) — 강의 자료 목록 1 + 강의 7편(2026-12-30 클로드 웹과 앱·상담일지 프로그램) + 책 실습 파일 1(2026-12-31) + 비상장주식 모의 평가 안내 1(2027-01-01)", { skip: !has }, () => {
+  assert.equal(htmlFiles(DIST).length, 55);
 });
 
 test("모든 페이지: lang=ko, 제목, 설명, canonical, h1 하나, 본문 건너뛰기", { skip: !has }, () => {
@@ -46,7 +46,7 @@ test("공지·개인정보·404는 noindex이고 sitemap에 없다", { skip: !ha
     assert.match(readFileSync(join(DIST, p), "utf8"), /<meta name="robots" content="noindex"/, p);
   }
   const sm = readFileSync(join(DIST, "sitemap-0.xml"), "utf8");
-  assert.equal((sm.match(/<loc>/g) || []).length, 50);
+  assert.equal((sm.match(/<loc>/g) || []).length, 51);
   assert.ok(!/notice|privacy|404/.test(sm));
 });
 
@@ -91,13 +91,18 @@ test("서비스 페이지 기한 계산: calcEvents가 있는 서비스만, 그 
   }
 });
 
-test("계산기 13페이지: 계산 화면(iframe·제목), 새 창 링크, 참고용 문구, 상담 버튼", { skip: !has }, () => {
+test("계산기 쪽: 계산 화면(iframe·제목 — 새 창으로만 여는 것은 iframe 없이 단추), 새 창 링크, 참고용 문구, 상담 버튼", { skip: !has }, () => {
   const calcs = JSON.parse(readFileSync(new URL("../src/data/calculators.json", import.meta.url), "utf8")).calculators;
   for (const c of calcs) {
     const h = readFileSync(join(DIST, "calculators", `${c.slug}.html`), "utf8");
+    if (c.open === "window") {
+      assert.doesNotMatch(h, /<iframe/, c.slug);
+      assert.ok(h.includes(`href="${c.url.replace(/&/g, "&#38;")}" target="_blank" rel="noopener"`) || h.includes(`href="${c.url.replace(/&/g, "&amp;")}" target="_blank" rel="noopener"`) || h.includes(`href="${c.url}" target="_blank" rel="noopener"`), c.slug);
+    } else {
     assert.match(h, new RegExp(`<iframe[^>]*src="${c.url.replace(/[.*+?^${}()|[\]\\/]/g, "\\$&")}"`), c.slug);
     assert.match(h, /<iframe[^>]*title="[^"]+"/, c.slug);
     assert.match(h, /새 창에서 열기/, c.slug);
+    }
     assert.match(h, /결과는 참고용입니다/, c.slug);
     assert.match(h, /이 결과로 상담하기/, c.slug);
     if (c.deadline) assert.ok(h.includes(c.deadline.law), `${c.slug}: 근거 조문`);
@@ -1040,4 +1045,12 @@ test("미용실·네일 책자(2026-12-22 운영자 「미용실·네일로 시�
   const col = readFileSync(join(DIST, "columns.html"), "utf8");
   assert.ok(col.includes('href="/booklet/beauty"'));
   assert.ok(col.indexOf('href="/booklet/resident"') < col.indexOf('href="/booklet/beauty"'));
+});
+
+test("비상장주식 모의 평가(2027-01-01 운영자 「여기에도 추가해」): 첫 화면 한 줄·법인 서비스·상황 길잡이에서 안내 쪽으로, 안내 쪽은 새 창으로만", { skip: !has }, () => {
+  for (const p of ["index.html", "calculators.html", "services/corporate.html", "guide.html", "topics/corporate.html"]) assert.ok(readFileSync(join(DIST, p), "utf8").includes('href="/calculators/unlisted-stock"'), p);
+  assert.match(readFileSync(join(DIST, "index.html"), "utf8"), /class="hero-ask"[^>]*>[\s\S]{0,120}우리 회사 주식, 얼마일까요\?/);
+  const h = readFileSync(join(DIST, "calculators/unlisted-stock.html"), "utf8");
+  assert.match(h, /모의 평가 시작하기/); assert.match(h, /consult=1(&|&amp;|&#38;)calc=stockVal/); assert.doesNotMatch(h, /계산 화면은 안에서 위아래로/);
+  assert.ok(!readFileSync(new URL("../vercel.json", import.meta.url), "utf8").match(/frame-src[^;]*tax-search-rho/), "틀로 열지 않으므로 frame-src에 넣지 않음");
 });
