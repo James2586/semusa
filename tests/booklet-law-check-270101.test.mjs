@@ -134,3 +134,11 @@ test("정독 4차: 취득세 2026-12-31 공포 개정·중개업·임대·재건
   for (const x of ["지방세법 제7조제16항", "부칙 제14조제2항", "9월 16일부터 9월 30일까지"]) assert.ok(e.includes(x), x);
   assert.ok(!e.includes("지방세법 제7조제8항"));
 });
+
+test("정독 마무리: 차입금 자기주식(2017두63337)·생활숙박 55109·사립학교 병원 기부금", () => {
+  const a = html("advance");
+  assert.ok(!a.includes("빌린 돈으로 대금을 냈다면 무효"));
+  assert.ok(a.includes("빌린 돈으로 대금을 냈다는 이유만으로 무효가 되지는 않습니다"));
+  assert.ok(html("lodging").includes("서면-2023-법인-4197"));
+  assert.ok(html("school").includes("같은 호 마목5)"));
+});
