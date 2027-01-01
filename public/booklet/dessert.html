@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>디저트카페 사장님을 위한 디저트카페 세무 길잡이 | 하나 더 세무회계 사무소</title>
+<meta name="description" content="디저트카페와 베이커리 사장님께 나눠 드리는 세무 안내 책자. 제과점업과 커피전문점 고르기, 창업감면, 밀가루와 버터의 부가가치세, 오븐 환급과 간이과세 비교, 예약 케이크와 세트 메뉴, 택배와 단체 주문, 주말 아르바이트, 폐업과 세무조사까지.">
+<link rel="canonical" href="https://semusatax.vercel.app/booklet/dessert">
+<meta property="og:type" content="article">
+<meta property="og:title" content="디저트카페 사장님을 위한 디저트카페 세무 길잡이">
+<meta property="og:description" content="디저트카페와 베이커리 사장님께 나눠 드리는 세무 안내 책자. 제과점업과 커피전문점 고르기, 창업감면, 밀가루와 버터의 부가가치세, 오븐 환급과 간이과세 비교, 예약 케이크와 세트 메뉴, 택배와 단체 주문, 주말 아르바이트, 폐업과 세무조사까지.">
+<meta property="og:url" content="https://semusatax.vercel.app/booklet/dessert">
+<meta property="og:image" content="https://semusatax.vercel.app/og.png">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="/favicon-32.png" type="image/png">
+
+<style>
+:root{color-scheme:light dark;--moss:#1E3A2A;--moss2:#2C5040;--gold:#C4993C;--goldhi:#E8C46A;--gs:light-dark(#F5EDD4,#2a2617);--bg:light-dark(#ffffff,#0f1712);--ink:light-dark(#151915,#E9ECE6);--muted:light-dark(#545D56,#A9B2AB);--line:light-dark(rgba(21,25,21,.14),rgba(233,236,230,.16));--zebra:light-dark(#F2F3EE,#17211b);--hd:light-dark(#1E3A2A,#9FD0B2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
+img,svg{max-width:100%}
+.scroll{overflow-x:auto;margin:14px 0}
+/* cover */
+.cover{background:var(--moss);color:#F2F3EE}
+.cover .art{display:block;width:100%;height:auto}
+.cv{padding:28px max(5vw,16px) 36px;max-width:1240px;margin:0 auto}
+.cv .yr{color:var(--goldhi);font-weight:700;font-size:15px;margin:0}
+.cv h1{font-family:"Noto Serif KR",serif;font-weight:900;font-size:clamp(34px,6.4vw,52px);line-height:1.12;margin:10px 0 12px;letter-spacing:-.02em}
+.cv .sub{font-size:18px;margin:0 0 22px;color:#DCE3DC}
+.cv ol{list-style:none;padding:0;margin:0 0 26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px 18px;border-top:1px solid rgba(232,196,106,.45);padding-top:14px}
+.cv ol li{font-size:14.5px;color:#DCE3DC}.cv ol b{color:var(--goldhi);font-weight:700;margin-right:6px}
+.who{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:flex-end;border-top:1px solid rgba(242,243,238,.25);padding-top:16px}
+.who .au{font-family:"Noto Serif KR",serif;font-weight:700;font-size:22px}
+.who .au small{display:block;font-family:"Noto Sans KR",sans-serif;font-weight:400;font-size:13.5px;color:#C8D1C9;margin-top:2px}
+.logo{font-family:"Noto Serif KR",serif;font-weight:900;font-size:22px;white-space:nowrap}
+.logo i{font-style:normal;color:var(--goldhi);font-weight:400}
+.logo span{font-family:"Noto Sans KR",sans-serif;font-weight:500;font-size:14px;color:#C8D1C9;border-left:1px solid rgba(242,243,238,.35);padding-left:9px;margin-left:8px}
+.ofc{font-size:13.5px;color:#C8D1C9;line-height:1.6;margin-top:6px}
+.note{font-size:13px;color:#AEBBB1;margin:18px 0 0}
+/* toc and body */
+.wrap{max-width:820px;margin:0 auto;padding:0 max(5vw,16px) 64px}
+.toc{background:#E8EBE3;border-radius:16px;padding:26px clamp(14px,3vw,30px) 30px;margin:40px 0}.toc .th h2{font-family:'Noto Serif KR',serif;font-weight:900;color:#1E3A2A;font-size:34px;margin:0}.toc .th p{margin:2px 0 18px;color:#545D56;font-size:15px}.card{background:#fff;border-radius:14px;padding:20px clamp(14px,3vw,26px);columns:2 300px;column-gap:34px;color:#151915}.blk{break-inside:avoid;margin:0 0 16px}.bh{display:flex;align-items:center;gap:10px;text-decoration:none;color:#1E3A2A;border-bottom:2px solid #1E3A2A;padding-bottom:5px;margin-bottom:5px}.bd{flex:none;min-width:30px;height:30px;padding:0 6px;border-radius:8px;background:#1E3A2A;color:#E8C46A;font:700 15px/30px 'Noto Serif KR',serif;text-align:center}.bd.sm{background:#C4993C;color:#fff}.bt{flex:1;font-weight:700;font-size:17px}.bh b{color:#C4993C;font-weight:700;min-width:1.4em;text-align:right}.th{position:relative}.tart{position:absolute;right:0;top:-6px;width:150px;height:auto}.blk ul{list-style:none;margin:0;padding:0}.blk li a{display:flex;align-items:flex-end;gap:6px;text-decoration:none;color:#151915;font-size:14.5px;padding:2px 0}.blk li a i{flex:1;height:0;border-bottom:1px dotted #9aa39c;margin-bottom:.5em}.blk li a b{font-weight:500;color:#545D56;min-width:1.4em;text-align:right}
+.ch h2{font-family:"Noto Serif KR",serif;font-weight:900;color:var(--hd);font-size:clamp(28px,4.5vw,38px);line-height:1.2;margin:64px 0 18px;padding-bottom:12px;border-bottom:3px solid var(--gold)}
+.ch h3{color:var(--hd);font-size:21px;margin:34px 0 10px;line-height:1.4}
+.ch h4{font-size:17px;margin:24px 0 6px;line-height:1.45}
+.ch p{margin:0 0 12px}
+.ch ul,.ch ol{padding-left:1.3em;margin:0 0 12px}
+.ch li{margin:3px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.55}
+th{background:var(--moss);color:#F2F3EE;font-weight:700;text-align:left;padding:7px 10px;vertical-align:bottom}
+td{padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even) td{background:var(--zebra)}
+blockquote{margin:14px 0;padding:10px 16px;background:var(--gs);border-left:4px solid var(--gold)}
+figure{margin:0}.banner{margin:0 0 20px}.banner svg{display:block;width:100%;height:auto;border-radius:14px}.dia{margin:18px 0 20px;background:#F7F8F4;border-radius:12px;padding:12px 12px 10px}.dia svg{display:block;width:100%;height:auto}.dia figcaption{font-size:13.5px;color:#545D56;margin-top:6px;line-height:1.5}
+.div{background:#1E3A2A;color:#F2F3EE;border-radius:16px;padding:28px clamp(18px,4vw,40px) 24px;margin:72px 0 28px}.div .dn{font-family:'Noto Serif KR',serif;font-weight:900;color:#E8C46A;font-size:clamp(40px,8vw,64px);line-height:1;margin:0}.div .dt{font-family:'Noto Serif KR',serif;font-weight:900;font-size:clamp(28px,5vw,42px);line-height:1.15;margin:6px 0 20px;color:#F2F3EE;border:0;padding:0}.div .banner{margin:0 0 18px}.dl{list-style:none;padding:0;margin:0;columns:2 220px;column-gap:28px}.dl li{break-inside:avoid;padding:6px 0;border-bottom:1px solid rgba(232,196,106,.3)}.dl a{color:#F2F3EE;text-decoration:none;font-size:15.5px}
+.end{border-top:1px solid var(--line);margin-top:56px;padding-top:18px;color:var(--muted);font-size:14px}
+@media (min-width:900px){.cover{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:stretch}.cover .art{height:100%;object-fit:cover}.cv{padding:48px 48px 40px}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 7px}.toc .th p{margin-top:18px}}@media screen and (min-width:601px){.toc .th p{padding-right:166px}}
+@page{size:A4;margin:15mm 15mm 16mm;@bottom-center{content:counter(page);font:9pt "Noto Sans KR";color:#545D56}@top-right{content:"디저트카페 사장님을 위한 디저트카페 세무 길잡이";font:8pt "Noto Sans KR";color:#8A938C}}
+@page tocp{margin:0;@bottom-center{content:none}@top-right{content:none}}
+@page divider{margin:0;@bottom-center{content:none}@top-right{content:none}}
+@page:first{margin:0;@bottom-center{content:none}@top-right{content:none}}
+@media print{
+  :root{color-scheme:light}
+  body{font-size:9.8pt;line-height:1.62;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .cover{display:block;position:relative;height:297mm;break-after:page;overflow:hidden}
+  .cover .art{flex:none;height:136.5mm;width:210mm}
+  .cv{display:block;padding:11mm 16mm 0;max-width:none;margin:0}.who{position:absolute;left:16mm;right:16mm;bottom:11mm}
+  .cv h1{font-size:38pt}.cv .sub{font-size:13pt}.cv ol{display:block;column-count:2;column-gap:10mm;margin-bottom:0}.cv ol li{margin:0 0 1.2mm}.cv ol li{font-size:10pt}
+  .wrap{max-width:none;padding:0}
+  .toc{page:tocp;break-after:page;height:297mm;margin:0;border-radius:0;padding:16mm 15mm 12mm}.toc .th h2{font-size:28pt}.tart{width:52mm;top:-4mm}.toc .th p{font-size:10pt;margin:1mm 0 6mm}.card{padding:7mm 7mm 3mm;column-gap:9mm;columns:2}.blk{margin:0 0 4.2mm}.bh{padding-bottom:1.2mm;margin-bottom:1.2mm}.bd{min-width:7mm;height:7mm;font-size:10pt;line-height:7mm;border-radius:2mm}.bt{font-size:11pt}.bh b{font-size:10pt}.blk li a{font-size:8.6pt;padding:.35mm 0}
+  .toc .t2 a{font-size:11pt;margin-top:5px}.toc .t3 a{font-size:9.6pt;padding:1px 0 1px 1.4em}.toc a b{font-size:9.6pt}
+  .ch h2{margin:0 0 7mm;font-size:24pt}
+  #c0 h2#s2{break-before:avoid;margin-top:9mm}
+  .ch h3{font-size:13.5pt;margin:7mm 0 2.5mm;break-after:avoid}
+  .ch h4{font-size:11pt;margin:4.5mm 0 1.5mm;break-after:avoid}
+  .scroll{overflow:visible}
+  table{font-size:8.8pt}th{padding:4px 7px}td{padding:3.5px 7px}tr,blockquote{break-inside:avoid}
+  p{orphans:2;widows:2}
+  .end{font-size:9pt}
+  .div{page:divider;height:297mm;margin:0;border-radius:0;padding:34mm 18mm 20mm;break-before:page;break-after:page}.div .dn{font-size:66pt}.div .dt{font-size:34pt;margin:3mm 0 12mm}.div .banner svg{width:174mm;height:auto;border-radius:6mm}.div .banner{margin:0 0 12mm}.dl{columns:1}.dl li{padding:2.6mm 0}.dl a{font-size:12pt}
+  .ch h2{break-before:avoid}.dia{break-inside:avoid;margin:4mm 0;padding:3mm}.dia figcaption{font-size:8.4pt}
+}
+
+.gift{border:1px solid var(--line);border-radius:16px;margin:40px 0 0;padding:36px clamp(18px,5vw,56px) 40px;text-align:center;background:var(--bg)}
+.gift svg{display:block;width:150px;height:auto;margin:0 auto 18px}
+.gift .gt{font-family:"Noto Serif KR",serif;font-weight:700;font-size:clamp(22px,3.6vw,30px);color:var(--hd);margin:0 0 6px;line-height:1.6}
+.gift .gt u{display:inline-block;min-width:7em;text-decoration:none;border-bottom:1.5px solid var(--gold);margin:0 .3em}
+.gift .gm{color:var(--muted);font-size:15.5px;max-width:30em;margin:14px auto 30px;line-height:1.8}
+.gift dl{display:grid;grid-template-columns:auto minmax(9em,15em);gap:14px 14px;justify-content:center;align-items:end;margin:0;font-size:15px;color:var(--muted)}
+.gift dt{text-align:right}.gift dd{margin:0;border-bottom:1px solid var(--line);height:1.6em}
+.gift .gfrom{margin:34px 0 0;font-size:13.5px;color:var(--muted)}
+@page giftp{margin:0;@bottom-center{content:none}@top-right{content:none}}
+@media print{.gift{page:giftp;break-after:page;height:297mm;margin:0;border:0;border-radius:0;padding:62mm 26mm 20mm;background:#fff}.gift svg{width:46mm;margin-bottom:12mm}.gift .gt{font-size:22pt}.gift .gm{font-size:11pt;margin:9mm auto 22mm}.gift dl{font-size:11pt;gap:9mm 6mm;grid-template-columns:auto 70mm}.gift .gfrom{position:absolute;left:0;right:0;bottom:18mm;font-size:9pt}}
+@media print{.toc{padding:13mm 14mm 8mm}.toc .th p{margin:1mm 0 4mm}.card{padding:5mm 6mm 1mm;column-gap:8mm}.blk{margin:0 0 2.6mm}.bh{padding-bottom:.8mm;margin-bottom:.8mm}.bt{font-size:10.4pt}.bd{min-width:6.2mm;height:6.2mm;line-height:6.2mm;font-size:9pt}.blk li a{font-size:8.3pt;padding:0;line-height:1.5}.blk li a b{font-size:8.3pt}}
+</style>
+<style id="pg-style">.pg-note,.pg-toast{display:none}.pg-toast{display:block;position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:99;max-width:calc(100% - 32px);background:#1E3A2A;color:#fff;padding:12px 18px;border-radius:10px;font-size:15px;line-height:1.5;box-shadow:0 4px 16px rgba(0,0,0,.25)}@media print{html:not(.pg-ok) body>*{display:none!important}html:not(.pg-ok) body>.pg-note{display:block!important;padding:90mm 16mm 0;text-align:center;color:#1E3A2A;background:#fff}.pg-note .pg-t{font-size:24pt;font-weight:700;margin:0 0 8mm}.pg-note p{font-size:12pt;margin:0 0 4mm}.pg-toast{display:none!important}}</style><script src="/booklet/print-guard.js" defer></script>
+</head>
+<body>
+<div class="pg-note" aria-hidden="true"><p class="pg-t">인쇄할 수 없는 자료입니다</p><p>이 책자는 홈페이지 화면에서만 읽을 수 있습니다.</p><p>https://semusatax.vercel.app/booklet/dessert</p><p>하나 더 세무회계</p></div>
+<header class="cover"><svg class="art" viewBox="0 0 800 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="오븐과 딸기 케이크, 커피가 있는 디저트카페 그림"><defs><linearGradient id="lgdessertsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3A9B5"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient></defs><rect width="800" height="520" fill="url(#lgdessertsky)"/><circle cx="655" cy="95" r="46" fill="#F7C548" opacity=".9"/><g fill="#fff" opacity=".5"><ellipse cx="180" cy="80" rx="62" ry="15"/><ellipse cx="215" cy="66" rx="36" ry="15"/><ellipse cx="470" cy="116" rx="52" ry="12"/></g><rect y="430" width="800" height="90" fill="#6B3F2E"/><rect y="430" width="800" height="8" fill="#A9633A"/><g transform="translate(165 430) scale(2.5)"><rect x="-38" y="-74" width="76" height="72" rx="6" fill="#5B6770"/><rect x="-38" y="-74" width="76" height="16" rx="6" fill="#7B8A94"/><circle cx="-26" cy="-66" r="3.5" fill="#F7C548"/><circle cx="-14" cy="-66" r="3.5" fill="#EFEFEF"/><rect x="6" y="-69" width="24" height="6" rx="2" fill="#2F3A41"/><rect x="-30" y="-52" width="60" height="40" rx="4" fill="#2F3A41"/><rect x="-26" y="-48" width="52" height="32" rx="3" fill="#F2A65A" opacity=".55"/><path d="M-20-20q0-12 10-12t10 12zM2-20q0-12 9-12t9 12z" fill="#C97B3A"/><rect x="-28" y="-20" width="56" height="3" fill="#B9C2C8"/><rect x="-24" y="-8" width="48" height="4" rx="2" fill="#B9C2C8"/></g><g transform="translate(400 430) scale(3)"><ellipse cx="0" cy="-3" rx="42" ry="6" fill="#E9E2D6"/><rect x="-32" y="-30" width="64" height="26" rx="4" fill="#F3D9B1"/><rect x="-32" y="-20" width="64" height="6" fill="#FFF7EC"/><path d="M-32-30v-8q0-6 6-6h52q6 0 6 6v8q-5 9-10 0-5 9-11 0-5 9-11 0-5 9-11 0-5 9-10 0-5 9-11 0z" fill="#F7A8B8"/><path d="M-20-44q0-9 7-9t7 9zM6-44q0-9 7-9t7 9z" fill="#FFF7EC"/><circle cx="-13" cy="-55" r="5" fill="#D9364A"/><circle cx="13" cy="-55" r="5" fill="#D9364A"/><rect x="-1.5" y="-66" width="3" height="22" fill="#7FB3C8"/><path d="M0-76q6 7 0 11q-6-4 0-11z" fill="#F7C548"/></g><g transform="translate(632 430) scale(2.4)"><path d="M-24-52h42l-4 50h-34z" fill="#fff"/><rect x="-27" y="-60" width="48" height="9" rx="3" fill="#8A5A3B"/><path d="M-22-38h38l-1.4 18h-35z" fill="#C97B3A"/><path d="M-10-68q-5-6 0-12M4-68q-5-6 0-12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g></svg><div class="cv">
+<p class="yr">2026년 귀속 · 2027년 신고 기준</p>
+<h1>디저트카페 사장님을 위한<br>디저트카페 세무 길잡이</h1>
+<p class="sub">제과점업과 커피전문점 고르기, 빵만 받는 창업감면, 밀가루와 버터의 세금 차이, 오븐 환급과 간이과세 비교, 예약 케이크와 세트 메뉴, 택배와 단체 주문, 주말 아르바이트까지</p>
+<ol><li><b>1장</b>업종 정하기: 만들어 파는가, 사다 파는가</li><li><b>2장</b>창업감면: 빵은 되고 커피는 안 됩니다</li><li><b>3장</b>재료의 부가가치세: 밀가루와 버터는 다릅니다</li><li><b>4장</b>오븐과 인테리어: 일반과세와 간이과세</li><li><b>5장</b>매출과 기록: 메뉴를 나누어 적습니다</li><li><b>6장</b>택배, 단체 주문, 베이킹 클래스</li><li><b>7장</b>제빵사와 주말 아르바이트</li><li><b>8장</b>종합소득세, 문 닫을 때, 세무조사</li><li><b>부록</b>자주 묻는 질문과 용어 풀이</li></ol>
+<div class="who"><div class="au">성광호 세무전문가<small>「알면 돈 버는 음식점 세금의 정석」 저자 · 이코노미조선 칼럼니스트</small></div>
+<div><div class="logo">하나 더<i>+</i><span>세무회계</span></div>
+<div class="ofc">서울시 송파구 법원로 128, 3층 에이동 319호<br>전화 02-430-3251 · rotasun@naver.com</div></div></div>
+</div></header>
+<div class="wrap">
+<section class="gift" aria-label="선물하는 쪽"><svg viewBox="0 0 200 170" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="100" cy="160" rx="78" ry="7" fill="#1E3A2A" opacity=".12"/><rect x="36" y="70" width="128" height="88" rx="8" fill="#1E3A2A"/><rect x="28" y="52" width="144" height="28" rx="7" fill="#2C5040"/><rect x="90" y="52" width="20" height="106" fill="#C4993C"/><path d="M100 52c-10-26-42-34-46-14-3 15 24 16 46 14z" fill="#E8C46A" stroke="#9C7426" stroke-width="2"/><path d="M100 52c10-26 42-34 46-14 3 15-24 16-46 14z" fill="#E8C46A" stroke="#9C7426" stroke-width="2"/><circle cx="100" cy="50" r="8" fill="#C4993C" stroke="#9C7426" stroke-width="2"/><g transform="translate(64 150) scale(0.42)"><ellipse cx="0" cy="-3" rx="42" ry="6" fill="#E9E2D6"/><rect x="-32" y="-30" width="64" height="26" rx="4" fill="#F3D9B1"/><rect x="-32" y="-20" width="64" height="6" fill="#FFF7EC"/><path d="M-32-30v-8q0-6 6-6h52q6 0 6 6v8q-5 9-10 0-5 9-11 0-5 9-11 0-5 9-11 0-5 9-10 0-5 9-11 0z" fill="#F7A8B8"/><path d="M-20-44q0-9 7-9t7 9zM6-44q0-9 7-9t7 9z" fill="#FFF7EC"/><circle cx="-13" cy="-55" r="5" fill="#D9364A"/><circle cx="13" cy="-55" r="5" fill="#D9364A"/><rect x="-1.5" y="-66" width="3" height="22" fill="#7FB3C8"/><path d="M0-76q6 7 0 11q-6-4 0-11z" fill="#F7C548"/></g></svg>
+<p class="gt">소중한<u>&nbsp;</u>사장님께<br>이 책을 드립니다</p>
+<p class="gm">새벽부터 반죽하고 늦은 밤까지 진열장을 닦는 사장님 덕분에 누군가의 하루가 달콤해집니다. 맛있는 디저트에만 마음을 쓰실 수 있도록, 세금은 이 책과 저희가 사장님 곁에서 함께하겠습니다.</p>
+<dl><dt>드리는 사람</dt><dd></dd><dt>드린 날</dt><dd></dd></dl>
+<p class="gfrom">하나 더 세무회계 · 성광호 세무전문가</p>
+</section>
+<nav class="toc" aria-label="차례"><div class="th"><svg class="tart" viewBox="0 0 220 120" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><ellipse cx="110" cy="112" rx="96" ry="6" fill="#1E3A2A" opacity=".15"/><g transform="translate(62 108) scale(0.95)"><rect x="-38" y="-74" width="76" height="72" rx="6" fill="#5B6770"/><rect x="-38" y="-74" width="76" height="16" rx="6" fill="#7B8A94"/><circle cx="-26" cy="-66" r="3.5" fill="#F7C548"/><circle cx="-14" cy="-66" r="3.5" fill="#EFEFEF"/><rect x="6" y="-69" width="24" height="6" rx="2" fill="#2F3A41"/><rect x="-30" y="-52" width="60" height="40" rx="4" fill="#2F3A41"/><rect x="-26" y="-48" width="52" height="32" rx="3" fill="#F2A65A" opacity=".55"/><path d="M-20-20q0-12 10-12t10 12zM2-20q0-12 9-12t9 12z" fill="#C97B3A"/><rect x="-28" y="-20" width="56" height="3" fill="#B9C2C8"/><rect x="-24" y="-8" width="48" height="4" rx="2" fill="#B9C2C8"/></g><g transform="translate(156 108) scale(0.95)"><ellipse cx="0" cy="-3" rx="42" ry="6" fill="#E9E2D6"/><rect x="-32" y="-30" width="64" height="26" rx="4" fill="#F3D9B1"/><rect x="-32" y="-20" width="64" height="6" fill="#FFF7EC"/><path d="M-32-30v-8q0-6 6-6h52q6 0 6 6v8q-5 9-10 0-5 9-11 0-5 9-11 0-5 9-11 0-5 9-10 0-5 9-11 0z" fill="#F7A8B8"/><path d="M-20-44q0-9 7-9t7 9zM6-44q0-9 7-9t7 9z" fill="#FFF7EC"/><circle cx="-13" cy="-55" r="5" fill="#D9364A"/><circle cx="13" cy="-55" r="5" fill="#D9364A"/><rect x="-1.5" y="-66" width="3" height="22" fill="#7FB3C8"/><path d="M0-76q6 7 0 11q-6-4 0-11z" fill="#F7C548"/></g></svg><h2>차례</h2><p>오븐을 계약하기 전에, 필요한 장을 바로 찾아보세요</p></div><div class="card">
+<div class="blk"><a class="bh" href="#s1"><span class="bd sm">·</span><span class="bt">머리말</span><b>4</b></a></div>
+<div class="blk"><a class="bh" href="#s2"><span class="bd sm">·</span><span class="bt">한 해 세금 달력</span><b>4</b></a></div>
+<div class="blk"><a class="bh" href="#vs3"><span class="bd">1</span><span class="bt">업종 정하기: 만들어 파는가, 사다 파는가</span><b>5</b></a><ul><li><a href="#s4"><span>1. 네 가지 업종 가운데 어디인가</span><i></i><b>6</b></a></li><li><a href="#s5"><span>2. 사 온 반죽을 굽기만 한다면</span><i></i><b>6</b></a></li><li><a href="#s6"><span>3. 구청 영업신고도 함께 정합니다</span><i></i><b>6</b></a></li><li><a href="#s7"><span>4. 사업자등록 때 챙길 것</span><i></i><b>7</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs8"><span class="bd">2</span><span class="bt">창업감면: 빵은 되고 커피는 안 됩니다</span><b>8</b></a><ul><li><a href="#s9"><span>1. 얼마나 깎아 주나</span><i></i><b>9</b></a></li><li><a href="#s10"><span>2. 숫자로 보면</span><i></i><b>9</b></a></li><li><a href="#s11"><span>3. 감면이 취소된 구내 카페 이야기</span><i></i><b>9</b></a></li><li><a href="#s12"><span>4. 처음부터 모아 둘 자료</span><i></i><b>10</b></a></li><li><a href="#s13"><span>5. 창업으로 보지 않는 경우</span><i></i><b>10</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs14"><span class="bd">3</span><span class="bt">재료의 부가가치세: 밀가루와 버터는 다릅니다</span><b>11</b></a><ul><li><a href="#s15"><span>1. 면세 재료와 과세 재료</span><i></i><b>12</b></a></li><li><a href="#s16"><span>2. 의제매입세액공제율</span><i></i><b>12</b></a></li><li><a href="#s17"><span>3. 계산해 보기</span><i></i><b>12</b></a></li><li><a href="#s18"><span>4. 공제를 놓치는 세 가지 경우</span><i></i><b>13</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs19"><span class="bd">4</span><span class="bt">오븐과 인테리어: 일반과세와 간이과세</span><b>14</b></a><ul><li><a href="#s20"><span>1. 두 유형의 차이</span><i></i><b>15</b></a></li><li><a href="#s21"><span>2. 첫해와 둘째 해를 숫자로 비교</span><i></i><b>15</b></a></li><li><a href="#s22"><span>3. 빨리 돌려받는 조기환급</span><i></i><b>15</b></a></li><li><a href="#s23"><span>4. 장비값은 여러 해의 경비입니다</span><i></i><b>16</b></a></li><li><a href="#s24"><span>5. 기계 투자에 붙는 세액공제</span><i></i><b>16</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs25"><span class="bd">5</span><span class="bt">매출과 기록: 메뉴를 나누어 적습니다</span><b>17</b></a><ul><li><a href="#s26"><span>1. 세트 메뉴 나누기</span><i></i><b>18</b></a></li><li><a href="#s27"><span>2. 예약 케이크의 예약금</span><i></i><b>18</b></a></li><li><a href="#s28"><span>3. 카드, 현금, 배달앱</span><i></i><b>18</b></a></li><li><a href="#s29"><span>4. 팔지 못한 케이크</span><i></i><b>18</b></a></li><li><a href="#s30"><span>5. 세 자료를 맞추기</span><i></i><b>19</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs31"><span class="bd">6</span><span class="bt">택배, 단체 주문, 베이킹 클래스</span><b>20</b></a><ul><li><a href="#s32"><span>1. 구움과자를 택배로 팔 때</span><i></i><b>21</b></a></li><li><a href="#s33"><span>2. 답례품과 회사 단체 주문</span><i></i><b>21</b></a></li><li><a href="#s34"><span>3. 카페에 위탁해서 팔 때</span><i></i><b>21</b></a></li><li><a href="#s35"><span>4. 베이킹 클래스</span><i></i><b>21</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs36"><span class="bd">7</span><span class="bt">제빵사와 주말 아르바이트</span><b>22</b></a><ul><li><a href="#s37"><span>1. 어떤 사람으로 신고하나</span><i></i><b>23</b></a></li><li><a href="#s38"><span>2. 급여 정하기</span><i></i><b>23</b></a></li><li><a href="#s39"><span>3. 신고 일정</span><i></i><b>23</b></a></li><li><a href="#s40"><span>4. 보험료 지원과 고용 세액공제</span><i></i><b>23</b></a></li><li><a href="#s41"><span>5. 가족이 도울 때</span><i></i><b>24</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs42"><span class="bd">8</span><span class="bt">종합소득세, 문 닫을 때, 세무조사</span><b>25</b></a><ul><li><a href="#s43"><span>1. 장부와 성실신고 기준</span><i></i><b>26</b></a></li><li><a href="#s44"><span>2. 놓치기 쉬운 경비</span><i></i><b>26</b></a></li><li><a href="#s45"><span>3. 신고 일정과 세율</span><i></i><b>26</b></a></li><li><a href="#s46"><span>4. 매장을 넘길 때</span><i></i><b>27</b></a></li><li><a href="#s47"><span>5. 문을 닫을 때</span><i></i><b>27</b></a></li><li><a href="#s48"><span>6. 세무서가 자주 묻는 것</span><i></i><b>27</b></a></li></ul></div>
+<div class="blk"><a class="bh" href="#vs49"><span class="bd">부록</span><span class="bt">자주 묻는 질문과 용어 풀이</span><b>28</b></a><ul><li><a href="#s50"><span>1. 자주 묻는 질문</span><i></i><b>29</b></a></li><li><a href="#s51"><span>2. 용어 풀이</span><i></i><b>29</b></a></li><li><a href="#s52"><span>3. 상담 전에 챙길 서류</span><i></i><b>29</b></a></li></ul></div>
+</div></nav>
+<main>
+<section class="ch" id="c0"><h2 id="s1">머리말</h2>
+<p>케이크, 구움과자, 빵, 음료를 함께 파는 디저트카페와 작은 베이커리를 하거나 준비하는 사장님을 위해 쓴 책입니다. 2026년 12월 22일 공포되어 2027년 1월 1일부터 시행되는 세법 개정까지 반영했습니다.</p>
+<p>디저트카페의 세금은 두 가지 물음에서 갈립니다. 하나는 "직접 만들어 파는가"입니다. 직접 구우면 제과점업이라 창업감면을 볼 수 있지만, 사 온 디저트에 커피를 곁들이면 커피전문점이라 감면이 없습니다(1장, 2장). 다른 하나는 "무엇을 샀는가"입니다. 밀가루와 달걀은 부가가치세가 없는 재료라 계산서를 모아 공제를 받고, 버터와 설탕은 세금계산서로 공제받습니다(3장).</p>
+<p>두 물음의 답은 모두 기록에서 나옵니다. 메뉴판, 메뉴별 매출, 반죽하는 사진, 재료 영수증을 문을 연 날부터 모아 두시기를 권합니다.</p>
+<p>커피가 중심인 매장은 「카페 세무 길잡이」, 식사 메뉴가 많은 매장은 「음식점 세무 길잡이」가 더 맞습니다. 세법은 해마다 바뀌니 신고 전에 그해 기준을 다시 보고, 개별 판단은 세무 전문가와 상의하세요.</p>
+<h2 id="s2">한 해 세금 달력</h2>
+<p>개인사업자 기준입니다. 기한이 주말·공휴일이면 다음 영업일까지입니다. 2027년 4월 25일과 7월 25일은 일요일이라 각각 26일이 기한입니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">언제</th><th class="nw">할 일</th><th class="nw">이 책에서</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">매달 10일</td><td>지난달 급여와 강사료에서 뗀 세금 신고·납부</td><td class="nw">7장 3절</td>
+</tr>
+<tr class="even">
+<td class="nw">매달 말일</td><td>지난달 지급분 간이지급명세서와 일용직 지급명세서</td><td class="nw">7장 3절</td>
+</tr>
+<tr class="odd">
+<td class="nw">1월 25일</td><td>부가가치세 확정신고(일반 7~12월분, 간이 1년분)</td><td class="nw">3장, 4장</td>
+</tr>
+<tr class="even">
+<td class="nw">3월 10일</td><td>직원 연말정산 지급명세서</td><td class="nw">7장 3절</td>
+</tr>
+<tr class="odd">
+<td class="nw">4월 25일</td><td>부가가치세 예정고지분 납부</td><td class="nw">8장 3절</td>
+</tr>
+<tr class="even">
+<td class="nw">5월 31일</td><td>종합소득세 신고(성실신고 대상은 6월 30일)</td><td class="nw">8장</td>
+</tr>
+<tr class="odd">
+<td class="nw">7월 25일</td><td>부가가치세 1기 확정신고, 간이과세자 예정부과분 납부</td><td class="nw">3장, 4장</td>
+</tr>
+<tr class="even">
+<td class="nw">10월 25일</td><td>부가가치세 예정고지분 납부</td><td class="nw">8장 3절</td>
+</tr>
+<tr class="odd">
+<td class="nw">11월 30일</td><td>종합소득세 중간예납</td><td class="nw">8장 3절</td>
+</tr>
+</tbody>
+</table></div></section>
+<section class="div" id="vs3"><p class="dn">1장</p><h2 class="dt">업종 정하기: 만들어 파는가, 사다 파는가</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="오븐과 케이크, 영업신고 서류" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgdessert1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3A9B5"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgdessert1)"/><circle cx="640" cy="80" r="112" fill="#E8788D" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#E8788D" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#6B3F2E"/><g transform="translate(170 196) scale(1.3)"><rect x="-38" y="-74" width="76" height="72" rx="6" fill="#5B6770"/><rect x="-38" y="-74" width="76" height="16" rx="6" fill="#7B8A94"/><circle cx="-26" cy="-66" r="3.5" fill="#F7C548"/><circle cx="-14" cy="-66" r="3.5" fill="#EFEFEF"/><rect x="6" y="-69" width="24" height="6" rx="2" fill="#2F3A41"/><rect x="-30" y="-52" width="60" height="40" rx="4" fill="#2F3A41"/><rect x="-26" y="-48" width="52" height="32" rx="3" fill="#F2A65A" opacity=".55"/><path d="M-20-20q0-12 10-12t10 12zM2-20q0-12 9-12t9 12z" fill="#C97B3A"/><rect x="-28" y="-20" width="56" height="3" fill="#B9C2C8"/><rect x="-24" y="-8" width="48" height="4" rx="2" fill="#B9C2C8"/></g><g transform="translate(400 196) scale(1.3)"><ellipse cx="0" cy="-3" rx="42" ry="6" fill="#E9E2D6"/><rect x="-32" y="-30" width="64" height="26" rx="4" fill="#F3D9B1"/><rect x="-32" y="-20" width="64" height="6" fill="#FFF7EC"/><path d="M-32-30v-8q0-6 6-6h52q6 0 6 6v8q-5 9-10 0-5 9-11 0-5 9-11 0-5 9-11 0-5 9-10 0-5 9-11 0z" fill="#F7A8B8"/><path d="M-20-44q0-9 7-9t7 9zM6-44q0-9 7-9t7 9z" fill="#FFF7EC"/><circle cx="-13" cy="-55" r="5" fill="#D9364A"/><circle cx="13" cy="-55" r="5" fill="#D9364A"/><rect x="-1.5" y="-66" width="3" height="22" fill="#7FB3C8"/><path d="M0-76q6 7 0 11q-6-4 0-11z" fill="#F7C548"/></g><g transform="translate(630 196) scale(1.3)"><rect x="-28" y="-86" width="56" height="84" rx="4" fill="#fff"/><rect x="-18" y="-76" width="36" height="6" rx="2" fill="#2C5040"/><path d="M-18-62h36M-18-53h36M-18-44h28M-18-35h36" stroke="#B9C2BB" stroke-width="3"/><circle cx="12" cy="-18" r="11" fill="none" stroke="#D9364A" stroke-width="3"/><path d="M6.500-18l4 4 7-8" stroke="#D9364A" stroke-width="2.5" fill="none"/></g></svg></figure><ol class="dl"><li><a href="#s4">1. 네 가지 업종 가운데 어디인가</a></li><li><a href="#s5">2. 사 온 반죽을 굽기만 한다면</a></li><li><a href="#s6">3. 구청 영업신고도 함께 정합니다</a></li><li><a href="#s7">4. 사업자등록 때 챙길 것</a></li></ol></section><section class="ch" id="c1"><h2 id="s3">1장 업종 정하기: 만들어 파는가, 사다 파는가</h2>
+<p>사업자등록 신청서의 업종 한 줄이 5년치 세금을 가를 수 있습니다. 상호에 "베이커리"가 들어 있는지는 중요하지 않습니다. 매장에서 실제로 무엇을 하는지로 정합니다.</p>
+<h3 id="s4">1. 네 가지 업종 가운데 어디인가</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">매장에서 하는 일</th><th class="nw">업종(코드)</th><th class="nw">창업감면</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>반죽해서 굽고, 매장에서 먹거나 가져가게 함</td><td>제과점업(552301)</td><td class="nw">있음</td>
+</tr>
+<tr class="even">
+<td>커피와 음료가 중심이고 디저트는 곁들임</td><td>커피 전문점(552303)</td><td class="nw">없음</td>
+</tr>
+<tr class="odd">
+<td>다른 곳에서 만든 빵·과자를 사서 그대로 팖</td><td>소매업</td><td class="nw">없음</td>
+</tr>
+<tr class="even">
+<td>작업장에서 만들어 카페나 마트에 납품</td><td>빵류 제조업(154104)</td><td class="nw">있음</td>
+</tr>
+<tr class="odd">
+<td>온라인으로 주문받아 택배로 팖</td><td>전자상거래 소매업(525101)</td><td class="nw">있음(통신판매업)</td>
+</tr>
+</tbody>
+</table></div>
+<p>한국표준산업분류에서 제과점업은 음식점업에 들어 있고, 커피전문점은 주점·비알코올 음료점업이라는 다른 묶음에 있습니다. 창업감면 목록에는 음식점업이 있고 음료점업은 없습니다. 같은 케이크를 팔아도 묶음이 다르면 감면이 달라지는 까닭입니다.</p>
+<p>두 가지를 함께 하면 업종을 둘 다 올립니다. 빵과 케이크는 제과점업, 커피는 커피전문점으로 등록하고 매출도 나누어 적습니다(5장 1절).</p>
+<h3 id="s5">2. 사 온 반죽을 굽기만 한다면</h3>
+<p>냉동생지나 반제품을 사서 오븐에 굽기만 하는 가게는 조심해야 합니다. 조세심판원은 반제품 빵을 사다 구워 팔고 일부 샌드위치만 직접 만든 구내 카페에 대해, 그런 모습만으로는 음식을 조리해 판 음식점업이라고 보기 어렵다고 보아 감면을 뺀 세무서의 손을 들었습니다(조심 2023전7677, 2023.10.17.). 2장 3절에서 자세히 봅니다.</p>
+<p>반죽, 성형, 발효, 굽기, 장식 가운데 우리 매장에서 하는 일이 무엇인지 한 장에 적어 보세요. 굽기 말고 적을 것이 없다면 감면을 전제로 자금 계획을 세우지 않는 편이 안전합니다.</p>
+<h3 id="s6">3. 구청 영업신고도 함께 정합니다</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">영업 종류</th><th class="nw">어떤 가게에 맞나</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">제과점영업</td><td>주로 빵, 떡, 과자를 만들어 팖. 술은 팔 수 없음</td>
+</tr>
+<tr class="even">
+<td class="nw">휴게음식점영업</td><td>커피와 간단한 음식을 팖. 술은 팔 수 없음</td>
+</tr>
+<tr class="odd">
+<td class="nw">즉석판매제조·가공업</td><td>만든 것을 그 자리에서 손님에게 바로 팖</td>
+</tr>
+<tr class="even">
+<td class="nw">식품제조·가공업</td><td>만들어서 다른 가게에 납품하거나 널리 유통</td>
+</tr>
+</tbody>
+</table></div>
+<p>식품위생법 시행령 제21조의 구분입니다. 제과점영업 신고만으로 택배나 납품까지 할 수 있는지는 만드는 곳과 파는 방식에 따라 갈리니, 계약 전에 구청 위생과에 물어봅니다. 영업신고증의 업종과 사업자등록의 업종이 서로 다르면 감면을 받을 때 설명할 일이 늘어납니다.</p>
+<figure class="dia"><svg viewBox="0 0 800 116" role="img" aria-label="영업신고증이 나온 뒤 사업자등록을 합니다. 오븐 계약은 과세유형(4장)을 정한 다음이 좋습니다" font-family="Pretendard,Noto Sans KR,sans-serif"><rect x="10.0" y="16" width="175.5" height="84" rx="12" fill="#fff" stroke="#1E3A2A" stroke-width="1.5"/><text x="97.8" y="52" text-anchor="middle" font-size="16" font-weight="700" fill="#1E3A2A">만드는 일 정리</text><text x="97.8" y="78" text-anchor="middle" font-size="13" fill="#545D56">반죽부터 포장까지</text><path d="M190.5 58h12m-5-5l5 5-5 5" stroke="#C4993C" stroke-width="2.5" fill="none"/><rect x="211.5" y="16" width="175.5" height="84" rx="12" fill="#fff" stroke="#1E3A2A" stroke-width="1.5"/><text x="299.3" y="52" text-anchor="middle" font-size="16" font-weight="700" fill="#1E3A2A">구청 영업신고</text><text x="299.3" y="78" text-anchor="middle" font-size="13" fill="#545D56">제과점·휴게음식점</text><path d="M392.0 58h12m-5-5l5 5-5 5" stroke="#C4993C" stroke-width="2.5" fill="none"/><rect x="413.0" y="16" width="175.5" height="84" rx="12" fill="#fff" stroke="#1E3A2A" stroke-width="1.5"/><text x="500.8" y="52" text-anchor="middle" font-size="16" font-weight="700" fill="#1E3A2A">사업자등록</text><text x="500.8" y="78" text-anchor="middle" font-size="13" fill="#545D56">업종 둘 다 올리기</text><path d="M593.5 58h12m-5-5l5 5-5 5" stroke="#C4993C" stroke-width="2.5" fill="none"/><rect x="614.5" y="16" width="175.5" height="84" rx="12" fill="#1E3A2A" stroke="#1E3A2A" stroke-width="1.5"/><text x="702.3" y="52" text-anchor="middle" font-size="16" font-weight="700" fill="#E8C46A">과세유형 선택</text><text x="702.3" y="78" text-anchor="middle" font-size="13" fill="#F2F3EE">일반 또는 간이</text></svg><figcaption>영업신고증이 나온 뒤 사업자등록을 합니다. 오븐 계약은 과세유형(4장)을 정한 다음이 좋습니다</figcaption></figure>
+<h3 id="s7">4. 사업자등록 때 챙길 것</h3>
+<p>사업을 시작한 날부터 20일 안에 등록합니다. 임대차계약서, 영업신고증, 신분증을 준비하고, 상가건물이라면 확정일자도 함께 받습니다. 문을 열기 전이라도 먼저 등록하면 그 뒤 산 오븐과 인테리어의 세금계산서를 사업자등록번호로 받을 수 있습니다.</p>
+<p>등록할 때 주업종 칸에는 매출이 클 것으로 보는 업종을 적습니다. 나중에 빵을 직접 굽기 시작해 업종을 더하면 그때는 창업이 아니라 하던 사업에 업종을 더한 것으로 봅니다. 처음부터 만들어 팔 계획이라면 첫 등록에 제과점업을 넣어 둡니다.</p></section>
+<section class="div" id="vs8"><p class="dn">2장</p><h2 class="dt">창업감면: 빵은 되고 커피는 안 됩니다</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="빵과 영수증, 케이크" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgdessert2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3A9B5"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgdessert2)"/><circle cx="640" cy="80" r="112" fill="#E8788D" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#E8788D" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#6B3F2E"/><g transform="translate(170 196) scale(1.3)"><path d="M-36-4q-6-16 4-24-2-14 14-16 18-8 36 0 16 2 14 16 10 8 4 24z" fill="#C97B3A"/><path d="M-30-8q-3-12 5-17 0-11 12-12 13-6 26 0 12 1 12 12 8 5 5 17z" fill="#E6A866"/><path d="M-14-32l7 12M0-35l6 13M13-32l6 11" stroke="#C97B3A" stroke-width="3.5" stroke-linecap="round" fill="none"/></g><g transform="translate(400 196) scale(1.3)"><path d="M-24-84h48v82l-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5z" fill="#fff"/><path d="M-16-72h32M-16-60h22M-16-50h32M-16-40h18M-16-30h32" stroke="#AEB6B0" stroke-width="3" fill="none"/><path d="M2-18h14" stroke="#C4993C" stroke-width="5"/></g><g transform="translate(630 196) scale(1.3)"><ellipse cx="0" cy="-3" rx="42" ry="6" fill="#E9E2D6"/><rect x="-32" y="-30" width="64" height="26" rx="4" fill="#F3D9B1"/><rect x="-32" y="-20" width="64" height="6" fill="#FFF7EC"/><path d="M-32-30v-8q0-6 6-6h52q6 0 6 6v8q-5 9-10 0-5 9-11 0-5 9-11 0-5 9-11 0-5 9-10 0-5 9-11 0z" fill="#F7A8B8"/><path d="M-20-44q0-9 7-9t7 9zM6-44q0-9 7-9t7 9z" fill="#FFF7EC"/><circle cx="-13" cy="-55" r="5" fill="#D9364A"/><circle cx="13" cy="-55" r="5" fill="#D9364A"/><rect x="-1.5" y="-66" width="3" height="22" fill="#7FB3C8"/><path d="M0-76q6 7 0 11q-6-4 0-11z" fill="#F7C548"/></g></svg></figure><ol class="dl"><li><a href="#s9">1. 얼마나 깎아 주나</a></li><li><a href="#s10">2. 숫자로 보면</a></li><li><a href="#s11">3. 감면이 취소된 구내 카페 이야기</a></li><li><a href="#s12">4. 처음부터 모아 둘 자료</a></li><li><a href="#s13">5. 창업으로 보지 않는 경우</a></li></ol></section><section class="ch" id="c2"><h2 id="s8">2장 창업감면: 빵은 되고 커피는 안 됩니다</h2>
+<p>창업중소기업 세액감면은 소득이 처음 생긴 해부터 5년 동안 소득세를 깎아 주는 제도입니다. 디저트카페에서는 전체가 아니라 직접 만들어 판 빵과 케이크 쪽 소득만 봅니다.</p>
+<h3 id="s9">1. 얼마나 깎아 주나</h3>
+<p>2026년 12월 31일까지 창업했다면 다음 비율을 5년 동안 그대로 씁니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">창업한 곳</th><th class="nw">청년(15~34세)</th><th class="nw">그 밖의 창업자</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>수도권 밖, 수도권 인구감소지역</td><td class="nw">100%</td><td class="nw">50%</td>
+</tr>
+<tr class="even">
+<td>수도권(과밀억제권역 제외)</td><td class="nw">75%</td><td class="nw">25%</td>
+</tr>
+<tr class="odd">
+<td>수도권 과밀억제권역</td><td class="nw">50%</td><td class="nw">없음</td>
+</tr>
+</tbody>
+</table></div>
+<p>2027년 1월 1일부터 2027년 12월 31일 사이에 창업하면 지역 구분이 바뀝니다(조세특례제한법 제6조제1항, 법률 제22152호 부칙 제40조제1항).</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">창업한 곳</th><th class="nw">청년(15~34세)</th><th class="nw">그 밖의 창업자</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>수도권 과밀억제권역</td><td class="nw">50%</td><td class="nw">없음</td>
+</tr>
+<tr class="even">
+<td>1권역(과밀억제권역 제외)</td><td class="nw">75%</td><td class="nw">25%</td>
+</tr>
+<tr class="odd">
+<td>2권역</td><td class="nw">100%</td><td class="nw">50%</td>
+</tr>
+<tr class="even">
+<td>3권역</td><td class="nw">100%</td><td class="nw">60%</td>
+</tr>
+<tr class="odd">
+<td>4권역</td><td class="nw">100%</td><td class="nw">70%</td>
+</tr>
+</tbody>
+</table></div>
+<p>청년은 창업할 때 만 15세부터 34세까지이고, 병역을 마쳤다면 그 기간을 최대 6년까지 나이에서 뺍니다. 청년이 아니어도 한 해 수입금액이 1억 400만 원 이하인 해에는 청년과 같은 비율을 씁니다(같은 조 제6항). 작은 매장이라면 나이보다 이 기준이 더 중요합니다. 감면액은 한 해 5억 원까지입니다.</p>
+<p>권역은 전국 시·군·구를 지방우대지수로 나눈 것입니다. 행정안전부가 2026년 11월 3일 시행한 고시에서 1권역은 서울, 그리고 인천과 경기의 도시 지역뿐입니다. 세법에서 쓰는 권역은 대통령령으로 정하므로, 시행령이 나온 뒤 우리 매장 주소로 다시 봅니다.</p>
+<h3 id="s10">2. 숫자로 보면</h3>
+<p>예시. 청년이 아닌 사장이 2026년에 수도권 밖에서 디저트카페를 열었습니다. 한 해 수입은 1억 400만 원을 넘고, 과세표준은 3,350만 원입니다. 산출세액은 3,350만 원 × 15% - 126만 원 = 376만 5천 원입니다. 사업소득 가운데 직접 만든 빵과 케이크에서 나온 소득이 80%라면 감면액은 376만 5천 원 × 80% × 50% = 150만 6천 원입니다.</p>
+<p>커피 쪽 20%에는 감면이 없습니다. 메뉴별로 나눈 장부가 없으면 80%라는 숫자를 설명할 수 없습니다.</p>
+<p>감면을 많이 받아도 최저한세는 냅니다. 개인은 감면 전 산출세액 3천만 원 이하 부분의 35%입니다. 100% 감면을 받는 해에는 이 제한이 없습니다.</p>
+<h3 id="s11">3. 감면이 취소된 구내 카페 이야기</h3>
+<p>조심 2023전7677 사건의 청구인은 공장 안 구내 카페를 하며 2017년부터 2020년까지 창업감면을 받아 신고했습니다. 나중에 세무서가 커피전문점으로 보아 감면을 뺐고, 조세심판원도 청구를 기각했습니다. 쟁점은 상호나 신고한 업종이 아니라 매장에서 실제로 무엇을 만들어 얼마나 팔았는지였습니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">다툰 것</th><th class="nw">심판원이 본 것</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">빵을 구워 팔았으니 음식점이다</td><td>사 온 반제품을 오븐에 구운 것만으로는 조리로 보기 어려움</td>
+</tr>
+<tr class="even">
+<td class="nw">음식 매출이 많다</td><td>커피보다 음식이 많이 팔렸는지 알 수 있는 자료가 없음</td>
+</tr>
+<tr class="odd">
+<td class="nw">재료를 이만큼 샀다</td><td>산 비율만으로 음식점업이라고 하기 어려움</td>
+</tr>
+</tbody>
+</table></div>
+<p>업종코드를 커피전문점으로 올려 둔 것도, 메뉴판과 사진과 품목별 매출을 내지 못한 것도 불리하게 작용했습니다. 우유 한 팩도 커피에 들어갔는지 빵에 들어갔는지를 물었습니다.</p>
+<h3 id="s12">4. 처음부터 모아 둘 자료</h3>
+<ul>
+<li>메뉴판과 가격표. 메뉴를 바꿀 때마다 날짜를 적어 한 장씩</li>
+<li>포스의 메뉴별 매출 집계(빵·케이크, 커피·음료를 나눈 것)</li>
+<li>작업장과 오븐, 반죽하는 모습의 사진</li>
+<li>생산일지. 날짜, 품목, 만든 개수, 폐기한 개수</li>
+<li>밀가루, 버터, 달걀 같은 재료의 계산서와 세금계산서</li>
+<li>직원의 맡은 일(제빵, 음료, 계산)을 적은 근로계약서</li>
+</ul>
+<h3 id="s13">5. 창업으로 보지 않는 경우</h3>
+<p>남이 하던 빵집을 시설째 넘겨받아 같은 사업을 하거나, 폐업한 뒤 같은 업종을 다시 시작하거나, 하던 사업에 업종을 더한 경우는 창업이 아닙니다. 다만 넘겨받은 토지와 감가상각자산이 내 사업용 자산 전체의 30% 이하이면 예외가 있습니다.</p>
+<p>"같은 업종"인지는 한국표준산업분류의 세분류로 나누어 봅니다(사전-2024-법규소득-0571, 2024.8.27.). 국세청은 부모가 한식당을 폐업한 자리에서 자녀가 외국식 음식점을 새로 연 경우를 감면 대상이 될 수 있는 창업으로 보았습니다(사전-2025-법규소득-0343, 2025.6.18.). 제과점업도 한식, 외국식과 나란히 놓인 별도의 세분류입니다. 가게를 넘겨받는다면 앞 가게의 업종과 시설 비중부터 봅니다.</p>
+<p>감면은 신고서에 세액감면신청서를 붙여야 받습니다. 사업용 계좌를 신고해야 하는데 하지 않았거나 현금영수증가맹점 가입을 빠뜨린 해에는 감면이 막힙니다.</p></section>
+<section class="div" id="vs14"><p class="dn">3장</p><h2 class="dt">재료의 부가가치세: 밀가루와 버터는 다릅니다</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="빵과 케이크, 재료 영수증" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgdessert3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3A9B5"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgdessert3)"/><circle cx="640" cy="80" r="112" fill="#E8788D" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#E8788D" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#6B3F2E"/><g transform="translate(170 196) scale(1.3)"><path d="M-36-4q-6-16 4-24-2-14 14-16 18-8 36 0 16 2 14 16 10 8 4 24z" fill="#C97B3A"/><path d="M-30-8q-3-12 5-17 0-11 12-12 13-6 26 0 12 1 12 12 8 5 5 17z" fill="#E6A866"/><path d="M-14-32l7 12M0-35l6 13M13-32l6 11" stroke="#C97B3A" stroke-width="3.5" stroke-linecap="round" fill="none"/></g><g transform="translate(400 196) scale(1.3)"><ellipse cx="0" cy="-3" rx="42" ry="6" fill="#E9E2D6"/><rect x="-32" y="-30" width="64" height="26" rx="4" fill="#F3D9B1"/><rect x="-32" y="-20" width="64" height="6" fill="#FFF7EC"/><path d="M-32-30v-8q0-6 6-6h52q6 0 6 6v8q-5 9-10 0-5 9-11 0-5 9-11 0-5 9-11 0-5 9-10 0-5 9-11 0z" fill="#F7A8B8"/><path d="M-20-44q0-9 7-9t7 9zM6-44q0-9 7-9t7 9z" fill="#FFF7EC"/><circle cx="-13" cy="-55" r="5" fill="#D9364A"/><circle cx="13" cy="-55" r="5" fill="#D9364A"/><rect x="-1.5" y="-66" width="3" height="22" fill="#7FB3C8"/><path d="M0-76q6 7 0 11q-6-4 0-11z" fill="#F7C548"/></g><g transform="translate(630 196) scale(1.3)"><path d="M-24-84h48v82l-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5z" fill="#fff"/><path d="M-16-72h32M-16-60h22M-16-50h32M-16-40h18M-16-30h32" stroke="#AEB6B0" stroke-width="3" fill="none"/><path d="M2-18h14" stroke="#C4993C" stroke-width="5"/></g></svg></figure><ol class="dl"><li><a href="#s15">1. 면세 재료와 과세 재료</a></li><li><a href="#s16">2. 의제매입세액공제율</a></li><li><a href="#s17">3. 계산해 보기</a></li><li><a href="#s18">4. 공제를 놓치는 세 가지 경우</a></li></ol></section><section class="ch" id="c3"><h2 id="s14">3장 재료의 부가가치세: 밀가루와 버터는 다릅니다</h2>
+<p>손님에게 받는 케이크 값에는 10%의 부가가치세가 들어 있습니다. 재료는 그렇지 않습니다. 부가가치세가 없는 재료와 있는 재료가 한 반죽에 섞입니다. 둘의 공제 방법이 다릅니다.</p>
+<h3 id="s15">1. 면세 재료와 과세 재료</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">재료</th><th class="nw">세금</th><th class="nw">공제 방법</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>밀가루, 쌀가루 같은 곡물가루</td><td class="nw">면세</td><td>의제매입세액공제</td>
+</tr>
+<tr class="even">
+<td>달걀(껍질을 깐 것, 흰자·노른자 포함)</td><td class="nw">면세</td><td>의제매입세액공제</td>
+</tr>
+<tr class="odd">
+<td>흰 우유, 분유, 연유</td><td class="nw">면세</td><td>의제매입세액공제</td>
+</tr>
+<tr class="even">
+<td>생과일, 말린 과일, 설탕을 넣지 않은 냉동 과일</td><td class="nw">면세</td><td>의제매입세액공제</td>
+</tr>
+<tr class="odd">
+<td>볶지 않은 견과류, 천연꿀, 소금, 생두</td><td class="nw">면세</td><td>의제매입세액공제</td>
+</tr>
+<tr class="even">
+<td>버터, 치즈, 설탕, 초콜릿</td><td class="nw">과세</td><td>세금계산서·카드로 매입세액공제</td>
+</tr>
+<tr class="odd">
+<td>볶은 견과류, 설탕에 절인 과일, 앙금, 볶은 원두</td><td class="nw">과세</td><td>세금계산서·카드로 매입세액공제</td>
+</tr>
+<tr class="even">
+<td>베이킹파우더, 향료, 포장 상자, 초</td><td class="nw">과세</td><td>세금계산서·카드로 매입세액공제</td>
+</tr>
+</tbody>
+</table></div>
+<p>부가가치세법 시행규칙 별표 1을 기준으로 나눈 것입니다. 생크림, 휘핑크림, 연유는 제품마다 첨가물과 가공 정도가 다르니 영수증에 과세로 찍혔는지 면세로 찍혔는지를 보고 따릅니다. 믹스 가루도 밀가루에 설탕과 향료를 섞은 것이라면 밀가루가 아닙니다.</p>
+<h3 id="s16">2. 의제매입세액공제율</h3>
+<p>면세 재료에는 낸 부가가치세가 없지만, 그 재료로 만든 케이크에는 부가가치세가 붙습니다. 그래서 산 값의 일부를 낸 것처럼 쳐서 빼 줍니다(부가가치세법 제42조).</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">사업자</th><th class="nw">공제율</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>음식점·제과점, 개인, 6개월 매출 2억 원 이하</td><td>109분의 9(2028년 12월 31일까지)</td>
+</tr>
+<tr class="even">
+<td>음식점·제과점, 개인, 6개월 매출 2억 원 초과</td><td>108분의 8</td>
+</tr>
+<tr class="odd">
+<td>음식점·제과점, 법인</td><td>106분의 6</td>
+</tr>
+<tr class="even">
+<td>빵·과자 제조업, 개인(과자점업)</td><td>106분의 6</td>
+</tr>
+<tr class="odd">
+<td>그 밖의 제조업, 중소기업과 개인</td><td>104분의 4</td>
+</tr>
+</tbody>
+</table></div>
+<p>여기서 6개월 매출은 부가가치세를 뺀 금액입니다. 공제받을 수 있는 재료값에도 한도가 있어, 개인 음식점은 6개월 매출이 1억 원 이하이면 매출의 75%, 2억 원 이하이면 70%, 2억 원을 넘으면 60%까지입니다(2027년 12월 31일까지).</p>
+<p>간이과세자는 이 공제를 받지 못합니다.</p>
+<h3 id="s17">3. 계산해 보기</h3>
+<p>예시. 개인 디저트카페의 6개월 매출이 6,000만 원(부가가치세 제외)이고, 밀가루·달걀·우유·과일을 계산서와 카드로 1,090만 원어치 샀습니다. 한도는 6,000만 원 × 75% = 4,500만 원이라 전부 대상입니다. 공제액은 1,090만 원 × 9/109 = 90만 원입니다.</p>
+<p>같은 금액을 106분의 6으로 계산하면 61만 6,981원입니다. 제과점업인지 제조업인지에 따라 반년에 28만 3,019원이 차이 납니다. 매장에서 만들어 바로 파는 것과 작업장에서 만들어 납품하는 것을 함께 한다면 재료를 나누어 적습니다.</p>
+<h3 id="s18">4. 공제를 놓치는 세 가지 경우</h3>
+<ul>
+<li>시장에서 현금으로 사고 아무 증빙이 없을 때. 계산서, 카드전표, 현금영수증 가운데 하나가 있어야 합니다</li>
+<li>마트 영수증에 면세와 과세가 섞여 있는데 합계만 넣었을 때. 면세 금액과 과세 금액을 따로 적습니다</li>
+<li>커피에만 넣은 우유와 반죽에 넣은 우유를 구분하지 않았을 때. 부가가치세 공제는 둘 다 되지만, 창업감면의 소득 나누기에서 문제가 됩니다</li>
+</ul>
+<p>사 온 생과일을 그대로 되팔았다면 그 부분은 공제 대상이 아닙니다. 이미 공제받았다면 다음 신고 때 돌려놓습니다.</p></section>
+<section class="div" id="vs19"><p class="dn">4장</p><h2 class="dt">오븐과 인테리어: 일반과세와 간이과세</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="오븐과 영수증, 커피" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgdessert4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3A9B5"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgdessert4)"/><circle cx="640" cy="80" r="112" fill="#E8788D" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#E8788D" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#6B3F2E"/><g transform="translate(170 196) scale(1.3)"><rect x="-38" y="-74" width="76" height="72" rx="6" fill="#5B6770"/><rect x="-38" y="-74" width="76" height="16" rx="6" fill="#7B8A94"/><circle cx="-26" cy="-66" r="3.5" fill="#F7C548"/><circle cx="-14" cy="-66" r="3.5" fill="#EFEFEF"/><rect x="6" y="-69" width="24" height="6" rx="2" fill="#2F3A41"/><rect x="-30" y="-52" width="60" height="40" rx="4" fill="#2F3A41"/><rect x="-26" y="-48" width="52" height="32" rx="3" fill="#F2A65A" opacity=".55"/><path d="M-20-20q0-12 10-12t10 12zM2-20q0-12 9-12t9 12z" fill="#C97B3A"/><rect x="-28" y="-20" width="56" height="3" fill="#B9C2C8"/><rect x="-24" y="-8" width="48" height="4" rx="2" fill="#B9C2C8"/></g><g transform="translate(400 196) scale(1.3)"><path d="M-24-84h48v82l-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5z" fill="#fff"/><path d="M-16-72h32M-16-60h22M-16-50h32M-16-40h18M-16-30h32" stroke="#AEB6B0" stroke-width="3" fill="none"/><path d="M2-18h14" stroke="#C4993C" stroke-width="5"/></g><g transform="translate(630 196) scale(1.3)"><path d="M-24-52h42l-4 50h-34z" fill="#fff"/><rect x="-27" y="-60" width="48" height="9" rx="3" fill="#8A5A3B"/><path d="M-22-38h38l-1.4 18h-35z" fill="#C97B3A"/><path d="M-10-68q-5-6 0-12M4-68q-5-6 0-12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g></svg></figure><ol class="dl"><li><a href="#s20">1. 두 유형의 차이</a></li><li><a href="#s21">2. 첫해와 둘째 해를 숫자로 비교</a></li><li><a href="#s22">3. 빨리 돌려받는 조기환급</a></li><li><a href="#s23">4. 장비값은 여러 해의 경비입니다</a></li><li><a href="#s24">5. 기계 투자에 붙는 세액공제</a></li></ol></section><section class="ch" id="c4"><h2 id="s19">4장 오븐과 인테리어: 일반과세와 간이과세</h2>
+<p>디저트카페는 커피만 파는 매장보다 장비에 돈이 더 들어갑니다. 오븐, 믹서, 발효기, 쇼케이스, 냉동고를 들이기 전에 과세유형을 먼저 정합니다.</p>
+<h3 id="s20">1. 두 유형의 차이</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">구분</th><th class="nw">일반과세자</th><th class="nw">간이과세자</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">내는 세금</td><td class="nw">매출세액 - 매입세액</td><td>매출 × 15% × 10%</td>
+</tr>
+<tr class="even">
+<td class="nw">장비의 부가가치세</td><td class="nw">남으면 환급</td><td>환급 없음</td>
+</tr>
+<tr class="odd">
+<td class="nw">매입 공제</td><td class="nw">낸 부가가치세 전부</td><td>산 금액의 0.5%</td>
+</tr>
+<tr class="even">
+<td class="nw">의제매입세액공제</td><td class="nw">있음</td><td>없음</td>
+</tr>
+<tr class="odd">
+<td class="nw">납부 면제</td><td class="nw">없음</td><td>한 해 매출 4,800만 원 미만</td>
+</tr>
+</tbody>
+</table></div>
+<p>한 해 매출(부가가치세 포함) 1억 400만 원 미만의 개인만 간이과세를 할 수 있습니다. 음식점업의 부가가치율은 15%입니다. 이미 다른 일반과세 사업장이 있거나 국세청이 정한 간이과세 배제 지역·건물이면 고를 수 없습니다.</p>
+<p>작업장에서 만들어 납품하는 제조업은 원래 간이과세를 할 수 없지만, 과자점업은 예외로 허용됩니다(부가가치세법 시행규칙 제71조제1항). 도매를 함께 하면 이 예외와 별개로 막힐 수 있습니다.</p>
+<h3 id="s21">2. 첫해와 둘째 해를 숫자로 비교</h3>
+<p>예시. 금액은 모두 부가가치세를 넣은 것입니다. 한 해 매출 8,800만 원은 모두 카드이고, 첫해 장비와 인테리어 6,600만 원, 임차료 1,320만 원, 버터·포장재 같은 과세 재료 1,100만 원, 밀가루·달걀 같은 면세 재료 545만 원입니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">항목</th><th class="nw">일반과세자</th><th class="nw">간이과세자</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>매출에 붙는 세금</td><td class="nw">800만 원</td><td class="nw">132만 원</td>
+</tr>
+<tr class="even">
+<td>첫해 장비·인테리어 공제</td><td class="nw">600만 원</td><td class="nw">33만 원</td>
+</tr>
+<tr class="odd">
+<td>임차료·과세 재료 공제</td><td class="nw">220만 원</td><td class="nw">12만 1천 원</td>
+</tr>
+<tr class="even">
+<td>면세 재료 공제(9/109)</td><td class="nw">45만 원</td><td class="nw">없음</td>
+</tr>
+<tr class="odd">
+<td>카드 매출 공제(1.3%)</td><td class="nw">낼 세금이 없어 0원</td><td class="nw">낼 세금까지만</td>
+</tr>
+<tr class="even">
+<td>첫해 결과</td><td class="nw">65만 원 환급</td><td class="nw">0원</td>
+</tr>
+<tr class="odd">
+<td>둘째 해 결과</td><td class="nw">420만 6천 원 납부</td><td class="nw">5만 5천 원 납부</td>
+</tr>
+</tbody>
+</table></div>
+<p>둘째 해는 장비 공제가 없습니다. 일반은 800만 원 - 220만 원 - 45만 원 - 카드 공제 114만 4천 원 = 420만 6천 원, 간이는 132만 원 - 12만 1천 원 - 114만 4천 원 = 5만 5천 원입니다.</p>
+<p>이 예시에서는 첫해 환급 65만 원을 포기하더라도 간이과세가 유리합니다. 장비와 인테리어가 훨씬 크거나, 매출이 곧 1억 400만 원을 넘을 매장이라면 답이 달라집니다. 3년치 계획을 적어 놓고 견줍니다.</p>
+<h3 id="s22">3. 빨리 돌려받는 조기환급</h3>
+<p>일반과세자가 장비를 샀다면 정기 신고를 기다리지 않고 한 달이나 두 달 단위로 다음 달 25일까지 조기환급을 신고할 수 있습니다. 신고기한이 지난 뒤 15일 안에 돌려받습니다. 세금계산서, 계약서, 이체 내역, 설치 사진과 감가상각자산 취득명세서를 준비합니다.</p>
+<p>환급을 받은 뒤 간이과세로 바뀌거나 폐업하면 일부를 다시 냅니다(8장 5절).</p>
+<h3 id="s23">4. 장비값은 여러 해의 경비입니다</h3>
+<p>오븐과 쇼케이스는 산 해에 모두 경비로 넣지 않고 여러 해로 나눕니다. 음식점 영업 설비는 8년(6~10년에서 고름), 공구와 비품은 5년(4~6년에서 고름)이 기준입니다. 거래 단위로 100만 원 이하인 것은 산 해에 한꺼번에 경비로 넣을 수 있지만, 문을 열 때 한꺼번에 들인 것은 이 방법을 쓸 수 없습니다.</p>
+<p>예시. 1월에 오븐을 부가가치세를 빼고 1,600만 원에 사서 8년 동안 같은 금액으로 나누면 한 해 경비는 200만 원입니다. 7월에 샀다면 첫해는 여섯 달치 100만 원입니다.</p>
+<p>가게를 그만두며 원상복구로 버린 인테리어는 남은 금액을 그해 경비로 넣을 수 있으니 철거 사진과 영수증을 남깁니다.</p>
+<h3 id="s24">5. 기계 투자에 붙는 세액공제</h3>
+<p>새 기계를 사면 투자금액의 일부를 소득세에서 빼 주는 통합투자세액공제가 있습니다. 중소기업의 기본공제율은 2026년 투자분 10%이고, 2027년부터는 1권역 10%, 2권역 11%, 3권역 13%, 4권역 15%입니다.</p>
+<p>국세청은 예전 제도에서 커피머신과 제빙기는 대상, 테이블과 의자는 대상이 아니라고 답했습니다(사전-2016-법령해석법인-0150). 제과점 건물의 인테리어와 조경 공사는 지금 제도에서도 받을 수 없다고 했습니다(서면-2026-소득-1823, 2026.7.8.). 중고 장비도 빠지고, 수도권 과밀억제권역에서는 새로 늘리는 투자가 제한됩니다. 창업감면과는 같은 해에 하나만 고릅니다.</p></section>
+<section class="div" id="vs25"><p class="dn">5장</p><h2 class="dt">매출과 기록: 메뉴를 나누어 적습니다</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="케이크와 커피, 매출 기록" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgdessert5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3A9B5"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgdessert5)"/><circle cx="640" cy="80" r="112" fill="#E8788D" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#E8788D" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#6B3F2E"/><g transform="translate(170 196) scale(1.3)"><ellipse cx="0" cy="-3" rx="42" ry="6" fill="#E9E2D6"/><rect x="-32" y="-30" width="64" height="26" rx="4" fill="#F3D9B1"/><rect x="-32" y="-20" width="64" height="6" fill="#FFF7EC"/><path d="M-32-30v-8q0-6 6-6h52q6 0 6 6v8q-5 9-10 0-5 9-11 0-5 9-11 0-5 9-11 0-5 9-10 0-5 9-11 0z" fill="#F7A8B8"/><path d="M-20-44q0-9 7-9t7 9zM6-44q0-9 7-9t7 9z" fill="#FFF7EC"/><circle cx="-13" cy="-55" r="5" fill="#D9364A"/><circle cx="13" cy="-55" r="5" fill="#D9364A"/><rect x="-1.5" y="-66" width="3" height="22" fill="#7FB3C8"/><path d="M0-76q6 7 0 11q-6-4 0-11z" fill="#F7C548"/></g><g transform="translate(400 196) scale(1.3)"><path d="M-24-52h42l-4 50h-34z" fill="#fff"/><rect x="-27" y="-60" width="48" height="9" rx="3" fill="#8A5A3B"/><path d="M-22-38h38l-1.4 18h-35z" fill="#C97B3A"/><path d="M-10-68q-5-6 0-12M4-68q-5-6 0-12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g transform="translate(630 196) scale(1.3)"><path d="M-24-84h48v82l-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5z" fill="#fff"/><path d="M-16-72h32M-16-60h22M-16-50h32M-16-40h18M-16-30h32" stroke="#AEB6B0" stroke-width="3" fill="none"/><path d="M2-18h14" stroke="#C4993C" stroke-width="5"/></g></svg></figure><ol class="dl"><li><a href="#s26">1. 세트 메뉴 나누기</a></li><li><a href="#s27">2. 예약 케이크의 예약금</a></li><li><a href="#s28">3. 카드, 현금, 배달앱</a></li><li><a href="#s29">4. 팔지 못한 케이크</a></li><li><a href="#s30">5. 세 자료를 맞추기</a></li></ol></section><section class="ch" id="c5"><h2 id="s25">5장 매출과 기록: 메뉴를 나누어 적습니다</h2>
+<p>디저트카페는 한 상에 케이크와 커피가 함께 오릅니다. 부가가치세만 보면 나눌 필요가 없지만, 창업감면과 장부 기준 때문에 처음부터 나누어 적는 편이 좋습니다.</p>
+<h3 id="s26">1. 세트 메뉴 나누기</h3>
+<p>예시. 케이크 8,000원과 커피 5,000원을 따로 사면 13,000원인데 세트로 11,700원에 팝니다. 낱개 가격의 비율로 나누면 케이크는 11,700원 × 8,000/13,000 = 7,200원, 커피는 11,700원 × 5,000/13,000 = 4,500원입니다.</p>
+<p>포스에 세트를 한 품목으로 넣지 말고 두 품목으로 나누어 찍히게 설정합니다. 나중에 한꺼번에 나누려면 세트가 몇 개 팔렸는지부터 찾아야 합니다.</p>
+<h3 id="s27">2. 예약 케이크의 예약금</h3>
+<p>케이크는 손님에게 건넨 날이 매출 날짜입니다. 12월 20일에 예약금 2만 원을 받고 이듬해 1월 3일에 케이크를 건네면 원칙은 1월 매출입니다. 다만 예약금을 받으면서 카드전표나 현금영수증을 발급했다면 그 금액은 받은 날의 매출이 됩니다(부가가치세법 제17조).</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">상황</th><th class="nw">매출로 잡는 때</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>예약금을 받고 영수증은 발급하지 않음</td><td>케이크를 건넨 날 전부</td>
+</tr>
+<tr class="even">
+<td>예약금을 카드로 결제</td><td>예약금은 결제한 날, 나머지는 건넨 날</td>
+</tr>
+<tr class="odd">
+<td>손님이 취소해 예약금을 돌려줌</td><td>매출이 아님. 카드 취소 기록을 남김</td>
+</tr>
+<tr class="even">
+<td>약속을 어겨 위약금으로 가짐</td><td>케이크 값은 아니지만 소득세 수입에는 넣음</td>
+</tr>
+</tbody>
+</table></div>
+<p>상품권이나 선불 충전금도 팔 때가 아니라 손님이 케이크로 바꿔 갈 때 매출이 됩니다.</p>
+<h3 id="s28">3. 카드, 현금, 배달앱</h3>
+<p>카드와 현금영수증 매출은 신고할 때 1.3%를 부가가치세에서 뺍니다. 한 해 1,000만 원까지이고, 낼 세금보다 많이 빼 주지는 않습니다(2027년 12월 31일까지). 직전 연도 공급가액이 10억 원을 넘은 사업장은 받지 못합니다.</p>
+<p>제과점과 커피전문점은 현금영수증 의무발행 업종이 아닙니다. 손님이 요청하면 발급합니다. 다만 행사장에 나가 음식을 차리는 출장 음식 서비스업은 10만 원 이상이면 요청이 없어도 발급해야 합니다.</p>
+<p>배달앱 매출은 통장에 들어온 돈이 아니라 손님이 낸 금액 전부입니다. 수수료와 배달비는 세금계산서를 받아 경비로 따로 넣습니다.</p>
+<h3 id="s29">4. 팔지 못한 케이크</h3>
+<p>디저트는 하루 이틀이면 상품 가치가 떨어집니다. 남은 것을 어떻게 했는지에 따라 세금이 다릅니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">남은 디저트</th><th class="nw">처리</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>버림</td><td>폐기 기록을 남기면 재료값이 그대로 경비</td>
+</tr>
+<tr class="even">
+<td>사장과 가족이 가져감</td><td>판 것으로 보아 부가가치세와 수입에 넣음</td>
+</tr>
+<tr class="odd">
+<td>직원 생일에 줌</td><td>한 사람당 한 해 10만 원까지 부가가치세 없음</td>
+</tr>
+<tr class="even">
+<td>손님에게 한 조각 덤으로 줌</td><td>케이크 값에 들어 있는 것으로 봄</td>
+</tr>
+<tr class="odd">
+<td>새 메뉴를 여러 손님에게 시식용으로 냄</td><td>홍보에 쓴 것이라 매출이 아니고 재료값은 경비</td>
+</tr>
+</tbody>
+</table></div>
+<p>폐기 기록은 거창하지 않아도 됩니다. 마감할 때 버리는 쟁반을 사진으로 찍고 품목과 개수를 생산일지에 적습니다. 재료 매입은 많은데 매출이 적으면 세무서는 매출을 빠뜨렸는지부터 묻습니다. 그때 답이 되는 것이 폐기 기록입니다.</p>
+<h3 id="s30">5. 세 자료를 맞추기</h3>
+<p>신고 전에 포스의 결제수단별 합계, 카드사 매출 자료, 통장 입금을 달마다 맞춥니다. 수수료와 입금일 차이 말고 설명되지 않는 금액이 있으면 그달 안에 원인을 찾습니다. 계좌이체로 받은 케이크 예약금이 가장 자주 빠집니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">언제</th><th class="nw">할 일</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">매일 마감</td><td>포스 합계와 현금 맞추기, 폐기한 개수 적기</td>
+</tr>
+<tr class="even">
+<td class="nw">매주</td><td>예약 장부에서 건넨 케이크와 남은 예약금 확인</td>
+</tr>
+<tr class="odd">
+<td class="nw">매달</td><td>빵과 음료 매출 나누기, 배달앱 정산서 내려받기, 재료 계산서 모으기</td>
+</tr>
+<tr class="even">
+<td class="nw">6월 30일, 12월 31일</td><td>밀가루와 버터, 포장재 재고 세기</td>
+</tr>
+</tbody>
+</table></div>
+<p>메뉴판을 바꾼 날에는 포스의 품목 분류도 함께 고칩니다. 새 메뉴가 "기타"로 찍히면 반년 뒤에 빵인지 음료인지 가릴 수 없습니다.</p></section>
+<section class="div" id="vs31"><p class="dn">6장</p><h2 class="dt">택배, 단체 주문, 베이킹 클래스</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="포장 상자와 케이크, 정산서" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgdessert6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3A9B5"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgdessert6)"/><circle cx="640" cy="80" r="112" fill="#E8788D" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#E8788D" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#6B3F2E"/><g transform="translate(170 196) scale(1.3)"><rect x="-34" y="-44" width="68" height="42" rx="3" fill="#F6E7D0"/><path d="M-34-44l10-14h48l10 14z" fill="#EAD2AE"/><rect x="-5" y="-58" width="10" height="56" fill="#E8788D"/><path d="M0-58c-8-16-24-12-20-3 2 6 12 5 20 3zM0-58c8-16 24-12 20-3-2 6-12 5-20 3z" fill="#E8788D"/></g><g transform="translate(400 196) scale(1.3)"><ellipse cx="0" cy="-3" rx="42" ry="6" fill="#E9E2D6"/><rect x="-32" y="-30" width="64" height="26" rx="4" fill="#F3D9B1"/><rect x="-32" y="-20" width="64" height="6" fill="#FFF7EC"/><path d="M-32-30v-8q0-6 6-6h52q6 0 6 6v8q-5 9-10 0-5 9-11 0-5 9-11 0-5 9-11 0-5 9-10 0-5 9-11 0z" fill="#F7A8B8"/><path d="M-20-44q0-9 7-9t7 9zM6-44q0-9 7-9t7 9z" fill="#FFF7EC"/><circle cx="-13" cy="-55" r="5" fill="#D9364A"/><circle cx="13" cy="-55" r="5" fill="#D9364A"/><rect x="-1.5" y="-66" width="3" height="22" fill="#7FB3C8"/><path d="M0-76q6 7 0 11q-6-4 0-11z" fill="#F7C548"/></g><g transform="translate(630 196) scale(1.3)"><path d="M-24-84h48v82l-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5z" fill="#fff"/><path d="M-16-72h32M-16-60h22M-16-50h32M-16-40h18M-16-30h32" stroke="#AEB6B0" stroke-width="3" fill="none"/><path d="M2-18h14" stroke="#C4993C" stroke-width="5"/></g></svg></figure><ol class="dl"><li><a href="#s32">1. 구움과자를 택배로 팔 때</a></li><li><a href="#s33">2. 답례품과 회사 단체 주문</a></li><li><a href="#s34">3. 카페에 위탁해서 팔 때</a></li><li><a href="#s35">4. 베이킹 클래스</a></li></ol></section><section class="ch" id="c6"><h2 id="s31">6장 택배, 단체 주문, 베이킹 클래스</h2>
+<p>매장 밖으로 나가는 매출이 늘면 업종과 증빙이 함께 늘어납니다. 하나씩 붙일 때마다 신고할 곳이 있는지 먼저 봅니다.</p>
+<h3 id="s32">1. 구움과자를 택배로 팔 때</h3>
+<p>온라인으로 주문받아 보내면 통신판매업 신고 대상입니다. 직전 연도 통신판매가 50회 미만이거나 간이과세자이면 신고하지 않아도 됩니다(공정거래위원회고시 제2022-4호). 사업자등록에는 전자상거래 소매업을 더합니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">받은 돈</th><th class="nw">매출에 넣는 금액</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>과자 20,000원에 배송비 3,000원을 따로 받음</td><td class="nw">23,000원</td>
+</tr>
+<tr class="even">
+<td>무료배송 23,000원</td><td class="nw">23,000원</td>
+</tr>
+<tr class="odd">
+<td>플랫폼이 수수료를 빼고 입금</td><td class="nw">손님이 낸 금액 전부</td>
+</tr>
+</tbody>
+</table></div>
+<p>택배사에 낸 돈은 경비입니다. 월 정산 세금계산서를 받으면 부가가치세도 공제받습니다. 제과점영업 신고로 택배 판매가 되는지는 구청 위생과에 먼저 묻습니다(1장 3절).</p>
+<h3 id="s33">2. 답례품과 회사 단체 주문</h3>
+<p>손님이 사업자등록증을 보이며 세금계산서를 달라고 하면 발급해야 합니다. 카드로 결제했다면 카드전표가 증빙이므로 세금계산서를 또 발급하지 않습니다.</p>
+<p>다른 카페에 케이크를 꾸준히 납품하면 도매나 제조입니다. 거래처마다 달마다 모아 말일자로 세금계산서를 발급하고 다음 달 10일까지 보냅니다. 도매를 함께 하면 간이과세를 할 수 없으니, 납품을 시작하기 전에 과세유형을 다시 봅니다.</p>
+<h3 id="s34">3. 카페에 위탁해서 팔 때</h3>
+<p>다른 가게 진열장에 내 쿠키를 맡기고 팔린 만큼 정산받는 방식이라면, 맡긴 날이 아니라 그 가게가 손님에게 판 날이 내 매출 날짜입니다. 수수료 30%를 빼고 받더라도 매출은 손님이 낸 금액 전부이고, 30%는 세금계산서를 받아 경비로 넣습니다.</p>
+<p>계약서에는 누가 재고를 책임지는지, 팔리지 않은 것을 언제 돌려받는지를 적습니다. 그 가게가 사 가서 되파는 방식이라면 건넨 날이 매출입니다.</p>
+<h3 id="s35">4. 베이킹 클래스</h3>
+<p>매장에서 여는 원데이 클래스의 수강료에는 부가가치세가 붙습니다. 교육이라고 해서 모두 면세는 아닙니다. 관청에 인가나 허가를 받거나 등록·신고한 학원 같은 곳의 교육만 면세입니다.</p>
+<p>클래스를 계속 연다면 그 외 기타 교육기관 같은 업종을 더합니다. 이 업종은 현금영수증 의무발행 대상이라, 10만 원 이상을 계좌이체나 현금으로 받으면 손님이 요청하지 않아도 5일 안에 발급합니다. 수강료에 든 재료비도 나누지 않고 전부 매출입니다.</p>
+<p>외부 강사를 부르면 강사료에서 2026년 지급분은 3.3%, 2027년 1월 1일 지급분부터 2.2%를 떼고 신고합니다.</p></section>
+<section class="div" id="vs36"><p class="dn">7장</p><h2 class="dt">제빵사와 주말 아르바이트</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="오븐과 커피, 근로계약서" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgdessert7" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3A9B5"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgdessert7)"/><circle cx="640" cy="80" r="112" fill="#E8788D" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#E8788D" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#6B3F2E"/><g transform="translate(170 196) scale(1.3)"><rect x="-38" y="-74" width="76" height="72" rx="6" fill="#5B6770"/><rect x="-38" y="-74" width="76" height="16" rx="6" fill="#7B8A94"/><circle cx="-26" cy="-66" r="3.5" fill="#F7C548"/><circle cx="-14" cy="-66" r="3.5" fill="#EFEFEF"/><rect x="6" y="-69" width="24" height="6" rx="2" fill="#2F3A41"/><rect x="-30" y="-52" width="60" height="40" rx="4" fill="#2F3A41"/><rect x="-26" y="-48" width="52" height="32" rx="3" fill="#F2A65A" opacity=".55"/><path d="M-20-20q0-12 10-12t10 12zM2-20q0-12 9-12t9 12z" fill="#C97B3A"/><rect x="-28" y="-20" width="56" height="3" fill="#B9C2C8"/><rect x="-24" y="-8" width="48" height="4" rx="2" fill="#B9C2C8"/></g><g transform="translate(400 196) scale(1.3)"><path d="M-24-52h42l-4 50h-34z" fill="#fff"/><rect x="-27" y="-60" width="48" height="9" rx="3" fill="#8A5A3B"/><path d="M-22-38h38l-1.4 18h-35z" fill="#C97B3A"/><path d="M-10-68q-5-6 0-12M4-68q-5-6 0-12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></g><g transform="translate(630 196) scale(1.3)"><rect x="-28" y="-86" width="56" height="84" rx="4" fill="#fff"/><rect x="-18" y="-76" width="36" height="6" rx="2" fill="#2C5040"/><path d="M-18-62h36M-18-53h36M-18-44h28M-18-35h36" stroke="#B9C2BB" stroke-width="3"/><circle cx="12" cy="-18" r="11" fill="none" stroke="#D9364A" stroke-width="3"/><path d="M6.500-18l4 4 7-8" stroke="#D9364A" stroke-width="2.5" fill="none"/></g></svg></figure><ol class="dl"><li><a href="#s37">1. 어떤 사람으로 신고하나</a></li><li><a href="#s38">2. 급여 정하기</a></li><li><a href="#s39">3. 신고 일정</a></li><li><a href="#s40">4. 보험료 지원과 고용 세액공제</a></li><li><a href="#s41">5. 가족이 도울 때</a></li></ol></section><section class="ch" id="c7"><h2 id="s36">7장 제빵사와 주말 아르바이트</h2>
+<p>새벽 반죽과 주말 피크를 혼자 감당하기는 어렵습니다. 하루를 쓰더라도 계약서와 신고는 빠뜨리지 않습니다.</p>
+<h3 id="s37">1. 어떤 사람으로 신고하나</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">일하는 방식</th><th class="nw">떼는 세금</th><th class="nw">준비할 것</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>시간을 정해 일하는 제빵사, 홀 직원</td><td>근로소득세</td><td class="nw">근로계약서, 급여 이체</td>
+</tr>
+<tr class="even">
+<td>하루나 며칠 일하는 사람</td><td>일당 15만 원을 넘는 부분의 6%에서 55%를 깎음</td><td class="nw">일용직 지급명세서</td>
+</tr>
+<tr class="odd">
+<td>클래스 한 번마다 받는 외부 강사</td><td>2027년 지급분부터 2.2%</td><td class="nw">계약서, 간이지급명세서</td>
+</tr>
+</tbody>
+</table></div>
+<p>정해진 시간에 나와 사장의 지시로 빵을 굽는 사람을 프리랜서로 신고하면, 나중에 근로자로 판단되어 4대보험료와 퇴직금을 한꺼번에 낼 수 있습니다.</p>
+<h3 id="s38">2. 급여 정하기</h3>
+<p>2027년 최저임금은 시간당 10,700원입니다. 일주일에 15시간 이상 일하기로 했으면 주휴수당을 더합니다.</p>
+<p>예시. 금·토·일 하루 8시간씩 한 주 24시간 일하는 아르바이트의 주휴시간은 24시간 ÷ 40시간 × 8시간 = 4.8시간입니다. 한 주 급여는 (24시간 + 4.8시간) × 10,700원 = 30만 8,160원 이상이어야 합니다.</p>
+<p>1년 이상, 일주일 15시간 이상 일한 사람에게는 퇴직금을 줍니다. 새벽 근무가 밤 10시부터 오전 6시 사이에 걸리면 직원 5명 이상 매장은 야간 가산수당을 더합니다.</p>
+<h3 id="s39">3. 신고 일정</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">할 일</th><th class="nw">기한</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">급여에서 뗀 세금</td><td>다음 달 10일</td>
+</tr>
+<tr class="even">
+<td class="nw">일용직 지급명세서</td><td>다음 달 말일</td>
+</tr>
+<tr class="odd">
+<td class="nw">직원 급여 간이지급명세서</td><td>2027년 지급분부터 다음 달 말일</td>
+</tr>
+<tr class="even">
+<td class="nw">외부 강사 간이지급명세서</td><td>다음 달 말일</td>
+</tr>
+<tr class="odd">
+<td class="nw">4대보험 취득 신고</td><td>건강보험은 14일 안, 나머지는 다음 달 15일</td>
+</tr>
+</tbody>
+</table></div>
+<p>산재보험은 하루만 일해도 듭니다. 한 달 60시간 미만이면 국민연금과 건강보험은 대개 빠집니다. 고용보험은 2027년부터 한 달 보수가 80만 원 이상이면 들고, 그보다 적어도 3개월 이상 계속 일하거나 일용직이면 듭니다.</p>
+<h3 id="s40">4. 보험료 지원과 고용 세액공제</h3>
+<p>직원 10명 미만 사업장은 두루누리 사업으로 새로 가입하는 저임금 직원의 보험료 일부를 지원받습니다. 2027년 고용보험은 60%입니다(고용노동부고시 제2026-93호). 국민연금도 공단이 2027년 지원율을 60%로 안내했습니다. 보수 기준과 신청은 근로복지공단과 국민연금공단에서 봅니다.</p>
+<p>상시근로자가 지난해보다 늘면 통합고용세액공제를 봅니다. 중소기업이 2026년부터 2028년까지 늘린 한 명당 금액입니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">늘어난 직원</th><th class="nw">1년차</th><th class="nw">2년차</th><th class="nw">3년차</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">청년 등, 수도권</td><td class="nw">700만 원</td><td class="nw">1,600만 원</td><td class="nw">1,700만 원</td>
+</tr>
+<tr class="even">
+<td class="nw">청년 등, 수도권 밖</td><td class="nw">1,000만 원</td><td class="nw">1,900만 원</td><td class="nw">2,000만 원</td>
+</tr>
+<tr class="odd">
+<td class="nw">그 밖, 수도권</td><td class="nw">400만 원</td><td class="nw">900만 원</td><td class="nw">1,000만 원</td>
+</tr>
+<tr class="even">
+<td class="nw">그 밖, 수도권 밖</td><td class="nw">700만 원</td><td class="nw">1,200만 원</td><td class="nw">1,300만 원</td>
+</tr>
+</tbody>
+</table></div>
+<p>일한 기간이 아직 1년이 안 된 사람과 한 달 60시간 미만으로 일하는 사람은 인원에 넣지 않습니다. 배우자와 자녀도 빠집니다. 2025년 이후 창업한 매장은 창업감면을 받는 해에 이 공제를 함께 받을 수 없으니(조세특례제한법 제127조제4항) 두 금액을 계산해 큰 쪽을 고릅니다.</p>
+<h3 id="s41">5. 가족이 도울 때</h3>
+<p>배우자나 자녀가 실제로 일하면 급여가 경비가 됩니다. 다른 직원과 비슷한 시급으로 계산해 계좌로 보내고 근무표를 남깁니다. 이름만 올린 급여는 경비에서 빠지고 가산세가 붙습니다.</p></section>
+<section class="div" id="vs42"><p class="dn">8장</p><h2 class="dt">종합소득세, 문 닫을 때, 세무조사</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="신고 서류와 케이크" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgdessert8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3A9B5"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgdessert8)"/><circle cx="640" cy="80" r="112" fill="#E8788D" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#E8788D" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#6B3F2E"/><g transform="translate(170 196) scale(1.3)"><path d="M-24-84h48v82l-6-5-6 5-6-5-6 5-6-5-6 5-6-5-6 5z" fill="#fff"/><path d="M-16-72h32M-16-60h22M-16-50h32M-16-40h18M-16-30h32" stroke="#AEB6B0" stroke-width="3" fill="none"/><path d="M2-18h14" stroke="#C4993C" stroke-width="5"/></g><g transform="translate(400 196) scale(1.3)"><rect x="-28" y="-86" width="56" height="84" rx="4" fill="#fff"/><rect x="-18" y="-76" width="36" height="6" rx="2" fill="#2C5040"/><path d="M-18-62h36M-18-53h36M-18-44h28M-18-35h36" stroke="#B9C2BB" stroke-width="3"/><circle cx="12" cy="-18" r="11" fill="none" stroke="#D9364A" stroke-width="3"/><path d="M6.500-18l4 4 7-8" stroke="#D9364A" stroke-width="2.5" fill="none"/></g><g transform="translate(630 196) scale(1.3)"><ellipse cx="0" cy="-3" rx="42" ry="6" fill="#E9E2D6"/><rect x="-32" y="-30" width="64" height="26" rx="4" fill="#F3D9B1"/><rect x="-32" y="-20" width="64" height="6" fill="#FFF7EC"/><path d="M-32-30v-8q0-6 6-6h52q6 0 6 6v8q-5 9-10 0-5 9-11 0-5 9-11 0-5 9-11 0-5 9-10 0-5 9-11 0z" fill="#F7A8B8"/><path d="M-20-44q0-9 7-9t7 9zM6-44q0-9 7-9t7 9z" fill="#FFF7EC"/><circle cx="-13" cy="-55" r="5" fill="#D9364A"/><circle cx="13" cy="-55" r="5" fill="#D9364A"/><rect x="-1.5" y="-66" width="3" height="22" fill="#7FB3C8"/><path d="M0-76q6 7 0 11q-6-4 0-11z" fill="#F7C548"/></g></svg></figure><ol class="dl"><li><a href="#s43">1. 장부와 성실신고 기준</a></li><li><a href="#s44">2. 놓치기 쉬운 경비</a></li><li><a href="#s45">3. 신고 일정과 세율</a></li><li><a href="#s46">4. 매장을 넘길 때</a></li><li><a href="#s47">5. 문을 닫을 때</a></li><li><a href="#s48">6. 세무서가 자주 묻는 것</a></li></ol></section><section class="ch" id="c8"><h2 id="s42">8장 종합소득세, 문 닫을 때, 세무조사</h2>
+<p>5월에는 한 해의 매출과 경비를 모아 종합소득세를 냅니다. 디저트카페는 빵과 커피, 온라인 판매가 섞여 있어 업종별 기준을 먼저 봅니다.</p>
+<h3 id="s43">1. 장부와 성실신고 기준</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">업종</th><th class="nw">복식부기(직전 해 수입)</th><th class="nw">성실신고(그해 수입)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>제과점, 커피전문점, 빵 제조</td><td class="nw">1억 5천만 원 이상</td><td class="nw">7억 5천만 원 이상</td>
+</tr>
+<tr class="even">
+<td>온라인 판매, 소매</td><td class="nw">3억 원 이상</td><td class="nw">15억 원 이상</td>
+</tr>
+<tr class="odd">
+<td>베이킹 클래스</td><td class="nw">7,500만 원 이상</td><td class="nw">5억 원 이상</td>
+</tr>
+</tbody>
+</table></div>
+<p>여러 업종을 하면 매출이 가장 큰 업종을 기준으로 나머지를 환산해 더합니다. 장부를 쓰지 않으면 나라가 정한 경비율로 소득을 계산합니다.</p>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">업종(2025년 귀속)</th><th class="nw">코드</th><th class="nw">단순경비율</th><th class="nw">기준경비율</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">제과점업</td><td class="nw">552301</td><td class="nw">89.9%</td><td class="nw">10.6%</td>
+</tr>
+<tr class="even">
+<td class="nw">커피 전문점</td><td class="nw">552303</td><td class="nw">87.5%</td><td class="nw">15.1%</td>
+</tr>
+<tr class="odd">
+<td class="nw">빵류 제조업</td><td class="nw">154104</td><td class="nw">90.2%</td><td class="nw">13.8%</td>
+</tr>
+<tr class="even">
+<td class="nw">전자상거래 소매업</td><td class="nw">525101</td><td class="nw">86.0%</td><td class="nw">11.4%</td>
+</tr>
+</tbody>
+</table></div>
+<p>제과점의 기준경비율이 10.6%라는 것은 재료비, 임차료, 인건비 말고는 매출의 10.6%만 경비로 쳐 준다는 뜻입니다. 오븐과 인테리어가 많은 첫해에는 장부를 쓰는 편이 대개 낫습니다. 첫해 적자는 장부를 써야 15년 동안 넘겨 쓸 수 있습니다. 2026년 귀속 경비율은 2027년 신고 전에 새로 고시됩니다.</p>
+<h3 id="s44">2. 놓치기 쉬운 경비</h3>
+<ul>
+<li>시제품을 만들며 쓴 재료와 제과 수업료. 메뉴 개발 기록과 함께 남김</li>
+<li>포장 상자, 리본, 초, 쇼핑백, 스티커</li>
+<li>오븐 수리, 가스·전기 증설 공사</li>
+<li>위생교육비, 보건증 발급비, 화재보험료</li>
+<li>배달앱 수수료, 포스 사용료, 사진 촬영비</li>
+</ul>
+<p>사장 본인의 소득세, 과태료, 가족 생활비는 경비가 아닙니다. 승용차는 부가가치세 공제가 안 되고, 케이크 배달용 화물차와 경차는 됩니다.</p>
+<h3 id="s45">3. 신고 일정과 세율</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">과세표준</th><th class="nw">세율</th><th class="nw">누진공제</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">1,400만 원 이하</td><td class="nw">6%</td><td class="nw">없음</td>
+</tr>
+<tr class="even">
+<td class="nw">5,000만 원 이하</td><td class="nw">15%</td><td class="nw">126만 원</td>
+</tr>
+<tr class="odd">
+<td class="nw">8,800만 원 이하</td><td class="nw">24%</td><td class="nw">576만 원</td>
+</tr>
+<tr class="even">
+<td class="nw">1억 5천만 원 이하</td><td class="nw">35%</td><td class="nw">1,544만 원</td>
+</tr>
+<tr class="odd">
+<td class="nw">3억 원 이하</td><td class="nw">38%</td><td class="nw">1,994만 원</td>
+</tr>
+<tr class="even">
+<td class="nw">5억 원 이하</td><td class="nw">40%</td><td class="nw">2,594만 원</td>
+</tr>
+<tr class="odd">
+<td class="nw">10억 원 이하</td><td class="nw">42%</td><td class="nw">3,594만 원</td>
+</tr>
+<tr class="even">
+<td class="nw">10억 원 초과</td><td class="nw">45%</td><td class="nw">6,594만 원</td>
+</tr>
+</tbody>
+</table></div>
+<p>세액의 10%를 지방소득세로 더 냅니다. 11월에는 지난해 세금의 절반을 중간예납으로 내고, 4월과 10월에는 부가가치세 예정고지분을 냅니다. 고지 금액이 50만 원 미만이면 고지서가 나오지 않습니다.</p>
+<p>중소기업 특별세액감면 목록에는 음식점업이 없어 제과점과 카페는 받을 수 없습니다. 납품용 빵을 만드는 제조업 소득과 온라인 판매 같은 소매업 소득은 따로 볼 수 있으니 소득을 나누어 둡니다.</p>
+<h3 id="s46">4. 매장을 넘길 때</h3>
+<p>직원과 시설, 거래처까지 통째로 넘기면 사업양도라 부가가치세를 붙이지 않습니다. 시설만 골라 팔면 10%를 붙입니다. 권리금은 주는 쪽이 8.8%를 떼고 신고하고, 받는 쪽은 다음 해 5월 종합소득세에 넣습니다. 영업신고는 넘겨받은 사람이 1개월 안에 지위승계를 신고합니다(식품위생법 제39조제3항).</p>
+<h3 id="s47">5. 문을 닫을 때</h3>
+<p>폐업한 달의 다음 달 25일까지 부가가치세를 신고합니다. 공제받은 오븐과 재료가 남아 있으면 스스로에게 판 것으로 보아 세금이 붙습니다.</p>
+<p>예시. 2027년 2월에 2,000만 원(부가가치세 제외)에 산 오븐이 남은 채 2028년 3월에 문을 닫습니다. 과세기간이 두 번 지났으니 2,000만 원 × (1 - 25% × 2) = 1,000만 원의 10%인 100만 원을 냅니다. 네 번 지나면 0원입니다. 폐업 전에 팔아 세금계산서를 발급하는 길과 견주어 봅니다.</p>
+<h3 id="s48">6. 세무서가 자주 묻는 것</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">물음</th><th class="nw">준비할 답</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>빵을 정말 직접 만들었나</td><td>작업장 사진, 생산일지, 재료 계산서</td>
+</tr>
+<tr class="even">
+<td>재료에 비해 매출이 적다</td><td>폐기 기록, 시제품 기록</td>
+</tr>
+<tr class="odd">
+<td>통장 입금이 신고 매출보다 많다</td><td>예약금, 가족 이체, 대출금 구분표</td>
+</tr>
+<tr class="even">
+<td>가족 급여가 진짜인가</td><td>근무표, 이체 내역, 맡은 일</td>
+</tr>
+<tr class="odd">
+<td>의제매입이 많다</td><td>면세 재료만 모은 계산서와 영수증</td>
+</tr>
+</tbody>
+</table></div>
+<p>감면받은 세금을 나중에 돌려주면 가산세와 이자 성격의 세금까지 함께 냅니다. 자신이 없는 해에는 감면 없이 신고한 뒤, 자료를 갖추어 5년 안에 경정청구하는 방법도 있습니다.</p></section>
+<section class="div" id="vs49"><p class="dn">부록</p><h2 class="dt">자주 묻는 질문과 용어 풀이</h2><figure class="banner"><svg viewBox="0 0 800 230" role="img" aria-label="케이크와 빵, 선물 상자" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="lgdessert9" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3A9B5"/><stop offset="1" stop-color="#FFF1DF"/></linearGradient></defs><rect width="800" height="230" rx="14" fill="url(#lgdessert9)"/><circle cx="640" cy="80" r="112" fill="#E8788D" opacity=".14"/><circle cx="640" cy="80" r="66" fill="#E8788D" opacity=".16"/><path d="M0 196h800v20a14 14 0 0 1-14 14h-772a14 14 0 0 1-14-14z" fill="#6B3F2E"/><g transform="translate(170 196) scale(1.3)"><ellipse cx="0" cy="-3" rx="42" ry="6" fill="#E9E2D6"/><rect x="-32" y="-30" width="64" height="26" rx="4" fill="#F3D9B1"/><rect x="-32" y="-20" width="64" height="6" fill="#FFF7EC"/><path d="M-32-30v-8q0-6 6-6h52q6 0 6 6v8q-5 9-10 0-5 9-11 0-5 9-11 0-5 9-11 0-5 9-10 0-5 9-11 0z" fill="#F7A8B8"/><path d="M-20-44q0-9 7-9t7 9zM6-44q0-9 7-9t7 9z" fill="#FFF7EC"/><circle cx="-13" cy="-55" r="5" fill="#D9364A"/><circle cx="13" cy="-55" r="5" fill="#D9364A"/><rect x="-1.5" y="-66" width="3" height="22" fill="#7FB3C8"/><path d="M0-76q6 7 0 11q-6-4 0-11z" fill="#F7C548"/></g><g transform="translate(400 196) scale(1.3)"><path d="M-36-4q-6-16 4-24-2-14 14-16 18-8 36 0 16 2 14 16 10 8 4 24z" fill="#C97B3A"/><path d="M-30-8q-3-12 5-17 0-11 12-12 13-6 26 0 12 1 12 12 8 5 5 17z" fill="#E6A866"/><path d="M-14-32l7 12M0-35l6 13M13-32l6 11" stroke="#C97B3A" stroke-width="3.5" stroke-linecap="round" fill="none"/></g><g transform="translate(630 196) scale(1.3)"><rect x="-34" y="-44" width="68" height="42" rx="3" fill="#F6E7D0"/><path d="M-34-44l10-14h48l10 14z" fill="#EAD2AE"/><rect x="-5" y="-58" width="10" height="56" fill="#E8788D"/><path d="M0-58c-8-16-24-12-20-3 2 6 12 5 20 3zM0-58c8-16 24-12 20-3-2 6-12 5-20 3z" fill="#E8788D"/></g></svg></figure><ol class="dl"><li><a href="#s50">1. 자주 묻는 질문</a></li><li><a href="#s51">2. 용어 풀이</a></li><li><a href="#s52">3. 상담 전에 챙길 서류</a></li></ol></section><section class="ch" id="c9"><h2 id="s49">부록 자주 묻는 질문과 용어 풀이</h2>
+<h3 id="s50">1. 자주 묻는 질문</h3>
+<p><strong>커피전문점으로 등록했는데 케이크를 직접 굽습니다. 감면을 받을 수 있나요?</strong> 처음부터 직접 만들어 팔았다면 실제로 한 일로 따져 볼 수 있지만, 등록 업종이 다르면 설명할 자료가 더 필요합니다. 커피전문점을 하다가 나중에 굽기 시작했다면 업종을 더한 것이라 창업이 아닙니다(1장 4절, 2장 5절).</p>
+<p><strong>냉동생지를 쓰면 무조건 감면이 안 되나요?</strong> 무조건은 아니지만 굽기만 한다면 어렵습니다. 속을 만들고 성형하고 장식하는 일이 얼마나 되는지, 그 메뉴의 매출이 얼마인지를 보입니다(2장 3절).</p>
+<p><strong>케이크도 빵처럼 면세인가요?</strong> 아닙니다. 밀가루와 달걀은 면세지만 만들어 파는 케이크와 빵은 과세입니다(3장).</p>
+<p><strong>밀가루를 마트에서 카드로 샀습니다. 공제되나요?</strong> 일반과세자라면 됩니다. 면세 금액이 따로 찍힌 영수증을 보관합니다(3장 4절).</p>
+<p><strong>간이과세자도 밀가루 공제를 받나요?</strong> 받지 못합니다. 의제매입세액공제는 일반과세자의 제도입니다(3장 2절).</p>
+<p><strong>인스타그램으로 주문받고 계좌이체로 받습니다. 신고해야 하나요?</strong> 해야 합니다. 계좌이체도 현금 매출입니다. 거래 횟수에 따라 통신판매업 신고도 봅니다(6장 1절).</p>
+<p><strong>집에서 구워 팔아도 되나요?</strong> 식품위생법의 시설 기준을 갖추어 영업신고를 해야 합니다. 신고 없이 팔면 세금 이전에 식품위생법 위반이 됩니다(1장 3절).</p>
+<p><strong>크리스마스 케이크 예약금을 12월에 받았습니다. 어느 해 매출인가요?</strong> 12월 안에 케이크를 건넸다면 그해 매출입니다. 이듬해에 건넨다면 영수증을 언제 발급했는지를 봅니다(5장 2절).</p>
+<h3 id="s51">2. 용어 풀이</h3>
+<div class="scroll"><table>
+<thead>
+<tr class="header">
+<th class="nw">용어</th><th class="nw">뜻</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="nw">제과점업</td><td>빵, 과자, 케이크를 만들어 매장에서 파는 업종. 분류에서는 음식점업에 들어감</td>
+</tr>
+<tr class="even">
+<td class="nw">의제매입세액공제</td><td>면세 재료를 산 값의 일부를 낸 부가가치세로 쳐서 빼 주는 제도</td>
+</tr>
+<tr class="odd">
+<td class="nw">간이과세자</td><td>한 해 매출 1억 400만 원 미만의 개인 가운데 업종별 비율로 간단히 부가가치세를 내는 사람</td>
+</tr>
+<tr class="even">
+<td class="nw">조기환급</td><td>장비를 산 경우 등에 부가가치세를 빨리 돌려받는 신고</td>
+</tr>
+<tr class="odd">
+<td class="nw">감가상각</td><td>오래 쓰는 장비값을 쓰는 기간에 나누어 경비로 넣는 것</td>
+</tr>
+<tr class="even">
+<td class="nw">최저한세</td><td>감면을 많이 받아도 꼭 내야 하는 최소한의 세금</td>
+</tr>
+<tr class="odd">
+<td class="nw">공급가액</td><td>부가가치세를 뺀 판매금액</td>
+</tr>
+<tr class="even">
+<td class="nw">공급대가</td><td>부가가치세를 넣은 판매금액</td>
+</tr>
+<tr class="odd">
+<td class="nw">위탁판매</td><td>남의 가게에 맡기고 팔린 만큼 정산받는 방식</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="s52">3. 상담 전에 챙길 서류</h3>
+<ul>
+<li>사업자등록증, 영업신고증, 임대차계약서</li>
+<li>메뉴판과 포스의 메뉴별·결제수단별 매출</li>
+<li>오븐, 쇼케이스, 인테리어의 견적서와 세금계산서</li>
+<li>밀가루, 달걀, 우유, 과일의 계산서와 영수증</li>
+<li>생산일지와 폐기 기록, 작업장 사진</li>
+<li>배달앱과 쇼핑몰의 월별 정산서</li>
+<li>예약금과 상품권 장부</li>
+<li>근로계약서, 급여 이체 내역, 근무표</li>
+</ul></section>
+</main>
+<p class="end">이 책은 2026년 12월 현재 법령을 기준으로 디저트카페와 베이커리 세금을 쉽게 안내하려고 만든 자료입니다. 매장마다 사정이 다르니 실제 신고 전에는 전문가와 상담하세요. 하나 더 세무회계 · 평일 09:00 – 18:00 · 전화 02-430-3251 · 팩스 02-6455-3271 · semusatax.vercel.app</p>
+</div>
+</body>
+</html>
