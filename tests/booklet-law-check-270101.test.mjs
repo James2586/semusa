@@ -70,8 +70,23 @@ test("정독 4차: 전문직·프리랜서·여행사·포워딩·출판사 — 
     assert.ok(html(k).includes("청년이 아니어도 2026년에 창업했고"), k);
   }
   assert.ok(html("travel").includes("여행사업은 현금영수증 의무발행 업종"));
+  assert.ok(html("youtuber").includes("그해 매출 50억 원 이하라"));
+  for (const k of ["academy", "clinic", "dental", "kmed"]) assert.ok(html(k).includes("평균매출액 15억 원 이하"), k);
   const pub = html("publish");
   assert.ok(pub.includes("10%(2027년부터 15%)"));
   assert.ok(pub.includes("법인세법 시행령 제68조제1항제1호 단서"));
   assert.equal(pub.split("8.8%(지급액 기준)").length, 2);
+});
+
+test("정독 4차: 비상장주식 — 2027년 자기주식 의제배당·소각 의무·가업상속 추징 100%·부동산 많은 회사 주식", () => {
+  const s = html("stock");
+  for (const w of ["단순 매매로 보면 양도소득세입니다", "기간에 따라 정한 비율만큼을 다시 과세"]) assert.ok(!s.includes(w), w);
+  for (const w of ["소득세법 제17조제2항제1호의2", "상법 제341조의4", "상속세 및 증여세법 시행령 제15조제15항", "소득세법 제94조제1항제4호", "소득세법 제97조의2제1항", "65세 이전에 돌아가셨거나"]) assert.ok(s.includes(w), w);
+});
+
+test("정독 4차: 보유세 — 재산세 특례세율 2029년 연장·납부유예 소득 기준·법인 땅 5%, 특정법인 사례 합산", () => {
+  const h = html("holding");
+  for (const w of ["상임위원회", "재산세는 바뀐 법률이 없습니다", "2026년 12월 28일까지 성립한", "특례세율을 2027년에도 쓸지"]) assert.ok(!h.includes(w), w);
+  for (const w of ["2029년 12월 31일까지 성립한 재산세에 적용", "226만 8천 원", "총급여가 8천만 원 이하", "2% 이상 5% 미만", "국토교통부장관에게 이의신청합니다"]) assert.ok(h.includes(w), w);
+  assert.ok(html("corpcase").includes("아버지와 어머니는 한 사람으로 봅니다"));
 });
