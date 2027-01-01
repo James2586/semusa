@@ -23,8 +23,8 @@ function check(h) {
   assert.ok(h.includes("<p>https://semusatax.vercel.app/booklet/lawlookup</p>"));
   // 틀로 쓴 주류 책자 글이 남지 않음
   assert.ok(!/주류|liquor|명의신탁|가지급금|사내근로복지기금/.test(h));
-  // 법제처 안내 원문(2026-12-29): 커넥터 주소·API 191건·도구 38개
-  assert.ok(h.includes("https://<wbr>www.law.go.kr/<wbr>lawmcp") && h.includes("191건") && h.includes("38개"));
+  // 법제처 안내 원문(2026-12-29): 커넥터 주소·API 191건·도구 43개(2027-01-01 직접 조회)
+  assert.ok(h.includes("https://<wbr>www.law.go.kr/<wbr>lawmcp") && h.includes("191건") && h.includes("도구 43개"));
 }
 
 test("법령 조회 책자 원본(public/booklet/lawlookup.html)", () => check(readFileSync(SRC, "utf8")));

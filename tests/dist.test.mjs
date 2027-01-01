@@ -447,11 +447,11 @@ test("오시는 길 카카오 지도: 숨긴 칸만 그려 두고 SDK는 보일 
 test("책자 정정(2026-12-14): 소기업 매출 기준이 중소기업기본법 시행령 별표3과 같다", { skip: !has }, () => {
   const read = (n) => readFileSync(join(DIST, "booklet", `${n}.html`), "utf8");
   assert.doesNotMatch(read("clinic"), /연 매출 10억 원 (이하|초과)/);
-  assert.match(read("clinic"), /소기업\(보건업은 연 매출 15억 원 이하\)/);
+  assert.match(read("clinic"), /소기업\(보건업은 평균매출액 15억 원 이하\)/);
   assert.doesNotMatch(read("pharmacy"), /연 매출 50억 원 이하/);
   assert.match(read("pharmacy"), /연 매출 60억 원 이하 소기업이면/);
   assert.doesNotMatch(read("academy"), /30명 이하|연 매출 10억 원 (이하|초과)/);
-  assert.match(read("academy"), /소기업\(교육서비스업은 연 매출 15억 원 이하\)/);
+  assert.match(read("academy"), /소기업\(교육서비스업은 평균매출액 15억 원 이하\)/);
   assert.match(read("restaurant"), /상시 근로자 100명 미만\(2026년 12월 31일까지는 50명 미만\)/);
 });
 
@@ -569,7 +569,7 @@ test("포워딩업 책자(2026-12-19 「포워딩업에 대한 책자는 어떠�
   assert.match(fw, /602309/);
   assert.match(fw, /시행령 제32조제2항제1호/);
   assert.match(fw, /다른 운송주선업자로부터/);
-  assert.match(fw, /평균매출액등 100억 원 이하/);
+  assert.match(fw, /그해 매출로 보며, 운수 및 창고업의 기준은 100억 원 이하/);
   assert.ok(fw.includes("「알면 돈 버는 부가가치세 오늘부터 시작」 저자 · 이코노미조선 칼럼니스트"));
   assert.doesNotMatch(fw.replace(/<svg[\s\S]*?<\/svg>/g, ""), /치과|치아|원장님/);
   assert.ok(fw.includes("rotasun@naver.com") && !fw.includes("sungtax@kakao.com"));
@@ -615,7 +615,7 @@ test("학교법인 책자(2026-12-20 「학교법인 어떠니」·「만들어�
   assert.match(sc, /조세특례제한법 제74조제1항제1호가목/);
   assert.match(sc, /법인세법 제24조제2항제1호라목1\)/);
   assert.match(sc, /지방세특례제한법 제41조제8항/);
-  assert.match(sc, /공포 전/);
+  assert.match(sc, /법률 제22178호/); assert.doesNotMatch(sc, /공포 전/);
   assert.ok(sc.includes("「비영리법인 세금의 정석」 저자 · 이코노미조선 칼럼니스트"));
   assert.doesNotMatch(sc.replace(/<svg[\s\S]*?<\/svg>/g, ""), /조합원|개업공인중개사|포워딩|원장님/);
   assert.ok(sc.includes("rotasun@naver.com") && !sc.includes("sungtax@kakao.com"));
@@ -987,7 +987,7 @@ test("상속세 책자(2026-12-22 「상속세 책자?」·「상속세만으로
   assert.ok(col.indexOf('href="/booklet/succession"') < col.indexOf('href="/booklet/inherit"') && col.indexOf('href="/booklet/inherit"') < col.indexOf('href="/booklet/mfg"'));
 });
 
-test("취득세 책자(2026-12-22 「취득세 책자 지금 만들기」): 칼럼 쪽 링크(제조업 다음)와 저자 줄, 공포 전 개정은 따로", { skip: !has }, () => {
+test("취득세 책자(2026-12-22 「취득세 책자 지금 만들기」): 칼럼 쪽 링크(제조업 다음)와 저자 줄, 2026-12-31 공포 개정 반영", { skip: !has }, () => {
   const c = readFileSync(join(DIST, "booklet", "acq.html"), "utf8");
   assert.match(c, /<link rel="canonical" href="https:\/\/semusatax\.vercel\.app\/booklet\/acq">/);
   assert.ok(c.includes("<title>집과 상가를 사는 분을 위한 취득세 길잡이 |"));
@@ -996,8 +996,8 @@ test("취득세 책자(2026-12-22 「취득세 책자 지금 만들기」): 칼�
   assert.ok(c.includes("<span>세무회계</span>"));
   assert.ok(!/fonts\.googleapis/.test(c));
   assert.deepEqual(c.match(/<script[^>]*>/g), ['<script src="/booklet/print-guard.js" defer>']);
-  assert.ok(c.includes("6. 아직 정해지지 않은 것"));
-  assert.ok(c.includes("이 책을 만드는 지금은 법이 아닙니다"));
+  assert.ok(c.includes("6. 2027년부터 바뀐 것"));
+  assert.ok(c.includes("법률 제22178호") && !c.includes("지금은 법이 아닙니다"));
   assert.ok(c.includes("부동산세제과-1670") && c.includes("이하인 집은 5년이 지나도 넣지 않습니다") && c.includes("이하는 계속 빠짐"));
   assert.ok(!/매매사업자를 위한|부동산 매매업 세무 길잡이/.test(c));
   const col = readFileSync(join(DIST, "columns.html"), "utf8");
