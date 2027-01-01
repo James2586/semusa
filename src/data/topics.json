@@ -28,7 +28,7 @@
     { "slug": "corporate", "name": "법인", "lead": "법인과 대표자의 세금 — 법인세·원천세 기한, 대표자 급여·배당과 특정법인 계산기, 칼럼을 한 쪽에 모았습니다.",
       "events": [], "yearly": ["corp", "withholding", "vat1", "vat2"],
       "glossary": ["withholding"],
-      "faq": ["법인·기장"], "calculators": ["ceo-pay", "exec-retirement", "corp-gift", "corp-loan", "corp-dividend"],
+      "faq": ["법인·기장"], "calculators": ["ceo-pay", "exec-retirement", "unlisted-stock", "corp-gift", "corp-loan", "corp-dividend"],
       "services": ["corporate", "bookkeeping"], "press": ["법인", "창업"],
       "books": ["알면 돈 버는 법인컨설팅", "알아두면 돈이 되는 가지급금 정리실무", "알면 돈이 되는 특정법인 증여플랜", "알면 돈이 되는 주식명의신탁 정리실무", "알아두면 돈이 되는 개인사업자 법인전환과 영업권 평가 실무", "알아두면 돈이 되는 비상장주식과 영업권 평가 실무"] },
     { "slug": "appeal", "name": "세무조사·불복", "lead": "세무조사 결과 통지나 고지서를 받았을 때 — 과세전적부심사·이의신청·심사청구·심판청구의 기한과 뜻을 한 쪽에 모았습니다.",

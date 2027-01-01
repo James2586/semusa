@@ -25,7 +25,8 @@
 - 결과를 약속하는 말("세금 ○% 절감" 등) 금지. 계산기 결과는 참고용 문구를 붙인다.
 - 하위 컴포넌트(`KakaoIcon` 등)에 스타일을 줄 땐 `:global()` — Astro 범위 스타일은 자식 컴포넌트에 닿지 않는다.
 - 서비스 페이지의 기한(`services.json` deadlines)·계산기 안내 글(`calculators.json`)은 법조문 원문과 대조한 것만, `law`(근거 조문) 필수 — 근거 인용은 `docs/calculator-content-sources.json`. 글을 고치면 근거도 같이 고친다.
-- 계산기 iframe은 화면 한 장 높이로 둔다(높이 자동 맞춤 금지) — 계산기 13개의 결과·보고서 창이 화면에 고정되어 떠서, iframe을 내용 길이로 늘리면 그 창이 화면 밖에 뜬다.
+- 계산기 iframe은 화면 한 장 높이로 둔다(높이 자동 맞춤 금지) — 계산기들의 결과·보고서 창이 화면에 고정되어 떠서, iframe을 내용 길이로 늘리면 그 창이 화면 밖에 뜬다.
+- 새 창으로만 여는 계산기(2027-01-01 비상장주식 모의 평가): `calculators.json`에 `"open": "window"` — 택스 서치 공개 화면은 보안 헤더 때문에 iframe에 안 뜬다. 안내 쪽은 틀 대신 단추, CSP 틀 출처에서도 빠진다. `ask`(묻는 글)가 있는 계산기 하나가 첫 화면 기한 계산 아래 한 줄로 나온다.
 - 신고 기한 계산(2026-10-24 시안 D — 홈 첫 화면·서비스 페이지 `calcEvents`): 규칙·근거 조문·"하나 더 확인할 것"은 `src/data/deadlines.json`만(법조문 대조분만 — `scripts/validate-data.mjs`가 law 칸을 막음), 계산은 `src/lib/deadlineCalc.js`(`tests/deadline.test.mjs`).
   "말일부터 N개월"은 말일 다음 날을 기산일로 민법 제160조, "날부터 N일"은 초일 불산입. 공휴일 연장은 `src/lib/ntsDeadline.js`·`civilPeriod.js` — 택스 서치 `shared/`와 **같은 파일**(고치지 말고 그쪽에서 복사).
   공휴일은 빌드 때 통합검색 22 공개 자료(`/api/faq?resource=holidays`, `src/lib/holidays.js`)에서 읽고, 못 읽으면 토·일·노동절만 넘기며 화면에 "공휴일 자료 없음"을 적는다(빌드는 멈추지 않음) — 임시공휴일이 생기면 다시 배포해야 반영된다.

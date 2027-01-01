@@ -16,12 +16,13 @@ import ShortsStrip from "../components/ShortsStrip.astro";
 import life from "../data/lifemap.json";
 
 const groupName = Object.fromEntries(calcData.groups.map((g) => [g.id, g.name]));
+// 첫 화면 기한 계산 아래 한 줄(2027-01-01 운영자 「여기에도 추가해」): calculators.json에 ask(묻는 글)가 있는 계산기 — 아래 계산기 목록엔 되풀이하지 않음(첫 화면 요소 1,000개 이하)
+const askCalc: any = calcData.calculators.find((c: any) => c.ask);
 const calcCount = calcData.calculators.length;
 // 홈은 최신 몇 권만(home.json homeBooks — books는 최신순), 칼럼·책 페이지는 전부
 const homeBooks = home.books.slice(0, home.homeBooks || 4);
 const shelf = shelfSpines(homeBooks.slice(0, 2).map((b) => b.color), 9);
 const channels = site.channels.filter((c) => c.name !== "이코노미조선 칼럼");
-const PLUS = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12" stroke="#806020" stroke-width="1.6" stroke-linecap="round"/></svg>';
 ---
 <Base cta={false}>
   <!-- 1 첫 화면: 신고 기한 계산(시안 D) -->
@@ -41,6 +42,7 @@ const PLUS = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h1
         </div>
       </div>
       <DeadlineCalc uid="home" heading="신고 기한 계산" />
+      {askCalc && <a class="hero-ask" href={`/calculators/${askCalc.slug}`}><b>{askCalc.ask}</b> {askCalc.name}</a>}
     </div>
   </section>
 
@@ -51,7 +53,7 @@ const PLUS = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h1
       <h2 class="sec-h" id="h-svc">일마다 먼저 볼 기한이 다릅니다</h2>
       <ul class="svc reveal">
         {svcData.services.map((s) => (
-          <li><a href={`/services/${s.slug}`}><Fragment set:html={PLUS} /><b style={`view-transition-name:svc-${s.slug}`}>{s.name}</b><span class="k">{(s.keyDeadlines || []).map(([l, v], i) => <>{i > 0 && " · "}<span class="kp">{l} <em>{v}</em></span></>)}</span></a></li>
+          <li><a href={`/services/${s.slug}`}><b style={`view-transition-name:svc-${s.slug}`}>{s.name}</b><span class="k">{(s.keyDeadlines || []).map(([l, v], i) => <>{i > 0 && " · "}<span class="kp">{l} <em>{v}</em></span></>)}</span></a></li>
         ))}
       </ul>
       <p class="more"><a class="more-link" href="/guide">어느 일인지 모르겠다면 · 상황 길잡이 ›</a></p>
@@ -83,7 +85,7 @@ const PLUS = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h1
         <h2 class="sec-h">직접 만든 계산기로 먼저</h2>
         <p class="sec-sub">결과는 참고용입니다. 실제 세액은 사실관계에 따라 달라집니다.</p>
         <ul class="cal reveal">
-          {calcData.calculators.map((c) => <li><a href={`/calculators/${c.slug}`}><small>{groupName[c.group]}</small><b>{c.name}</b></a></li>)}
+          {calcData.calculators.filter((c) => c !== askCalc).map((c) => <li><a href={`/calculators/${c.slug}`}><small>{groupName[c.group]}</small><b>{c.name}</b></a></li>)}
           <li class="all"><a href="/calculators"><small>전체</small><b>{calcCount}종 모두 보기</b></a></li>
         </ul>
         <p class="cal-tool">실무에서는 직접 만든 「{site.taxSearch.name}」로 근거를 찾고 계산을 확인합니다. <a href="/tools">직접 만든 도구 ›</a></p>
@@ -190,6 +192,10 @@ const PLUS = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h1
   .eyebrow::before { content: ""; width: 20px; height: 1px; background: var(--gold); }
   .hero-h { margin-top: 12px; font-family: var(--f-display); font-size: clamp(30px, 8.4vw, 56px); line-height: 1.3; letter-spacing: -.025em; }
   .pl { color: var(--gold); font-weight: 400; margin-left: .06em; }
+  .hero-ask { position: relative; margin-top: -14px; min-height: 64px; padding: 10px 44px 10px 18px; font-size: 14.5px; line-height: 1.5; color: var(--muted); background: var(--surface); border: 1px solid var(--line2); border-radius: 10px; text-decoration: none; transition: border-color .2s; }
+  .hero-ask:hover, .hero-ask:focus-visible, .hero-ask:active { border-color: var(--moss); }
+  .hero-ask b { display: block; font-size: 17.5px; line-height: 1.4; color: var(--ink); }
+  .hero-ask::after { content: "›" / ""; position: absolute; right: 18px; top: 50%; transform: translateY(-50%); font-size: 22px; color: var(--gold-text); }
   .hero-lead { margin-top: 12px; color: var(--ink2); max-width: 30em; }
   /* 컴퓨터 화면 왼쪽 단: 사진·이력 한 줄(휴대폰에선 계산 카드를 먼저 보이려고 숨김) */
   .who { display: none; }
@@ -217,8 +223,9 @@ const PLUS = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h1
   .kp { white-space: nowrap; }
   /* 글자 크게(1.15배)일 때 900~1199px에선 다섯 칸이 좁아 「1월 25일 · 7월 25일」 같은 묶음이 칸을 넘었다 — 그때만 줄바꿈 허용 */
   @media (max-width: 1199px) { :global(html[data-fs="lg"]) .kp { white-space: normal; } }
-  .svc :global(svg) { grid-row: 1 / span 2; grid-column: 2; width: 16px; height: 16px; transition: transform .3s cubic-bezier(.2, .7, .2, 1); }
-  .svc a:hover :global(svg), .svc a:focus-visible :global(svg) { transform: rotate(90deg); }
+  /* 줄 끝 + 표시: 그림 요소 대신 배경으로(첫 화면 요소 수를 줄임, 모양은 같음) */
+  .svc a::before { content: ""; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 2v12M2 8h12' stroke='%23806020' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; grid-row: 1 / span 2; grid-column: 2; width: 16px; height: 16px; transition: transform .3s cubic-bezier(.2, .7, .2, 1); }
+  .svc a:hover::before, .svc a:focus-visible::before { transform: rotate(90deg); }
   .svc a:hover b { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 5px; }
 
   /* 3 계산기 */
@@ -293,12 +300,13 @@ const PLUS = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h1
     .hero { padding-block: 56px 96px; }
     .hero-in { grid-template-columns: minmax(0, 1fr) 460px; column-gap: 64px; align-items: start; }
     .hero-text { padding-top: 48px; position: sticky; top: calc(var(--header-h) + 40px); }
+    .hero-text { grid-row: 1 / span 2; } .hero-ask { grid-column: 2; }
     .who { display: flex; gap: 18px; align-items: center; margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--line); }
     .svc { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
     .svc li { display: flex; }
     .svc a { flex: 1; grid-template-columns: 1fr; align-content: start; gap: 8px; padding: 22px 20px 26px 0; border-bottom: 0; }
     .svc li + li a { padding-left: 20px; border-left: 1px solid var(--line); }
-    .svc :global(svg) { grid-row: 1; grid-column: 1; }
+    .svc a::before { grid-row: 1; grid-column: 1; }
     .two { grid-template-columns: 1fr 1fr; gap: 72px; }
     .bks { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; max-width: 820px; overflow: visible; padding-bottom: 0; }
     .bks > .bk { width: auto; padding: 18px 16px; }
@@ -309,7 +317,7 @@ const PLUS = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h1
     .how { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .how-2 { grid-template-columns: 1fr 1fr; gap: 48px; }
   }
-  @media (prefers-reduced-motion: reduce) { .svc :global(svg), .bk { transition: none; } }
+  @media (prefers-reduced-motion: reduce) { .svc a::before, .bk { transition: none; } }
 </style>
 
 <script>

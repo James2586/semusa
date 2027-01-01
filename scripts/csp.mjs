@@ -37,10 +37,10 @@ export function inlineScriptHashes(distDir = path.join(ROOT, "dist")) {
   return [...set].sort();
 }
 
-/** 계산기 틀 출처 — calculators.json 주소에서(새 계산기를 더하면 여기 저절로) */
+/** 계산기 틀 출처 — calculators.json 주소에서(새 계산기를 더하면 여기 저절로, 새 창으로만 여는 것 open: "window"은 틀이 없어 뺌) */
 export function calculatorOrigins(root = ROOT) {
   const d = JSON.parse(fs.readFileSync(path.join(root, "src/data/calculators.json"), "utf8"));
-  return [...new Set((d.calculators || []).map((c) => new URL(c.url).origin))].sort();
+  return [...new Set((d.calculators || []).filter((c) => c.open !== "window").map((c) => new URL(c.url).origin))].sort();
 }
 
 export function buildCsp({ hashes, frames }) {

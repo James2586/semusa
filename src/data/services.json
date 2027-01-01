@@ -180,6 +180,7 @@
       "short": "개인사업자 법인 전환부터 신규 법인 설립까지 전 과정을 원스톱으로 지원합니다.",
       "calculators": [
         "ceo-pay",
+        "unlisted-stock",
         "exec-retirement",
         "corp-gift",
         "corp-loan",
