@@ -3,7 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const REGION = ["cafe", "beauty", "forwarding", "lodging", "pharmacy", "restaurant", "retail", "youtuber"];
+const REGION = ["cafe", "beauty", "forwarding", "lodging", "pharmacy", "restaurant", "retail", "youtuber", "corp"];
 const text = (k) => readFileSync(new URL(`../public/booklet/${k}.html`, import.meta.url), "utf8").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
 
 test("통합투자세액공제 — 과밀억제권역에서 늘리는 투자가 빠진다고 적는다", () => {
@@ -23,7 +23,7 @@ test("카페 책자 — 2년 유지, 2024·2025년 고용 증가분, 경정청�
 });
 
 test("창업감면과 통합고용세액공제 — 함께 못 받는 것은 2025년 이후 창업분(법률 제20617호 부칙 제2조)", () => {
-  for (const k of ["cafe", "restaurant", "youtuber"]) {
+  for (const k of ["cafe", "restaurant", "youtuber", "retail", "corp", "mfg"]) {
     const t = text(k);
     for (const w of ["2025년 이후 창업", "2024년 이전에 창업했다면", "법률 제20617호 부칙 제2조"]) assert.ok(t.includes(w), `${k} ${w}`);
   }
