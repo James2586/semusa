@@ -58,3 +58,20 @@ test("정독 3차: 대전·세종은 2권역(행안부고시 2026-66)·보험모
   assert.ok(html("platform").includes("제33조제1항제15호"));
   assert.ok(html("nonprofit").includes("시행령 제80조제10항"));
 });
+
+test("정독 4차: 전문직·프리랜서·여행사·포워딩·출판사 — 간이과세 배제·소기업은 그해 매출·현금영수증·반품 조건부 판매", () => {
+  const pro = html("pro");
+  for (const w of ["행정사업은 간이과세가 가능", "간이과세가 가능합니다(1장 1절)", "미가입 기간 수입금액의 1%"]) assert.ok(!pro.includes(w), w);
+  assert.ok(pro.includes("부가가치세법 시행령 제109조제2항제14호"));
+  assert.ok(html("freelancer").includes("기준경비율을 절반만 인정받고"));
+  for (const k of ["forwarding", "travel"]) {
+    assert.ok(!html(k).includes("소기업은 주된 업종의 평균매출액등"), k);
+    assert.ok(html(k).includes("조세특례제한법 시행령 제6조제4항"), k);
+    assert.ok(html(k).includes("청년이 아니어도 2026년에 창업했고"), k);
+  }
+  assert.ok(html("travel").includes("여행사업은 현금영수증 의무발행 업종"));
+  const pub = html("publish");
+  assert.ok(pub.includes("10%(2027년부터 15%)"));
+  assert.ok(pub.includes("법인세법 시행령 제68조제1항제1호 단서"));
+  assert.equal(pub.split("8.8%(지급액 기준)").length, 2);
+});
