@@ -1,0 +1,32 @@
+// 📚 책자 법 일치 정독 1차 15권(2027-01-01 운영자 「끝난 책자부터 먼저 수정하고 qa병합해」) — 법 원문과 다르던 문구가 되살아나지 않게.
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+
+const html = (k) => readFileSync(new URL(`../public/booklet/${k}.html`, import.meta.url), "utf8");
+const BOOKS = ["academy", "aesthetic", "beauty", "butcher", "cafe", "clinic", "dental", "flower", "kmed", "pharmacy", "pharmwholesale", "petshop", "restaurant", "vet", "welfare"];
+
+test("옛 기준 문구가 없다 — 퇴직금 벌칙·두루누리 이력·확인대상자만·1년 미만 계약·4,800만 원 해석", () => {
+  for (const k of BOOKS) for (const w of ["3년 이하 징역 또는 3천만 원 이하 벌금", "최근 6개월", "대상자만 받는", "1년 미만 계약", "물리지 않는다는 해석"]) assert.ok(!html(k).includes(w), `${k} ${w}`);
+});
+
+test("지금 법 문구 — 퇴직급여법 제43조·두루누리 고시·성실사업자·장기요양 2027년", () => {
+  for (const k of ["cafe", "dental", "kmed", "restaurant", "vet"]) for (const w of ["5년 이하 징역 또는 5천만 원 이하 벌금", "각 0.4997%"]) assert.ok(html(k).includes(w), `${k} ${w}`);
+  for (const k of ["clinic", "pharmacy"]) for (const w of ["직전 1년 동안", "고용보험료의 60%(2026년까지는 80%)"]) assert.ok(html(k).includes(w), `${k} ${w}`);
+  for (const k of ["academy", "clinic", "dental", "kmed", "pharmacy", "vet"]) assert.match(html(k), /성실사업자 요건을 모두|요건을 모두 갖춘 성실사업자/, k);
+});
+
+test("책자별 — 제2차 납세의무·주택보조금·도매상 친족·폐업 의원", () => {
+  for (const k of ["dental", "kmed"]) assert.ok(html(k).includes("국세기본법 시행령 제22조"), k);
+  for (const w of ["전세가액의 10%", "다른 중소기업이 세운 사내근로복지기금", "이 신고 대상이 아닙니다"]) assert.ok(html("welfare").includes(w), w);
+  assert.ok(html("pharmwholesale").includes("이들이 지배하는 법인"));
+  assert.ok(html("clinic").includes("소득세법 제78조제1항"));
+  assert.ok(html("pharmacy").includes("절반인 2.0%만"));
+});
+
+test("피부과 면세 회신·간이과세 제외·정육점 기준경비율", () => {
+  for (const k of ["aesthetic", "clinic"]) { assert.ok(!html(k).includes("딸기코 시술은 과세로"), k); assert.ok(!html(k).includes("딸기코 시술도 과세로"), k); }
+  for (const k of ["butcher", "flower"]) assert.ok(html(k).includes("부가가치세법 시행령 제109조제2항제10호"), k);
+  assert.ok(html("butcher").includes("절반인 1.9%만"));
+  assert.ok(html("restaurant").includes("유흥주점업(단란주점 포함)은 의무발행업종"));
+});
